@@ -1,0 +1,53 @@
+baseURL = 'https://wickedoldgames.com/'
+title = 'Wicked Old Games'
+theme = 'wickedoldgames'
+disableKinds = ['taxonomy', 'term', 'RSS']
+
+[language]
+  locale = 'en-us'
+
+[services]
+  [services.googleAnalytics]
+    # Jay is creating the GA4 property. Until its ID (G-XXXXXXXXXX) is set here, the tag is not
+    # emitted, even in production builds.
+    ID = ''
+
+[params]
+  description = 'A one-person game studio. We make Quetoo, an arena shooter, and Aces: Wind in the Wires, a First World War flight sim.'
+  discord = 'https://discord.gg/unb9U4b'
+  github = 'https://github.com/jdolan'
+  sponsor = 'https://github.com/sponsors/jdolan'
+  youtube = 'https://youtube.com/@WickedOldGames'
+  itch = 'https://wickedoldgames.itch.io'
+  quetoo = 'https://quetoo.org'
+  cssVersion = "1"
+
+[menu]
+  [[menu.aces]]
+    name = 'Overview'
+    url = '/aces/'
+    weight = 1
+  [[menu.aces]]
+    name = 'Aircraft'
+    url = '/aces/aircraft/'
+    weight = 2
+  [[menu.aces]]
+    name = 'Media'
+    url = '/aces/media/'
+    weight = 3
+  [[menu.aces]]
+    name = 'Play'
+    url = '/aces/play/'
+    weight = 4
+  [[menu.aces]]
+    name = 'Download'
+    url = '/aces/download/'
+    weight = 5
+
+[markup]
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

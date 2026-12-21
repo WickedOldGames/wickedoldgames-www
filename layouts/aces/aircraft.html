@@ -1,0 +1,34 @@
+{{ define "main" }}
+{{ $all := hugo.Data.aircraft }}
+{{ $teams := slice (dict "key" "entente" "name" "The Entente" "blurb" "French, British and Italian aircraft. Their pilots start at the west end of the map.") (dict "key" "central" "name" "The Central Powers" "blurb" "German aircraft. Their pilots start at the east end of the map.") }}
+<div class="page-content container">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <p class="roster-count">{{ len $all }} aircraft: {{ len (where $all "team" "entente") }} Entente, {{ len (where $all "team" "central") }} Central Powers.</p>
+
+  {{ range $teams }}
+  {{ $key := .key }}
+  <section class="roster-team" id="{{ $key }}">
+    <h2>{{ .name }}</h2>
+    <p class="roster-blurb">{{ .blurb }}</p>
+    <div class="roster">
+      {{ range where $all "team" $key }}
+      <article class="aircraft" id="{{ .id }}">
+        <header>
+          <h3>{{ .title }}</h3>
+          <span class="aircraft-debut">{{ .debut }}</span>
+        </header>
+        <p class="aircraft-overview">{{ .overview }}</p>
+        <dl class="aircraft-stats">
+          <div><dt>Crew</dt><dd>{{ .crew }}</dd></div>
+          <div><dt>Engine</dt><dd>{{ .power }} kW<small>{{ math.Round (mul .power 1.34102) | int }} hp</small></dd></div>
+          <div><dt>Speed</dt><dd>{{ math.Round (mul .maxSpeed 3.6) | int }} km/h</dd></div>
+          <div><dt>Ceiling</dt><dd>{{ lang.FormatNumber 0 .ceiling }} m</dd></div>
+        </dl>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+</div>
+{{ end }}

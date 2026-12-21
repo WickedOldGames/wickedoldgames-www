@@ -1,0 +1,28 @@
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <span class="wordmark"><span class="wordmark-wicked">Wicked</span> <em>Old</em> <span class="wordmark-games">Games</span></span>
+      <p>A one-person game studio. Free games, open source, made in the evenings.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Games</h4>
+      <ul>
+        <li><a href="/aces/">Aces: Wind in the Wires</a></li>
+        <li><a href="{{ .Site.Params.quetoo }}">Quetoo</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="{{ .Site.Params.youtube }}">YouTube</a></li>
+        <li><a href="{{ .Site.Params.itch }}">itch.io</a></li>
+        <li><a href="{{ .Site.Params.discord }}">Discord</a></li>
+        <li><a href="{{ .Site.Params.github }}">GitHub</a></li>
+        <li><a href="{{ .Site.Params.sponsor }}">Sponsors</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; {{ now.Year }} Wicked Old Games. <a href="/privacy/">Privacy</a>{{ if hasPrefix .RelPermalink "/aces/" }} &middot; Set in <a href="https://fonts.google.com/specimen/Stardos+Stencil">Stardos Stencil</a> by Vernon Adams and <a href="https://fonts.google.com/specimen/Libre+Franklin">Libre Franklin</a> by Impallari Type, both under the <a href="https://openfontlicense.org">SIL Open Font License</a>{{ end }}</p>
+  </div>
+</footer>

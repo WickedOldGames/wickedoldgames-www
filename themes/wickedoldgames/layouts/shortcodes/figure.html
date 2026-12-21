@@ -1,0 +1,3 @@
+{{- $float := .Get "float" -}}<a href="{{ .Get "src" }}" class="gallery-item doc-figure{{ with $float }} doc-figure-{{ . }}{{ end }}" data-full="{{ .Get "src" }}">
+  <img src="{{ .Get "src" }}" alt="{{ .Get "alt" }}" loading="lazy">
+</a>

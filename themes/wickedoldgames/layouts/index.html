@@ -1,0 +1,41 @@
+{{ define "main" }}
+<section class="studio-hero">
+  <div class="container">
+    <h1 class="wordmark wordmark-hero"><span class="wordmark-wicked">Wicked</span> <em>Old</em> <span class="wordmark-games">Games</span></h1>
+    <div class="studio-note">{{ .Content }}</div>
+  </div>
+</section>
+
+<section class="games container">
+  <h2 class="section-label">The games</h2>
+  <div class="game-cards">
+    <a class="game-card game-card-aces" href="/aces/">
+      <div class="game-card-art"><img src="/images/aces-wordmark.png" alt="Aces: Wind in the Wires" width="490" height="216"></div>
+      <div class="game-card-body">
+        <h3>Aces: Wind in the Wires</h3>
+        <p>A First World War flight sim. {{ len hugo.Data.aircraft }} aircraft, one stretch of the Somme, and an enemy who would very much like you to stop being up there.</p>
+        <span class="game-card-go">Take off &rarr;</span>
+      </div>
+    </a>
+    <a class="game-card game-card-quetoo" href="{{ .Site.Params.quetoo }}">
+      <div class="game-card-art"><img src="/images/quetoo-logo.png" alt="Quetoo" height="90"></div>
+      <div class="game-card-body">
+        <h3>Quetoo</h3>
+        <p>A free arena shooter descended from Quake II. Fast, loud, and the engine that Aces runs on.</p>
+        <span class="game-card-go">quetoo.org &rarr;</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="elsewhere container">
+  <h2 class="section-label">Find us</h2>
+  <ul class="link-grid">
+    <li><a href="{{ .Site.Params.youtube }}"><strong>YouTube</strong><span>Trailers, dev logs and the occasional crash</span></a></li>
+    <li><a href="{{ .Site.Params.itch }}"><strong>itch.io</strong><span>Our games, as downloads</span></a></li>
+    <li><a href="{{ .Site.Params.discord }}"><strong>Discord</strong><span>Where the players and the dev hang out</span></a></li>
+    <li><a href="{{ .Site.Params.github }}"><strong>GitHub</strong><span>Every line of it, in the open</span></a></li>
+    <li><a href="{{ .Site.Params.sponsor }}"><strong>Sponsors</strong><span>Keep the lights on, if you like</span></a></li>
+  </ul>
+</section>
+{{ end }}

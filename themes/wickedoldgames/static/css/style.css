@@ -1,0 +1,330 @@
+/* Wicked Old Games.
+ *
+ * Two looks share this file. The studio's is plain: paper and ink, one red. Aces's, under
+ * `body.theme-aces`, is the game's menus: doped linen (src/cgame/aces/ui/aces.css in the quetoo
+ * repository), in Stardos Stencil and Libre Franklin.
+ */
+
+:root {
+  --paper: #f4f1ea;
+  --ink: #1c1a17;
+  --ink-soft: #5d574c;
+  --rule: #d8d1c1;
+  --red: #a8261d;
+  --red-dark: #5e140f;
+
+  --linen: #fcf8ec;
+  --linen-2: #efe3c6;
+  --linen-3: #e6d9b9;
+  --linen-ink: #2a231b;
+  --linen-soft: #66573f;
+  --linen-border: #7a6649;
+
+  --sans: 'Libre Franklin', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --stencil: 'Stardos Stencil', 'Libre Franklin', Impact, sans-serif;
+  --max: 1080px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--paper);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+main { flex: 1; }
+img { max-width: 100%; height: auto; }
+a { color: var(--red); text-underline-offset: 0.15em; }
+a:hover { color: var(--red-dark); }
+h1, h2, h3, h4 { line-height: 1.2; margin: 2rem 0 0.75rem; }
+h1 { font-size: 2.4rem; font-weight: 800; margin-top: 0; }
+h2 { font-size: 1.6rem; font-weight: 800; }
+h3 { font-size: 1.2rem; font-weight: 600; }
+p, ul, ol, table { margin: 0 0 1.1rem; }
+code {
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  padding: 0.1em 0.35em;
+  background: rgba(0, 0, 0, 0.07);
+}
+kbd {
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 0.85em;
+  padding: 0.05em 0.4em;
+  border: 1px solid currentColor;
+  border-bottom-width: 2px;
+  white-space: nowrap;
+}
+.container { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+
+/* ── Wordmark: the studio's whole logo is type ── */
+
+.wordmark {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  white-space: nowrap;
+}
+.wordmark em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--red);
+  text-transform: lowercase;
+  letter-spacing: 0.04em;
+  font-size: 1.15em;
+}
+.wordmark-hero { font-size: clamp(1.7rem, 7.4vw, 4.2rem); margin: 0 0 1.5rem; line-height: 1.1; }
+
+/* ── Header ── */
+
+.site-header { border-bottom: 1px solid var(--rule); background: var(--paper); position: relative; z-index: 10; }
+.nav-container {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0.9rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.logo { color: var(--ink); text-decoration: none; font-size: 0.95rem; }
+.logo:hover { color: var(--ink); }
+.nav-links { list-style: none; display: flex; gap: 1.5rem; margin: 0; padding: 0; align-items: center; }
+.nav-links a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+.nav-links a:hover, .nav-links a.active { color: var(--red); }
+.btn-sponsor { border: 1px solid var(--ink); padding: 0.25rem 0.8rem; }
+.btn-sponsor:hover { border-color: var(--red); }
+.nav-toggle { display: none; background: none; border: 0; padding: 0.5rem; cursor: pointer; }
+.nav-toggle span { display: block; width: 24px; height: 2px; background: currentColor; margin: 5px 0; }
+
+/* ── Buttons ── */
+
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  background: var(--red);
+  color: #fff;
+  border: 1px solid var(--red-dark);
+  font-weight: 600;
+  text-decoration: none;
+  margin: 0 0.4rem 0.5rem 0;
+}
+.btn:hover { background: #7d1c15; color: #fff; }
+.btn-quiet { background: transparent; color: var(--ink); border-color: var(--ink); }
+.btn-quiet:hover { background: var(--ink); color: var(--paper); }
+
+/* ── Studio front page ── */
+
+.studio-hero { padding: 4.5rem 0 2.5rem; }
+.studio-note { max-width: 40rem; font-size: 1.2rem; }
+.studio-note p:last-child { margin-bottom: 0; }
+.section-label {
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  border-top: 2px solid var(--ink);
+  padding-top: 0.6rem;
+  margin: 2.5rem 0 1.25rem;
+}
+.game-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.game-card {
+  display: flex;
+  flex-direction: column;
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--ink);
+  background: #fff;
+}
+.game-card:hover { color: var(--ink); box-shadow: 6px 6px 0 var(--ink); transform: translate(-3px, -3px); }
+.game-card { transition: transform 0.12s, box-shadow 0.12s; }
+.game-card-art { display: flex; align-items: center; justify-content: center; height: 200px; padding: 1.25rem; }
+.game-card-art img { max-height: 100%; width: auto; }
+.game-card-aces .game-card-art { background: #e3d4b1 url('/images/linen.jpg') center / cover; }
+.game-card-quetoo .game-card-art { background: #15171c; }
+.game-card-body { padding: 1.25rem 1.5rem 1.5rem; border-top: 1px solid var(--ink); flex: 1; display: flex; flex-direction: column; }
+.game-card-body h3 { margin: 0 0 0.5rem; font-size: 1.35rem; }
+.game-card-body p { flex: 1; }
+.game-card-go { font-weight: 600; color: var(--red); }
+.link-grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+.link-grid a {
+  display: block;
+  height: 100%;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--rule);
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
+  line-height: 1.4;
+}
+.link-grid a:hover { border-color: var(--ink); }
+.link-grid strong { display: block; font-size: 1.05rem; color: var(--red); }
+.link-grid span { font-size: 0.9rem; color: var(--ink-soft); }
+.elsewhere { margin-bottom: 4rem; }
+
+/* ── Generic pages ── */
+
+.page-content { padding-top: 2.5rem; padding-bottom: 4rem; }
+.page-content table { border-collapse: collapse; width: 100%; }
+.page-content th, .page-content td { text-align: left; padding: 0.45rem 0.75rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.page-content th { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.table-scroll { overflow-x: auto; }
+.not-found { text-align: center; padding-top: 5rem; }
+
+/* ── Placeholders and galleries ── */
+
+.asset-placeholder {
+  margin: 1.5rem 0;
+  padding: 2rem 1.5rem;
+  border: 2px dashed #b9741a;
+  background: rgba(185, 116, 26, 0.08);
+  text-align: center;
+}
+.asset-placeholder-video, .asset-placeholder-image { aspect-ratio: 21 / 9; display: flex; flex-direction: column; justify-content: center; margin: 1.5rem 0; }
+.asset-placeholder-tag { font-family: monospace; font-weight: bold; color: #8a5612; margin-bottom: 0.5rem; }
+.asset-placeholder p { margin: 0; font-size: 0.95rem; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.gallery img { display: block; width: 100%; }
+.gallery .asset-placeholder { aspect-ratio: 16 / 9; }
+.gallery-item { display: block; cursor: zoom-in; }
+.doc-figure { margin: 1rem 0; }
+.doc-figure-right { float: right; max-width: 45%; margin-left: 1.5rem; }
+.doc-figure-left { float: left; max-width: 45%; margin-right: 1.5rem; }
+
+.lightbox { display: none; position: fixed; inset: 0; z-index: 100; background: rgba(0, 0, 0, 0.9); align-items: center; justify-content: center; }
+.lightbox.active { display: flex; }
+.lightbox img { max-width: 94vw; max-height: 92vh; }
+.lightbox iframe { display: none; width: min(94vw, 160vh); aspect-ratio: 16 / 9; border: 0; }
+.lightbox-close { position: absolute; top: 0.5rem; right: 1rem; background: none; border: 0; color: #fff; font-size: 2.5rem; cursor: pointer; }
+
+/* ── Footer ── */
+
+.site-footer { border-top: 1px solid var(--rule); background: #ebe7dc; font-size: 0.95rem; }
+.footer-container { max-width: var(--max); margin: 0 auto; padding: 2.25rem 1.25rem 1rem; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
+.footer-brand p { margin: 0.75rem 0 0; color: var(--ink-soft); max-width: 24rem; }
+.footer-links h4 { margin: 0 0 0.6rem; font-size: 0.8rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); }
+.footer-links ul { list-style: none; margin: 0; padding: 0; }
+.footer-links li { margin-bottom: 0.3rem; }
+.footer-bottom { max-width: var(--max); margin: 0 auto; padding: 0.75rem 1.25rem 1.75rem; color: var(--ink-soft); font-size: 0.85rem; }
+.footer-bottom p { margin: 0; }
+
+/* ── Aces: doped linen ── */
+
+body.theme-aces {
+  color: var(--linen-ink);
+  background: #e3d4b1;
+}
+/* The linen is a fixed backdrop, so that a long page scrolls over it and does not stretch it */
+body.theme-aces::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: #e3d4b1 url('/images/linen.jpg') center / cover no-repeat;
+}
+.theme-aces a { color: var(--red); }
+.theme-aces a:hover { color: var(--red-dark); }
+.theme-aces h1, .theme-aces h2 {
+  font-family: var(--stencil);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.theme-aces h1 { font-size: 2.6rem; }
+.theme-aces h2 { font-size: 1.7rem; padding-bottom: 0.3rem; border-bottom: 2px solid var(--linen-ink); }
+.theme-aces h3 { font-weight: 600; }
+.theme-aces code { background: rgba(122, 102, 73, 0.18); }
+
+.theme-aces .site-header { background: var(--linen-ink); border-bottom: 3px solid var(--red); }
+.theme-aces .logo, .theme-aces .nav-links a { color: var(--linen-2); }
+.theme-aces .logo:hover, .theme-aces .nav-links a:hover, .theme-aces .nav-links a.active { color: #fff; }
+.theme-aces .stencil { font-family: var(--stencil); font-size: 1.6rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.theme-aces .nav-links a { font-family: var(--stencil); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.95rem; }
+.theme-aces .nav-links a.active { border-bottom: 2px solid var(--red); }
+.theme-aces .nav-links .nav-studio { font-family: var(--sans); font-weight: 400; text-transform: none; letter-spacing: 0; opacity: 0.75; font-size: 0.85rem; }
+
+.theme-aces .btn { font-family: var(--stencil); text-transform: uppercase; letter-spacing: 0.06em; border-radius: 0; background: var(--red); color: #f3e7cb; border-color: var(--red-dark); }
+.theme-aces .btn:hover { background: #7d1c15; color: #f3e7cb; }
+.theme-aces .btn-quiet { background: transparent; color: var(--linen-ink); border-color: var(--linen-ink); }
+.theme-aces .btn-quiet:hover { background: var(--linen-ink); color: var(--linen-2); }
+
+/* Pages are panels of linen, square, edged in the dark of the bars, as the menus' are */
+.theme-aces .page-content {
+  max-width: calc(var(--max) - 80px);
+  margin: 2rem auto 3rem;
+  padding: 2.25rem 2.5rem 2.5rem;
+  background: var(--linen-3);
+  border: 2px solid var(--linen-ink);
+}
+.theme-aces .page-content th, .theme-aces .page-content td { border-bottom-color: var(--linen-border); }
+.theme-aces .page-content th { font-family: var(--stencil); background: var(--linen-ink); color: var(--linen-2); border: 0; }
+.theme-aces .page-content tbody tr:nth-child(even) { background: rgba(216, 200, 162, 0.4); }
+.theme-aces .page-content blockquote { margin: 0 0 1.1rem; padding: 0.5rem 1.25rem; border-left: 4px solid var(--red); background: var(--linen-2); }
+
+.theme-aces .aces-hero { text-align: center; padding: 3.5rem 0 1rem; }
+.aces-hero-mark { width: min(440px, 80vw); height: auto; }
+.aces-hero-tag { font-size: 1.3rem; max-width: 34rem; margin: 1rem auto 1.5rem; }
+.aces-hero-actions { margin: 0; }
+
+.theme-aces .asset-placeholder { border-color: var(--linen-border); background: rgba(252, 248, 236, 0.55); }
+.theme-aces .asset-placeholder-tag { color: var(--red-dark); }
+
+.theme-aces .site-footer { background: var(--linen-ink); border-top: 3px solid var(--red); color: var(--linen-2); }
+.theme-aces .site-footer a { color: #e9b7a8; }
+.theme-aces .footer-brand p, .theme-aces .footer-links h4, .theme-aces .footer-bottom { color: #b6a88a; }
+.theme-aces .site-footer .wordmark em { color: #e9b7a8; }
+
+/* Aircraft */
+
+.roster-count { color: var(--linen-soft); font-style: italic; }
+.roster-blurb { color: var(--linen-soft); }
+.roster { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1rem; margin-bottom: 1rem; }
+.aircraft { background: var(--linen-2); border: 1px solid var(--linen-border); padding: 0.9rem 1.1rem 1rem; display: flex; flex-direction: column; }
+.aircraft header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--linen-border); margin-bottom: 0.6rem; }
+.aircraft h3 { margin: 0 0 0.3rem; font-family: var(--stencil); font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; font-size: 1.15rem; }
+.aircraft-debut { font-family: var(--stencil); color: var(--red); }
+.aircraft-overview { font-size: 0.92rem; line-height: 1.5; flex: 1; }
+.aircraft-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.4rem 1rem; margin: 0.4rem 0 0; font-size: 0.9rem; }
+.aircraft-stats div { display: flex; justify-content: space-between; gap: 0.5rem; border-bottom: 1px dotted var(--linen-border); }
+.aircraft-stats dt { color: var(--linen-soft); }
+.aircraft-stats dd { white-space: nowrap; margin: 0; font-weight: 600; text-align: right; }
+.aircraft-stats small { display: block; font-weight: 400; color: var(--linen-soft); }
+
+/* ── Phones ── */
+
+@media (max-width: 800px) {
+  body { font-size: 16px; }
+  h1, .theme-aces h1 { font-size: 2rem; }
+  .nav-toggle { display: block; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 0.5rem 1.25rem 1rem;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+  }
+  .theme-aces .nav-links { background: var(--linen-ink); border-bottom: 3px solid var(--red); }
+  .nav-links.open { display: flex; }
+  .nav-links li { width: 100%; }
+  .nav-links a { display: block; padding: 0.6rem 0; }
+  .theme-aces .nav-toggle { color: var(--linen-2); }
+  .studio-hero { padding-top: 2.5rem; }
+  .game-cards { grid-template-columns: 1fr; }
+  .footer-container { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+  .theme-aces .page-content { margin: 1rem 0.6rem 2rem; padding: 1.5rem 1.1rem 1.75rem; }
+  .doc-figure-right, .doc-figure-left { float: none; max-width: 100%; margin: 1rem 0; }
+  .gallery { grid-template-columns: 1fr; }
+}

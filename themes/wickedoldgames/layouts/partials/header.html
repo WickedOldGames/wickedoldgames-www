@@ -1,0 +1,31 @@
+{{ $aces := hasPrefix .RelPermalink "/aces/" }}
+<header class="site-header">
+  <nav class="nav-container">
+    {{ if $aces }}
+    <a href="/aces/" class="logo logo-aces" aria-label="Aces: Wind in the Wires">
+      <span class="stencil">Aces</span>
+    </a>
+    {{ else }}
+    <a href="/" class="logo" aria-label="Wicked Old Games">
+      <span class="wordmark"><span class="wordmark-wicked">Wicked</span> <em>Old</em> <span class="wordmark-games">Games</span></span>
+    </a>
+    {{ end }}
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      {{ if $aces }}
+      {{ range .Site.Menus.aces }}
+      <li><a href="{{ .URL }}" class="{{ if eq $.RelPermalink .URL }}active{{ end }}">{{ .Name }}</a></li>
+      {{ end }}
+      <li><a href="/" class="nav-studio">Wicked Old Games</a></li>
+      {{ else }}
+      <li><a href="/aces/">Aces</a></li>
+      <li><a href="{{ .Site.Params.quetoo }}">Quetoo</a></li>
+      <li><a href="{{ .Site.Params.youtube }}">YouTube</a></li>
+      <li><a href="{{ .Site.Params.discord }}">Discord</a></li>
+      <li><a href="{{ .Site.Params.sponsor }}" class="btn-sponsor"><span aria-hidden="true">♥</span> Sponsor</a></li>
+      {{ end }}
+    </ul>
+  </nav>
+</header>

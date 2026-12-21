@@ -18,7 +18,7 @@
       {{ range .Site.Menus.aces }}
       <li><a href="{{ .URL }}" class="{{ if eq $.RelPermalink .URL }}active{{ end }}">{{ .Name }}</a></li>
       {{ end }}
-      <li><a href="/" class="nav-studio">Wicked Old Games</a></li>
+      <li><a href="/" class="nav-studio" aria-label="Wicked Old Games"><img class="brand" src="/images/wog-lockup-dark.svg" alt="Wicked Old Games" width="400" height="92"></a></li>
       {{ else }}
       <li><a href="/aces/">Aces</a></li>
       <li><a href="{{ .Site.Params.quetoo }}">Quetoo</a></li>

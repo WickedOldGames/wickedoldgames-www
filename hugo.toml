@@ -20,7 +20,7 @@ disableKinds = ['taxonomy', 'term', 'RSS']
   youtube = 'https://youtube.com/@WickedOldGames'
   itch = 'https://wickedoldgames.itch.io'
   quetoo = 'https://quetoo.org'
-  cssVersion = "1"
+  cssVersion = "2"
 
 [menu]
   [[menu.aces]]

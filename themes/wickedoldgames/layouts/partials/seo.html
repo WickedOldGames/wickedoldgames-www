@@ -8,8 +8,9 @@
 {{- if not .IsHome -}}
   {{- $title = printf "%s — %s" .Title .Site.Title -}}
 {{- end -}}
-{{- /* There are no screenshots yet; the social card is the Aces wordmark on linen until #1255 supplies some. */ -}}
-{{- $image := absURL "images/social.jpg" -}}
+{{- /* There are no screenshots yet. The studio's pages carry the studio card; Aces's carry the Aces wordmark on linen until #1255 supplies some. */ -}}
+{{- $image := absURL "images/social-wog.jpg" -}}
+{{- if hasPrefix .RelPermalink "/aces/" -}}{{- $image = absURL "images/social.jpg" -}}{{- end -}}
 {{- with .Params.featured_image -}}
   {{- $image = absURL . -}}
 {{- else }}{{- with .Params.image -}}

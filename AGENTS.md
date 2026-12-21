@@ -47,7 +47,10 @@ The studio pages are plain: paper, ink and one red. Everything under `/aces/` is
 "doped linen": the palette and type of `src/cgame/aces/ui/aces.css` in the quetoo repository, in Stardos
 Stencil and Libre Franklin. `baseof.html` puts `theme-aces` or `theme-studio` on `<body>` by URL, and
 the Aces rules in `style.css` are all under `.theme-aces`. Keep the studio's look plainer than Aces's.
-The studio has no logo image, only the typographic wordmark in CSS: do not draw one.
+The studio's mark is a beige-and-black 3.5-inch floppy with the name set beside it: Libre Franklin caps
+and "old" in red Lobster. The SVGs in `themes/wickedoldgames/static/images/` (`wog-*`, `favicon.svg`) are
+the source of truth and have their type outlined; use them, and do not redraw or retype the mark.
+The light lockup goes on paper, the dark one (cream on black) on dark grounds such as the Aces footer.
 
 ### The roster is generated
 

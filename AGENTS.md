@@ -15,8 +15,8 @@ hugo server     # live reload at http://localhost:1313
 hugo --minify   # production build into ./public/
 ```
 
-Pushes to `main` build the site and rsync it to Jay's Apache server, giblets, via
-`.github/workflows/deploy.yml`. **A push to `main` is a deploy to the live site.** There is no test
+Pushes to `main` build the site and deploy it to GitHub Pages via `.github/workflows/deploy.yml`,
+the workflow quetoo-www uses. `static/CNAME` names the custom domain, wickedoldgames.com. **A push to `main` is a deploy to the live site.** There is no test
 suite; verifying a change means building the site and looking at the affected page, at desktop and at
 phone width.
 

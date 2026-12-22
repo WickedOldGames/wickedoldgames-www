@@ -5,7 +5,8 @@ one-person game studio that makes [Quetoo](https://quetoo.org) and Aces: Wind in
 own section of the site, at `/aces/`.
 
 The site is a static [Hugo](https://gohugo.io) build. Every push to `main` is built by
-[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) and rsynced to an Apache server.
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) and deployed to GitHub Pages, as
+[quetoo.org](https://github.com/jdolan/quetoo-www) is. `static/CNAME` names the custom domain.
 
 ## Requirements
 

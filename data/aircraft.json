@@ -11,6 +11,17 @@
     "overview": "A French sesquiplane used mainly for reconnaissance and training, valued for its stability and visibility. It served with several Allied air services, and in 1921 Adrienne Bolland flew one across the Andes."
   },
   {
+    "id": "bristol-scout",
+    "title": "Bristol Scout C",
+    "team": "entente",
+    "debut": 1915,
+    "crew": 1,
+    "power": 60,
+    "maxSpeed": 42,
+    "ceiling": 4880,
+    "overview": "A small, fast British scout, among the first single-seaters at the front, flown by the RFC and the RNAS in 1915 and 1916 with a Lewis gun over its wing or angled out past its propeller. In one Lanoe Hawker shot down two German aircraft and forced down a third on 25 July 1915, and won the first Victoria Cross for air combat."
+  },
+  {
     "id": "caudron-g4",
     "title": "Caudron G.4",
     "team": "entente",
@@ -31,6 +42,17 @@
     "maxSpeed": 41.7,
     "ceiling": 4000,
     "overview": "A British single-seat pusher biplane, the first effectively armed British single-seat fighter. It helped the RFC contest the Fokker Eindecker in 1916, and James McCudden became an ace flying it."
+  },
+  {
+    "id": "bristol-scout-d",
+    "title": "Bristol Scout D",
+    "team": "entente",
+    "debut": 1916,
+    "crew": 1,
+    "power": 75,
+    "maxSpeed": 46.5,
+    "ceiling": 5950,
+    "overview": "The Scout C refined, the last of the Bristol Scouts, here with the 100 hp Gnome Monosoupape that fifty of the RNAS's had, which gave it 104 mph. Few had the synchronised Vickers that would have made it a fighter, and the RFC sent no more to France after the summer of 1916."
   },
   {
     "id": "nieuport-11",

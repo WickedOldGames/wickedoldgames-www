@@ -3,14 +3,9 @@ title: "Privacy"
 description: "What this website collects, and what it does not."
 ---
 
-This page is about the website, wickedoldgames.com. It is short because there is not much to say.
+## What this site does
 
-## Analytics
-
-Once the site has its analytics set up, it will use Google Analytics to count visits: which pages are
-read, roughly where from, and on what kind of browser. Google Analytics sets cookies to do that. The
-tag is only added to the live site, never to a local build, and the site works the same with it
-blocked. We do not use the numbers for anything but seeing which pages get read.
+This site uses Google Analytics, which relies on cookies.
 
 ## What it does not do
 

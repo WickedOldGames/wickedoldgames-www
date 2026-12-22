@@ -110,7 +110,7 @@ kbd {
 /* ── Studio front page ── */
 
 .studio-hero { padding: 4.5rem 0 2.5rem; }
-.studio-note { max-width: 40rem; font-size: 1.2rem; }
+.studio-note {  font-size: 1.2rem; }
 .studio-note p:last-child { margin-bottom: 0; }
 .section-label {
   font-size: 0.8rem;
@@ -134,7 +134,10 @@ kbd {
 .game-card { transition: transform 0.12s, box-shadow 0.12s; }
 .game-card-art { display: flex; align-items: center; justify-content: center; height: 200px; padding: 1.25rem; }
 .game-card-art img { max-height: 100%; width: auto; }
-.game-card-aces .game-card-art { background: #e3d4b1 url('/images/linen.jpg') center / cover; }
+.game-card-aces .game-card-art {
+  background: url('/images/aces-emblem.svg') center 38% / auto 82% no-repeat,
+              #e3d4b1 url('/images/linen-plain.jpg') center / cover;
+}
 .game-card-quetoo .game-card-art { background: #15171c; }
 .game-card-body { padding: 1.25rem 1.5rem 1.5rem; border-top: 1px solid var(--ink); flex: 1; display: flex; flex-direction: column; }
 .game-card-body h3 { margin: 0 0 0.5rem; font-size: 1.35rem; }

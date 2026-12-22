@@ -1,0 +1,9 @@
+{{- /* A screenshot from static/media/aces, opening its full size in the lightbox. In a gallery it shows its
+       960 px thumbnail; given a caption, it stands alone in the page, at full size, with the caption. */ -}}
+{{- $src := printf "/media/aces/%s" (.Get "name") -}}
+{{- $caption := .Get "caption" -}}
+{{- if $caption }}<figure class="shot-figure">{{ end }}
+<a href="{{ $src }}.jpg" class="gallery-item shot" data-full="{{ $src }}.jpg">
+  <img src="{{ $src }}{{ if not $caption }}-960{{ end }}.jpg" alt="{{ .Get "alt" | default $caption }}" loading="lazy">
+</a>
+{{- if $caption }}<figcaption>{{ $caption }}</figcaption></figure>{{ end }}

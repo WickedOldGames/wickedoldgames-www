@@ -273,6 +273,13 @@ body.theme-aces::before {
 .theme-aces .site-footer a { color: #e9b7a8; }
 .theme-aces .footer-brand p, .theme-aces .footer-links h4, .theme-aces .footer-bottom { color: #b6a88a; }
 
+/* Clips and screenshots, edged in the dark of the bars, as the panels are */
+
+.clip, .shot-figure { margin: 1.75rem 0; }
+.clip video { display: block; width: 100%; height: auto; aspect-ratio: 1600 / 848; background: var(--linen-ink); border: 2px solid var(--linen-ink); }
+.shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 2px solid var(--linen-ink); }
+.clip figcaption, .shot-figure figcaption { margin-top: 0.45rem; font-size: 0.92rem; font-style: italic; color: var(--linen-soft); }
+
 /* Aircraft */
 
 .roster-count { color: var(--linen-soft); font-style: italic; }

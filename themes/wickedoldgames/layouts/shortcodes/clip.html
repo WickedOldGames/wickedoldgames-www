@@ -1,0 +1,6 @@
+{{- /* A muted, looping clip from static/media/aces: its .mp4 and its -poster.jpg, with a caption. */ -}}
+{{- $src := printf "/media/aces/%s" (.Get "name") -}}
+<figure class="clip">
+  <video src="{{ $src }}.mp4" poster="{{ $src }}-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="{{ .Get "caption" }}"></video>
+  {{- with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

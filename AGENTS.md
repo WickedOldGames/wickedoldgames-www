@@ -6,8 +6,9 @@ oriented introduction.
 ## What this is
 
 A [Hugo](https://gohugo.io) static site for [wickedoldgames.com](https://wickedoldgames.com): the
-front page of Wicked Old Games, Jay Dolan's one-person studio, and `/aces/`, the site of its game
-Aces: Wind in the Wires. There is no build tooling beyond Hugo itself — no npm, no bundler, no SCSS.
+front page of Wicked Old Games, Jay Dolan's one-person studio; `/aces/`, the site of its game
+Aces: Wind in the Wires; `/engine/`, the Quetoo engine; and `/libraries/`, Objectively,
+ObjectivelyGPU and ObjectivelyMVC. There is no build tooling beyond Hugo itself — no npm, no bundler, no SCSS.
 CSS and JS are hand written and served as authored.
 
 ```sh
@@ -73,6 +74,12 @@ used for meta and OpenGraph tags.
 Take them from the aces README, aces-data and the game's code. Invent nothing; where a fact is not
 known, leave it out. There is no Aces release yet, so `/aces/download/` says "coming soon" and MUST
 NOT link to a download until the first `aces-v*` release exists.
+
+### Facts about the engine and the libraries
+
+`/engine/` takes its facts from the quetoo repository's README and AGENTS.md and from quetoo.org's
+docs and news. `/libraries/` takes them from the READMEs of the Objectively, ObjectivelyGPU and
+ObjectivelyMVC repositories. All four are sibling checkouts. As with Aces, invent nothing.
 
 ### Placeholders
 

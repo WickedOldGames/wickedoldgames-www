@@ -10,7 +10,8 @@ This site uses Google Analytics, which relies on cookies.
 ## What it does not do
 
 There are no accounts, no forms, no advertising and no comments here. The fonts are loaded from Google
-Fonts, so your browser asks Google's servers for them.
+Fonts, so your browser asks Google's servers for them. Trailers come from YouTube, but nothing loads from
+YouTube until you press play; then the video plays from youtube-nocookie.com.
 
 ## The games
 

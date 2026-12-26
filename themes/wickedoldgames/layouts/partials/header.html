@@ -22,6 +22,8 @@
       {{ else }}
       <li><a href="/aces/">Aces</a></li>
       <li><a href="{{ .Site.Params.quetoo }}">Quetoo</a></li>
+      <li><a href="/engine/" class="{{ if eq .RelPermalink "/engine/" }}active{{ end }}">Engine</a></li>
+      <li><a href="/libraries/" class="{{ if eq .RelPermalink "/libraries/" }}active{{ end }}">Libraries</a></li>
       <li><a href="{{ .Site.Params.youtube }}">YouTube</a></li>
       <li><a href="{{ .Site.Params.discord }}">Discord</a></li>
       <li><a href="{{ .Site.Params.sponsor }}" class="btn-sponsor"><span aria-hidden="true">♥</span> Sponsor</a></li>

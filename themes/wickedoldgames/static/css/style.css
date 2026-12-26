@@ -122,7 +122,7 @@ kbd {
   margin: 2.5rem 0 1.25rem;
 }
 .game-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-.game-card {
+.game-card, .code-card {
   display: flex;
   flex-direction: column;
   color: var(--ink);
@@ -130,8 +130,8 @@ kbd {
   border: 1px solid var(--ink);
   background: #fff;
 }
-.game-card:hover { color: var(--ink); box-shadow: 6px 6px 0 var(--ink); transform: translate(-3px, -3px); }
-.game-card { transition: transform 0.12s, box-shadow 0.12s; }
+.game-card:hover, .code-card:hover { color: var(--ink); box-shadow: 6px 6px 0 var(--ink); transform: translate(-3px, -3px); }
+.game-card, .code-card { transition: transform 0.12s, box-shadow 0.12s; }
 .game-card-art { display: flex; align-items: center; justify-content: center; height: 200px; padding: 1.25rem; }
 .game-card-art img { max-height: 100%; width: auto; }
 .game-card-aces .game-card-art {
@@ -139,10 +139,79 @@ kbd {
               #e3d4b1 url('/images/linen-plain.jpg') center / cover;
 }
 .game-card-quetoo .game-card-art { background: #15171c; }
+/* Three screenshots under a game's art, each in turn, crossfading */
+.game-card-shots { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--ink); border-top: 1px solid var(--ink); }
+.game-card-shots img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: card-shot 15s -0.6s infinite;
+}
+.game-card-shots img:nth-child(2) { animation-delay: 4.4s; }
+.game-card-shots img:nth-child(3) { animation-delay: 9.4s; }
+@keyframes card-shot {
+  0% { opacity: 0; }
+  4%, 33% { opacity: 1; }
+  37%, 100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .game-card-shots img { animation: none; }
+  .game-card-shots img:first-child { opacity: 1; }
+}
 .game-card-body { padding: 1.25rem 1.5rem 1.5rem; border-top: 1px solid var(--ink); flex: 1; display: flex; flex-direction: column; }
-.game-card-body h3 { margin: 0 0 0.5rem; font-size: 1.35rem; }
-.game-card-body p { flex: 1; }
+.game-card-body h3, .code-card h3 { margin: 0 0 0.5rem; font-size: 1.35rem; }
+.game-card-body p, .code-card p { flex: 1; }
 .game-card-go { font-weight: 600; color: var(--red); }
+/* The engine and the libraries: cards without art, under the games */
+.code-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+.code-card { padding: 1.25rem 1.5rem 1.5rem; }
+/* A feature row: a video beside its card, as the engine's trailer and the libraries' menus clip */
+.feature-row { display: grid; grid-template-columns: 3fr 2fr; gap: 1.5rem; align-items: stretch; }
+.libraries .feature-row { margin-bottom: 1.5rem; }
+.menus-clip { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--ink); border: 1px solid var(--ink); }
+.feature-note { padding: 1.25rem 1.5rem; border: 1px solid var(--rule); background: #fff; }
+.feature-note h3 { margin: 0 0 0.5rem; font-size: 1.35rem; }
+.feature-note p { margin: 0; }
+.trailer { position: relative; display: block; border: 1px solid var(--ink); background: var(--ink); color: #fff; text-decoration: none; overflow: hidden; }
+.trailer img { display: block; width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; opacity: 0.85; transition: opacity 0.12s; }
+.trailer:hover { color: #fff; }
+.trailer:hover img { opacity: 1; }
+.trailer-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 4.5rem;
+  height: 4.5rem;
+  margin: -2.25rem 0 0 -2.25rem;
+  border-radius: 50%;
+  background: var(--red);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.85);
+}
+.trailer-play::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 54%;
+  transform: translate(-50%, -50%);
+  border-style: solid;
+  border-width: 0.8rem 0 0.8rem 1.3rem;
+  border-color: transparent transparent transparent #fff;
+}
+.trailer:hover .trailer-play { background: var(--red-dark); }
+.trailer-title {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 2rem 1rem 0.75rem;
+  font-weight: 600;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+}
+.page-content .trailer { margin: 1.5rem 0; }
+.code-card-meta { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 0.8rem; color: var(--ink-soft); margin-bottom: 0.5rem; }
 .link-grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
 .link-grid a {
   display: block;
@@ -165,6 +234,8 @@ kbd {
 .page-content table { border-collapse: collapse; width: 100%; }
 .page-content th, .page-content td { text-align: left; padding: 0.45rem 0.75rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
 .page-content th { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.page-content pre { margin: 0 0 1.1rem; padding: 0.9rem 1.1rem; overflow-x: auto; border: 1px solid var(--rule); background: #fff; line-height: 1.5; }
+.page-content pre code { padding: 0; background: none; font-size: 0.85rem; }
 .table-scroll { overflow-x: auto; }
 .not-found { text-align: center; padding-top: 5rem; }
 
@@ -197,7 +268,7 @@ kbd {
 /* ── Footer ── */
 
 .site-footer { border-top: 1px solid var(--rule); background: #ebe7dc; font-size: 0.95rem; }
-.footer-container { max-width: var(--max); margin: 0 auto; padding: 2.25rem 1.25rem 1rem; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
+.footer-container { max-width: var(--max); margin: 0 auto; padding: 2.25rem 1.25rem 1rem; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 2rem; }
 .footer-brand .brand { height: 2.6rem; }
 .footer-brand p { margin: 0.75rem 0 0; color: var(--ink-soft); max-width: 24rem; }
 .footer-links h4 { margin: 0 0 0.6rem; font-size: 0.8rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); }
@@ -322,6 +393,7 @@ body.theme-aces::before {
   .theme-aces .nav-toggle { color: var(--linen-2); }
   .studio-hero { padding-top: 2.5rem; }
   .game-cards { grid-template-columns: 1fr; }
+  .feature-row { grid-template-columns: 1fr; }
   .footer-container { grid-template-columns: 1fr 1fr; }
   .footer-brand { grid-column: 1 / -1; }
   .theme-aces .page-content { margin: 1rem 0.6rem 2rem; padding: 1.5rem 1.1rem 1.75rem; }

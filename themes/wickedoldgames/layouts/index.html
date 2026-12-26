@@ -11,21 +11,80 @@
   <div class="game-cards">
     <a class="game-card game-card-aces" href="/aces/">
       <div class="game-card-art"><img src="/images/aces-wordmark.png" alt="Aces: Wind in the Wires" width="490" height="216"></div>
+      <div class="game-card-shots">
+        <img src="/media/aces/furball-sunset-960.jpg" alt="A low furball into the setting sun" width="960" height="509">
+        <img src="/media/aces/fokker-wingover-960.jpg" alt="A Fokker hauls over into the sun" width="960" height="509" loading="lazy">
+        <img src="/media/aces/gothas-climb-out-960.jpg" alt="Gothas climb away from their aerodrome" width="960" height="509" loading="lazy">
+      </div>
       <div class="game-card-body">
         <h3>Aces: Wind in the Wires</h3>
         <p>The open source World War One flight simulator.
-          <br/>Fly {{ len hugo.Data.aircraft }} aircraft in 4 theaters. Bust balloons, bomb aerodromes, bounce the enemy, and survive to tell the tale.</p>
-        <span class="game-card-go">Take off &rarr;</span>
+          <br/>Fly {{ len hugo.Data.aircraft }} aircraft in 6 theaters. Bust balloons, bomb aerodromes, bounce the enemy, and survive to tell the tale.</p>
+        <span class="game-card-go">Take Off &rarr;</span>
       </div>
     </a>
     <a class="game-card game-card-quetoo" href="{{ .Site.Params.quetoo }}">
       <div class="game-card-art"><img src="/images/quetoo-logo.png" alt="Quetoo" height="90"></div>
+      <div class="game-card-shots">
+        <img src="/media/quetoo/teleporter-960.jpg" alt="A teleporter glows at the heart of a Quetoo arena" width="960" height="540">
+        <img src="/media/quetoo/hud-960.jpg" alt="Quetoo's default HUD, mid-match" width="960" height="540" loading="lazy">
+        <img src="/media/quetoo/lava-pit-960.jpg" alt="A walkway crosses a lava pit" width="960" height="540" loading="lazy">
+      </div>
       <div class="game-card-body">
         <h3>Quetoo</h3>
         <p>The open source love letter to Quake®.
           <br/>Grab your rocket launcher and join the fray. 26 maps, 30 weapons, a million ways to die. Find out what you missed in 1996.</p>
         <span class="game-card-go">Get Owned &rarr;</span>
       </div>
+    </a>
+  </div>
+</section>
+
+<section class="engine container">
+  <h2 class="section-label">The engine</h2>
+  <div class="feature-row">
+    {{ partial "trailer.html" (dict "id" "0b_6YGUfhn0" "poster" "/media/quetoo/autumn-update-poster.jpg" "title" "Quetoo: The Autumn 2026 Update") }}
+    <a class="code-card" href="/engine/">
+      <h3>The Quetoo engine</h3>
+      <p>Born of idTech twenty years ago, Quetoo has evolved into a robust, cross-platform game engine ready for whatever you throw at it.
+        <br/>Real-time lighting with soft shadows on Metal, Vulkan and Direct3D 12, OpenAL with advanced effects, an in-game editor, sophisticated
+         AI navigation, and deep modding capabilities make it a sound choice for your indie game project.</p>
+      <span class="code-card-meta">C &middot; GPL v2</span>
+      <span class="game-card-go">Pop the Hood &rarr;</span>
+    </a>
+  </div>
+</section>
+
+<section class="libraries container">
+  <h2 class="section-label">The libraries</h2>
+  {{- /* The menus clip shows once static/media/libraries/menus.mp4 exists; until then the cards stand alone */}}
+  {{ if fileExists "static/media/libraries/menus.mp4" }}
+  <div class="feature-row">
+    <video class="menus-clip" src="/media/libraries/menus.mp4" poster="/media/libraries/menus-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Quetoo's menus, then Aces's, both built with ObjectivelyMVC"></video>
+    <div class="feature-note">
+      <h3>One toolkit, two looks</h3>
+      <p>Every menu in this clip is ObjectivelyMVC: laid out in JSON, styled with CSS, and drawn through ObjectivelyGPU. Quetoo's menus are dark glass. Aces's are doped linen. Under the paint, it's the same library.</p>
+    </div>
+  </div>
+  {{ end }}
+  <div class="code-cards">
+    <a class="code-card" href="/libraries/#objectively">
+      <h3>Objectively</h3>
+      <p>Object oriented C. Classes, inheritance, reference counting, strings, collections, threads and HTTP. No C++, and no code generation.</p>
+      <span class="code-card-meta">C &middot; Zlib &middot; Stable</span>
+      <span class="game-card-go">Write a Class &rarr;</span>
+    </a>
+    <a class="code-card" href="/libraries/#objectivelygpu">
+      <h3>ObjectivelyGPU</h3>
+      <p>Metal, Vulkan and Direct3D 12 through SDL3, without the boilerplate. Buffers, textures and pipelines that clean up after themselves.</p>
+      <span class="code-card-meta">C &middot; Zlib &middot; Beta</span>
+      <span class="game-card-go">Draw a Frame &rarr;</span>
+    </a>
+    <a class="code-card" href="/libraries/#objectivelymvc">
+      <h3>ObjectivelyMVC</h3>
+      <p>Menus, HUDs, and game UI in C, laid out in JSON and styled with CSS. A full widget set, high-DPI fonts, and it never hijacks your main loop.</p>
+      <span class="code-card-meta">C &middot; Zlib &middot; Stable</span>
+      <span class="game-card-go">Build a Menu &rarr;</span>
     </a>
   </div>
 </section>

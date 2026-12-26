@@ -1,0 +1,7 @@
+{{- /* A YouTube video behind its poster. Nothing loads from YouTube until the poster is clicked; then the
+       lightbox plays it from youtube-nocookie.com. Without script, the link opens it on YouTube. */ -}}
+<a class="trailer" href="https://www.youtube.com/watch?v={{ .id }}" data-video="https://www.youtube-nocookie.com/embed/{{ .id }}" aria-label="Play {{ .title }}">
+  <img src="{{ .poster }}" alt="" width="1280" height="720" loading="lazy">
+  <span class="trailer-play" aria-hidden="true"></span>
+  <span class="trailer-title">{{ .title }}</span>
+</a>

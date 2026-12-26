@@ -20,7 +20,7 @@ disableKinds = ['taxonomy', 'term', 'RSS']
   youtube = 'https://youtube.com/@WickedOldGames'
   itch = 'https://wickedoldgames.itch.io'
   quetoo = 'https://quetoo.org'
-  cssVersion = "4"
+  cssVersion = "5"
 
 [menu]
   [[menu.aces]]
@@ -45,6 +45,10 @@ disableKinds = ['taxonomy', 'term', 'RSS']
     weight = 5
 
 [markup]
+  # Highlighting emits classes, not inline colors, and style.css styles none of them: code is ink on white,
+  # as plain as the studio's pages.
+  [markup.highlight]
+    noClasses = false
   [markup.tableOfContents]
     startLevel = 2
     endLevel = 3

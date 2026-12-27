@@ -367,7 +367,9 @@ body.theme-aces::before {
 .aircraft-page .aircraft-debut { font-size: 1.7rem; }
 .aircraft-page .aircraft-stats { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); font-size: 1rem; margin: 1.25rem 0; }
 .aircraft-page .aircraft-stats small { display: inline; margin-left: 0.4rem; }
-.aircraft-page .aircraft-source { align-items: center; font-size: 0.92rem; line-height: 1.5; }
+/* Who made the model, in its corner of the viewer, which can still be dragged from there */
+.aircraft-page .aircraft-source { left: 0; align-items: center; max-width: 60%; line-height: 1.4; text-align: left; }
+.aircraft-page .aircraft-source a { pointer-events: auto; }
 
 /* Where a model came from: a badge like a cockade, with the source's letters */
 .source { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--badge); box-shadow: inset 0 0 0 2px var(--badge), inset 0 0 0 3px var(--linen-2); color: #fff; font: 700 0.72rem/1 var(--stencil); }
@@ -433,6 +435,8 @@ body.theme-aces::before {
   .footer-brand { grid-column: 1 / -1; }
   .theme-aces .page-content { margin: 1rem 0.6rem 2rem; padding: 1.5rem 1.1rem 1.75rem; }
   .aircraft-page .viewer { margin: -1.5rem -1.1rem 1.25rem; }
+  .aircraft-page .aircraft-source { max-width: none; }
+  .viewer-status, .viewer-hint { top: 0.8rem; bottom: auto; left: 0; }
   .doc-figure-right, .doc-figure-left { float: none; max-width: 100%; margin: 1rem 0; }
   .gallery { grid-template-columns: 1fr; }
 }

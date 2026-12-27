@@ -33,7 +33,8 @@
 .viewer.shown canvas { opacity: 1; }
 .viewer-picture { padding: 8%; object-fit: contain; }
 .viewer.shown .viewer-picture { visibility: hidden; }
-.viewer p { position: absolute; left: 0; right: 0; bottom: 0.8rem; margin: 0; padding: 0 1rem; font-size: 0.9rem; color: var(--soft); pointer-events: none; }
+.viewer p { position: absolute; bottom: 0.8rem; margin: 0; padding: 0 1rem; font-size: 0.9rem; color: var(--soft); pointer-events: none; }
+.viewer-status, .viewer-hint { right: 0; }
 .viewer-hint { opacity: 0; transition: opacity 0.4s; }
 .viewer.shown:not(.handled) .viewer-hint { opacity: 1; }
 

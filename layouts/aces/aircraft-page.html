@@ -11,6 +11,10 @@
     <canvas></canvas>
     <p class="viewer-status" role="status"></p>
     <p class="viewer-hint">Drag to turn it. To zoom, click it and scroll, or pinch.</p>
+    <p class="aircraft-source">
+      <span class="source source-{{ $aircraft.source }}" aria-hidden="true">{{ $source.badge }}</span>
+      <span>Original model by {{ $aircraft.maker | default "an unknown maker" }}, from <a href="{{ $source.url }}">{{ $source.name }}</a>.</span>
+    </p>
   </div>
 
   <header>
@@ -20,10 +24,6 @@
   <p class="aircraft-lead">{{ $aircraft.overview }}</p>
   {{ partial "aircraft-figures.html" $aircraft }}
   {{ .Content }}
-  <p class="aircraft-source">
-    <span class="source source-{{ $aircraft.source }}" aria-hidden="true">{{ $source.badge }}</span>
-    <span>Original model by {{ $aircraft.maker | default "an unknown maker" }}, from <a href="{{ $source.url }}">{{ $source.name }}</a>.</span>
-  </p>
 </div>
 <script type="module" src="/js/viewer.js?v={{ .Site.Params.cssVersion }}"></script>
 {{ end }}

@@ -362,6 +362,7 @@ body.theme-aces::before {
 .aircraft header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--linen-border); margin-bottom: 0.6rem; }
 .aircraft h3 { margin: 0 0 0.3rem; font-family: var(--stencil); font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; font-size: 1.15rem; }
 .aircraft-debut { font-family: var(--stencil); color: var(--red); }
+.aircraft-picture { display: block; width: 100%; height: 10rem; object-fit: contain; margin-bottom: 0.6rem; }
 .aircraft-overview { font-size: 0.92rem; line-height: 1.5; flex: 1; }
 .aircraft-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.4rem 1rem; margin: 0.4rem 0 0; font-size: 0.9rem; }
 .aircraft-stats div { display: flex; justify-content: space-between; gap: 0.5rem; border-bottom: 1px dotted var(--linen-border); }

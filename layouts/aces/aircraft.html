@@ -18,6 +18,11 @@
           <h3>{{ .title }}</h3>
           <span class="aircraft-debut">{{ .debut }}</span>
         </header>
+        {{ with (resources.Get (printf "aircraft/%s.webp" .id)) }}
+        <img class="aircraft-picture" src="{{ .RelPermalink }}" alt="" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">
+        {{ else }}
+        {{ errorf "The hangar has no picture of %s: see scripts/pictures.py" .id }}
+        {{ end }}
         <p class="aircraft-overview">{{ .overview }}</p>
         <dl class="aircraft-stats">
           <div><dt>Crew</dt><dd>{{ .crew }}</dd></div>

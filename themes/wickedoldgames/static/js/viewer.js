@@ -3,13 +3,14 @@
  * once a visitor chooses something with a `data-model`: a page that is only read never fetches either.
  */
 import {
-  BackSide, Box3, Color, DirectionalLight, Mesh, NeutralToneMapping, PerspectiveCamera, PMREMGenerator, Scene, ShaderMaterial,
-  SphereGeometry, Vector3, WebGLRenderer, GLTFLoader, MeshoptDecoder, OrbitControls,
+  BackSide, Box3, Color, DirectionalLight, Mesh, NeutralToneMapping, PerspectiveCamera, PMREMGenerator, Quaternion, Scene,
+  ShaderMaterial, SphereGeometry, Vector3, WebGLRenderer, GLTFLoader, MeshoptDecoder, OrbitControls,
 } from './vendor/three-0.188.0.js';
 
 const FOV = 30;
 
 let renderer, scene, camera, controls, sun, model;
+const sunward = new Vector3(), framed = new Quaternion(), lit = new Quaternion(), turned = new Quaternion();
 let shown = 0; // which of the models asked for is wanted: one that comes after another was chosen is dropped
 
 /** The light of the sky: bright overhead, brighter at the horizon, and the ground's below. */
@@ -43,7 +44,7 @@ function setUp(canvas) {
   renderer.toneMapping = NeutralToneMapping;
   renderer.toneMappingExposure = 1.35;
   renderer.shadowMap.enabled = true;
-  renderer.shadowMap.autoUpdate = false; // neither the sun nor the model moves: frame() draws it once
+  renderer.shadowMap.autoUpdate = false; // light() draws it again as the model turns
 
   scene = new Scene();
   scene.environment = skyLight(renderer);
@@ -71,7 +72,21 @@ function draw() {
     camera.updateProjectionMatrix();
   }
   controls.update();
+  light();
   renderer.render(scene, camera);
+}
+
+/**
+ * Keeps the sun and the sky where they are to the visitor. They turn the model, as they see it, though it is the camera
+ * that goes round: so the lights go round with it, and the model's shadows move over it.
+ */
+function light() {
+  if (camera.quaternion.equals(lit)) return;
+  lit.copy(camera.quaternion);
+  turned.copy(framed).invert().premultiply(lit);
+  sun.position.copy(sunward).applyQuaternion(turned).add(sun.target.position);
+  scene.environmentRotation.setFromQuaternion(turned);
+  renderer.shadowMap.needsUpdate = true;
 }
 
 /**
@@ -106,11 +121,14 @@ function frame(model) {
   controls.maxDistance = distance * 2;
 
   sun.target.position.copy(center);
-  sun.position.copy(center).add(new Vector3(0.45, 1, -0.55).normalize().multiplyScalar(radius * 2));
+  sunward.set(0.45, 1, -0.55).normalize().multiplyScalar(radius * 2);
   Object.assign(sun.shadow.camera, { left: -radius, right: radius, top: radius, bottom: -radius, near: radius, far: radius * 3 });
   sun.shadow.camera.updateProjectionMatrix();
   sun.shadow.normalBias = radius / 1000;
-  renderer.shadowMap.needsUpdate = true;
+
+  camera.lookAt(center);
+  framed.copy(camera.quaternion);
+  lit.set(0, 0, 0, 0); // so that the next frame lights it
 
   controls.autoRotate = !matchMedia('(prefers-reduced-motion: reduce)').matches;
 }

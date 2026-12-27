@@ -89,8 +89,8 @@ name the file for the version:
 
 ```js
 export {
-  BackSide, Box3, Color, DirectionalLight, Mesh, NeutralToneMapping, PerspectiveCamera, PMREMGenerator, Scene, ShaderMaterial,
-  SphereGeometry, Vector3, WebGLRenderer,
+  BackSide, Box3, Color, DirectionalLight, Mesh, NeutralToneMapping, PerspectiveCamera, PMREMGenerator, Quaternion, Scene,
+  ShaderMaterial, SphereGeometry, Vector3, WebGLRenderer,
 } from 'three';
 export { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 export { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';

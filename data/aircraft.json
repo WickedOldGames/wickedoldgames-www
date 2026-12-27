@@ -8,7 +8,10 @@
     "power": 60,
     "maxSpeed": 29.4,
     "ceiling": 4000,
-    "overview": "A French sesquiplane used mainly for reconnaissance and training, valued for its stability and visibility. It served with several Allied air services, and in 1921 Adrienne Bolland flew one across the Andes."
+    "overview": "A French sesquiplane used mainly for reconnaissance and training, valued for its stability and visibility. It served with several Allied air services, and in 1921 Adrienne Bolland flew one across the Andes.",
+    "model": "caudron-g3",
+    "source": "flightgear",
+    "maker": "Emmanuel Baranger"
   },
   {
     "id": "bristol-scout",
@@ -19,7 +22,10 @@
     "power": 60,
     "maxSpeed": 42,
     "ceiling": 4880,
-    "overview": "A small, fast British scout, among the first single-seaters at the front, flown by the RFC and the RNAS in 1915 and 1916 with a Lewis gun over its wing or angled out past its propeller. In one Lanoe Hawker shot down two German aircraft and forced down a third on 25 July 1915, and won the first Victoria Cross for air combat."
+    "overview": "A small, fast British scout, among the first single-seaters at the front, flown by the RFC and the RNAS in 1915 and 1916 with a Lewis gun over its wing or angled out past its propeller. In one Lanoe Hawker shot down two German aircraft and forced down a third on 25 July 1915, and won the first Victoria Cross for air combat.",
+    "model": "bristol-scout",
+    "source": "flightgear",
+    "maker": "Lester Boffo, 3DP and ArgonV"
   },
   {
     "id": "caudron-g4",
@@ -30,7 +36,10 @@
     "power": 120,
     "maxSpeed": 34.4,
     "ceiling": 4300,
-    "overview": "A French twin-engined biplane used for bombing and reconnaissance, one of the first twin-engined aircraft in wide use. René Fonck scored his first confirmed victories flying it."
+    "overview": "A French twin-engined biplane used for bombing and reconnaissance, one of the first twin-engined aircraft in wide use. René Fonck scored his first confirmed victories flying it.",
+    "model": "caudron-g4",
+    "source": "flightgear",
+    "maker": "Emmanuel Baranger"
   },
   {
     "id": "airco-dh2",
@@ -41,7 +50,10 @@
     "power": 75,
     "maxSpeed": 41.7,
     "ceiling": 4000,
-    "overview": "A British single-seat pusher biplane, the first effectively armed British single-seat fighter. It helped the RFC contest the Fokker Eindecker in 1916, and James McCudden became an ace flying it."
+    "overview": "A British single-seat pusher biplane, the first effectively armed British single-seat fighter. It helped the RFC contest the Fokker Eindecker in 1916, and James McCudden became an ace flying it.",
+    "model": "airco-dh2",
+    "source": "flightgear",
+    "maker": "Emmanuel Baranger"
   },
   {
     "id": "bristol-scout-d",
@@ -53,7 +65,9 @@
     "maxSpeed": 46.5,
     "ceiling": 5950,
     "overview": "The Scout C refined, the last of the Bristol Scouts, here with the 100 hp Gnome Monosoupape that fifty of the RNAS's had, which gave it 104 mph. Few had the synchronised Vickers that would have made it a fighter, and the RFC sent no more to France after the summer of 1916.",
-    "model": "bristol-scout"
+    "model": "bristol-scout",
+    "source": "flightgear",
+    "maker": "Lester Boffo, 3DP and ArgonV"
   },
   {
     "id": "nieuport-11",
@@ -64,7 +78,10 @@
     "power": 60,
     "maxSpeed": 43.3,
     "ceiling": 4800,
-    "overview": "A small French sesquiplane nicknamed the Bébé. Its performance over the Fokker Eindecker helped the French win air superiority during the Battle of Verdun."
+    "overview": "A small French sesquiplane nicknamed the Bébé. Its performance over the Fokker Eindecker helped the French win air superiority during the Battle of Verdun.",
+    "model": "nieuport-11",
+    "source": "flightgear",
+    "maker": "Emmanuel Baranger"
   },
   {
     "id": "nieuport-17",
@@ -75,7 +92,10 @@
     "power": 82,
     "maxSpeed": 47.2,
     "ceiling": 5300,
-    "overview": "An improved French sesquiplane with better climb and manoeuvrability. Georges Guynemer, Albert Ball and Billy Bishop all flew it, and it was used by the Escadrille Lafayette."
+    "overview": "An improved French sesquiplane with better climb and manoeuvrability. Georges Guynemer, Albert Ball and Billy Bishop all flew it, and it was used by the Escadrille Lafayette.",
+    "model": "nieuport-17",
+    "source": "x-plane",
+    "maker": "Paolo Matricardi and Dan Hopgood"
   },
   {
     "id": "raf-be12",
@@ -86,7 +106,10 @@
     "power": 112,
     "maxSpeed": 45.6,
     "ceiling": 3800,
-    "overview": "The B.E.2c with the 150 hp RAF 4a air-cooled V-12 and a single seat, built to fight, in service with Nos. 19 and 21 Squadrons in France from August 1916 and withdrawn in March 1917. Its synchronised Vickers sat on the port side, and it carried up to 336 lb of bombs. It was stable, and no more manoeuvrable than the B.E.2c: Lieutenant Watkins of No. 37 Squadron shot down the Zeppelin L 48 in one in June 1917."
+    "overview": "The B.E.2c with the 150 hp RAF 4a air-cooled V-12 and a single seat, built to fight, in service with Nos. 19 and 21 Squadrons in France from August 1916 and withdrawn in March 1917. Its synchronised Vickers sat on the port side, and it carried up to 336 lb of bombs. It was stable, and no more manoeuvrable than the B.E.2c: Lieutenant Watkins of No. 37 Squadron shot down the Zeppelin L 48 in one in June 1917.",
+    "model": "raf-be12",
+    "source": "flightgear",
+    "maker": "Lester Boffo, 3DP and ArgonV"
   },
   {
     "id": "spad-s7",
@@ -97,7 +120,10 @@
     "power": 110,
     "maxSpeed": 53.3,
     "ceiling": 5500,
-    "overview": "A French single-seat fighter, sturdy and good in a dive. Georges Guynemer and Francesco Baracca flew it, but its single machine gun was outgunned by German fighters carrying two."
+    "overview": "A French single-seat fighter, sturdy and good in a dive. Georges Guynemer and Francesco Baracca flew it, but its single machine gun was outgunned by German fighters carrying two.",
+    "model": "spad-s7",
+    "source": "flightgear",
+    "maker": "Emmanuel Baranger"
   },
   {
     "id": "sopwith-strutter",
@@ -108,7 +134,10 @@
     "power": 97,
     "maxSpeed": 46,
     "ceiling": 4700,
-    "overview": "A British two-seater, the first in British service with a gun that fired through its airscrew, which reached the front in April 1916 with the RNAS and in July with the RFC. Its pilot had a Vickers and his observer a Lewis on a Scarff ring, and it carried light bombs. The French built it in thousands."
+    "overview": "A British two-seater, the first in British service with a gun that fired through its airscrew, which reached the front in April 1916 with the RNAS and in July with the RFC. Its pilot had a Vickers and his observer a Lewis on a Scarff ring, and it carried light bombs. The French built it in thousands.",
+    "model": "sopwith-strutter",
+    "source": "sketchfab",
+    "maker": "mgg8"
   },
   {
     "id": "sopwith-pup",
@@ -119,7 +148,10 @@
     "power": 59,
     "maxSpeed": 50,
     "ceiling": 5300,
-    "overview": "A light British single-seater with one Vickers and an 80 hp rotary, much liked for how it handled, which held its height in a turn against faster German fighters. It reached the front with No. 8 Squadron RNAS in October 1916."
+    "overview": "A light British single-seater with one Vickers and an 80 hp rotary, much liked for how it handled, which held its height in a turn against faster German fighters. It reached the front with No. 8 Squadron RNAS in October 1916.",
+    "model": "sopwith-pup",
+    "source": "sketchfab",
+    "maker": "mgg8"
   },
   {
     "id": "sopwith-triplane",
@@ -130,7 +162,10 @@
     "power": 97,
     "maxSpeed": 52.3,
     "ceiling": 6000,
-    "overview": "The first military triplane to see operational service, flown by the Royal Naval Air Service. Its climb and agility impressed German pilots, and the all-Canadian Black Flight of No. 10 Naval Squadron was among its best-known users."
+    "overview": "The first military triplane to see operational service, flown by the Royal Naval Air Service. Its climb and agility impressed German pilots, and the all-Canadian Black Flight of No. 10 Naval Squadron was among its best-known users.",
+    "model": "sopwith-triplane",
+    "source": "x-plane",
+    "maker": "BSquared18"
   },
   {
     "id": "breguet-14",
@@ -141,7 +176,10 @@
     "power": 224,
     "maxSpeed": 51,
     "ceiling": 5500,
-    "overview": "A French two-seat bomber and reconnaissance biplane, one of the first mass-produced aircraft with much aluminium in its structure. It was flown by French, American and Belgian crews, and it was known for its speed."
+    "overview": "A French two-seat bomber and reconnaissance biplane, one of the first mass-produced aircraft with much aluminium in its structure. It was flown by French, American and Belgian crews, and it was known for its speed.",
+    "model": "breguet-14",
+    "source": "flightgear",
+    "maker": "Emmanuel Baranger"
   },
   {
     "id": "caproni-ca3",
@@ -152,7 +190,10 @@
     "power": 336,
     "maxSpeed": 38,
     "ceiling": 4100,
-    "overview": "An Italian three-engined heavy bomber, the most-produced of the Caproni Ca. series with roughly 250 to 300 built. It was used by the Italian Army and Navy, and by the French and American forces."
+    "overview": "An Italian three-engined heavy bomber, the most-produced of the Caproni Ca. series with roughly 250 to 300 built. It was used by the Italian Army and Navy, and by the French and American forces.",
+    "model": "caproni-ca3",
+    "source": "flightgear",
+    "maker": "Emmanuel Baranger"
   },
   {
     "id": "raf-se5a",
@@ -163,7 +204,10 @@
     "power": 149,
     "maxSpeed": 61,
     "ceiling": 6700,
-    "overview": "A British fighter, fast and strong, whose stable airframe made it a steady gun platform rather than a nimble dogfighter. Aces such as Mannock, McCudden and Bishop flew it."
+    "overview": "A British fighter, fast and strong, whose stable airframe made it a steady gun platform rather than a nimble dogfighter. Aces such as Mannock, McCudden and Bishop flew it.",
+    "model": "raf-se5a",
+    "source": "flightgear",
+    "maker": "Emmanuel Baranger"
   },
   {
     "id": "spad-s13",
@@ -174,7 +218,10 @@
     "power": 164,
     "maxSpeed": 62.2,
     "ceiling": 6600,
-    "overview": "A French fighter with two machine guns and a strong airframe, one of the most-produced fighters of the war. It equipped most French fighter squadrons, and René Fonck scored 75 victories in it."
+    "overview": "A French fighter with two machine guns and a strong airframe, one of the most-produced fighters of the war. It equipped most French fighter squadrons, and René Fonck scored 75 victories in it.",
+    "model": "spad-s13",
+    "source": "x-plane",
+    "maker": "Paolo Matricardi"
   },
   {
     "id": "sopwith-camel",
@@ -185,7 +232,10 @@
     "power": 88,
     "maxSpeed": 53.2,
     "ceiling": 5800,
-    "overview": "A British fighter famous for its agility in a dogfight, though hard to fly for novices. It is credited with more kills than any other Allied fighter of the war, and Billy Barker scored 46 victories in one."
+    "overview": "A British fighter famous for its agility in a dogfight, though hard to fly for novices. It is credited with more kills than any other Allied fighter of the war, and Billy Barker scored 46 victories in one.",
+    "model": "sopwith-camel",
+    "source": "flightgear",
+    "maker": "AJ MacLeod and Vivian Meazza"
   },
   {
     "id": "ansaldo-sva5",
@@ -196,7 +246,10 @@
     "power": 153,
     "maxSpeed": 61.1,
     "ceiling": 6000,
-    "overview": "An Italian reconnaissance biplane, fast and with good range and ceiling, that could also carry bombs. The 87th Squadriglia flew it on Gabriele D'Annunzio's 1918 propaganda flight over Vienna."
+    "overview": "An Italian reconnaissance biplane, fast and with good range and ceiling, that could also carry bombs. The 87th Squadriglia flew it on Gabriele D'Annunzio's 1918 propaganda flight over Vienna.",
+    "model": "ansaldo-sva5",
+    "source": "flightgear",
+    "maker": "Emmanuel Baranger"
   },
   {
     "id": "handley-page-o400",
@@ -207,7 +260,10 @@
     "power": 536,
     "maxSpeed": 43.6,
     "ceiling": 2590,
-    "overview": "A British heavy bomber, one of the largest aircraft of its time, used for night and strategic bombing by the RNAS and RAF. Handley Page Transport later flew converted versions as airliners."
+    "overview": "A British heavy bomber, one of the largest aircraft of its time, used for night and strategic bombing by the RNAS and RAF. Handley Page Transport later flew converted versions as airliners.",
+    "model": "handley-page-o400",
+    "source": "flightgear",
+    "maker": "Emmanuel Baranger"
   },
   {
     "id": "nieuport-28",
@@ -218,7 +274,10 @@
     "power": 119,
     "maxSpeed": 54.4,
     "ceiling": 5200,
-    "overview": "A French rotary-engined fighter, slim and fast, which the French passed over for the SPAD S.XIII, and the first fighter of the American pursuit squadrons. In it Douglas Campbell and Alan Winslow of the 94th Aero Squadron, the Hat in the Ring, scored the AEF's first victories on 14 April 1918, and Eddie Rickenbacker became an ace."
+    "overview": "A French rotary-engined fighter, slim and fast, which the French passed over for the SPAD S.XIII, and the first fighter of the American pursuit squadrons. In it Douglas Campbell and Alan Winslow of the 94th Aero Squadron, the Hat in the Ring, scored the AEF's first victories on 14 April 1918, and Eddie Rickenbacker became an ace.",
+    "model": "nieuport-28",
+    "source": "unknown",
+    "maker": null
   },
   {
     "id": "sopwith-dolphin",
@@ -229,7 +288,10 @@
     "power": 149,
     "maxSpeed": 58,
     "ceiling": 6400,
-    "overview": "A British fighter with back-staggered wings, its pilot's head above the upper one for the view. Two synchronised Vickers, and two Lewis aimed up and forward from its centre section, which fire with the second trigger. It reached Nos. 19 and 79 Squadrons in February 1918."
+    "overview": "A British fighter with back-staggered wings, its pilot's head above the upper one for the view. Two synchronised Vickers, and two Lewis aimed up and forward from its centre section, which fire with the second trigger. It reached Nos. 19 and 79 Squadrons in February 1918.",
+    "model": "sopwith-dolphin",
+    "source": "sketchfab",
+    "maker": "mgg8"
   },
   {
     "id": "sopwith-snipe",
@@ -240,7 +302,10 @@
     "power": 172,
     "maxSpeed": 56,
     "ceiling": 5900,
-    "overview": "The Camel's successor, with a 230 hp Bentley rotary and two Vickers, which reached No. 43 Squadron at the end of August 1918 and fought only the war's last weeks, in which William Barker won the Victoria Cross in one."
+    "overview": "The Camel's successor, with a 230 hp Bentley rotary and two Vickers, which reached No. 43 Squadron at the end of August 1918 and fought only the war's last weeks, in which William Barker won the Victoria Cross in one.",
+    "model": "sopwith-snipe",
+    "source": "sketchfab",
+    "maker": "mgg8"
   },
   {
     "id": "albatros-b2",
@@ -251,7 +316,10 @@
     "power": 89,
     "maxSpeed": 33.3,
     "ceiling": 3000,
-    "overview": "An unarmed two-seat reconnaissance biplane, stable and rugged, among the most important German aircraft of the war's first year. It served on as a trainer long after."
+    "overview": "An unarmed two-seat reconnaissance biplane, stable and rugged, among the most important German aircraft of the war's first year. It served on as a trainer long after.",
+    "model": "albatros-b2",
+    "source": "flightgear",
+    "maker": "Emmanuel Baranger"
   },
   {
     "id": "fokker-e3",
@@ -262,7 +330,10 @@
     "power": 75,
     "maxSpeed": 38.9,
     "ceiling": 3300,
-    "overview": "The main variant of the Fokker Eindecker, which reached the Western Front in December 1915. It was the first German fighter to arrive in numbers, and it formed the first specialist German fighter units."
+    "overview": "The main variant of the Fokker Eindecker, which reached the Western Front in December 1915. It was the first German fighter to arrive in numbers, and it formed the first specialist German fighter units.",
+    "model": "fokker-e3",
+    "source": "flightgear",
+    "maker": "Emmanuel Baranger"
   },
   {
     "id": "albatros-c3",
@@ -273,7 +344,10 @@
     "power": 120,
     "maxSpeed": 38.9,
     "ceiling": 3350,
-    "overview": "An armed German reconnaissance two-seater, with a synchronised Spandau for its pilot and a Parabellum on a ring for its observer, which reached the front in December 1915 and replaced the B.II. It spotted for the artillery, photographed the lines and dropped light bombs, and was praised for its handling. It was relegated to secondary duties in mid-1917."
+    "overview": "An armed German reconnaissance two-seater, with a synchronised Spandau for its pilot and a Parabellum on a ring for its observer, which reached the front in December 1915 and replaced the B.II. It spotted for the artillery, photographed the lines and dropped light bombs, and was praised for its handling. It was relegated to secondary duties in mid-1917.",
+    "model": "albatros-c3",
+    "source": "flightgear",
+    "maker": "Lester Boffo and the artists of Fighter Squadron-WWI"
   },
   {
     "id": "albatros-d1",
@@ -284,7 +358,10 @@
     "power": 120,
     "maxSpeed": 48.6,
     "ceiling": 5180,
-    "overview": "The first of the Albatros fighters, a German biplane with two guns and a Mercedes D.III of 160 hp, which Jasta 2 received on 16 September 1916. It outclassed the DH.2 and the Nieuport 17 until the SPAD S.VII answered, and the D.II and D.III that followed it soon replaced it."
+    "overview": "The first of the Albatros fighters, a German biplane with two guns and a Mercedes D.III of 160 hp, which Jasta 2 received on 16 September 1916. It outclassed the DH.2 and the Nieuport 17 until the SPAD S.VII answered, and the D.II and D.III that followed it soon replaced it.",
+    "model": "albatros-d1",
+    "source": "flightgear",
+    "maker": "Lester Boffo"
   },
   {
     "id": "albatros-d3",
@@ -295,7 +372,10 @@
     "power": 127,
     "maxSpeed": 48.6,
     "ceiling": 5500,
-    "overview": "A German sesquiplane fighter, with two guns, that reached the Jagdstaffeln in December 1916. It gave them the air in Bloody April, and the D.V that followed it offered so little more that many pilots kept it. Its single-spar lower wing could fail in a dive."
+    "overview": "A German sesquiplane fighter, with two guns, that reached the Jagdstaffeln in December 1916. It gave them the air in Bloody April, and the D.V that followed it offered so little more that many pilots kept it. Its single-spar lower wing could fail in a dive.",
+    "model": "albatros-d3",
+    "source": "flightgear",
+    "maker": "ArgonV and the artists of Fighter Squadron-WWI"
   },
   {
     "id": "halberstadt-d3",
@@ -306,7 +386,10 @@
     "power": 88,
     "maxSpeed": 40.3,
     "ceiling": 5600,
-    "overview": "The Halberstadt D.II with an Argus As.II in place of its Mercedes, which reached the Jagdstaffeln in the autumn of 1916 and flew beside the first Albatros fighters. Strong, stable and easy to fly, with one gun, it was let down by its pilot's view forward. Boelcke and Richthofen both flew the Halberstadt."
+    "overview": "The Halberstadt D.II with an Argus As.II in place of its Mercedes, which reached the Jagdstaffeln in the autumn of 1916 and flew beside the first Albatros fighters. Strong, stable and easy to fly, with one gun, it was let down by its pilot's view forward. Boelcke and Richthofen both flew the Halberstadt.",
+    "model": "halberstadt-d3",
+    "source": "cgtrader",
+    "maker": null
   },
   {
     "id": "aeg-g4",
@@ -317,7 +400,10 @@
     "power": 388,
     "maxSpeed": 45.8,
     "ceiling": 4500,
-    "overview": "A German twin-engined tactical bomber that reached the front early in 1917, smaller than the Gotha, which flew short raids, mostly by night, with a gunner in its nose who aimed its bombs and another behind the pilot. It carried 400 kg of bombs."
+    "overview": "A German twin-engined tactical bomber that reached the front early in 1917, smaller than the Gotha, which flew short raids, mostly by night, with a gunner in its nose who aimed its bombs and another behind the pilot. It carried 400 kg of bombs.",
+    "model": "aeg-g4",
+    "source": "sketchfab",
+    "maker": "mgg8"
   },
   {
     "id": "albatros-d5",
@@ -328,7 +414,10 @@
     "power": 150,
     "maxSpeed": 51.9,
     "ceiling": 5800,
-    "overview": "An improved Albatros D.V, and the main German fighter until the Fokker D.VII arrived in mid-1918. Its wing structure had problems that were only partly fixed."
+    "overview": "An improved Albatros D.V, and the main German fighter until the Fokker D.VII arrived in mid-1918. Its wing structure had problems that were only partly fixed.",
+    "model": "albatros-d5",
+    "source": "x-plane",
+    "maker": "W. E. Stephens and Kurt Schwabauer"
   },
   {
     "id": "fokker-dr1",
@@ -339,7 +428,10 @@
     "power": 82,
     "maxSpeed": 51.4,
     "ceiling": 6100,
-    "overview": "A German triplane fighter prized for its manoeuvrability, though its wings were prone to structural failure. Manfred von Richthofen flew one in the last months of his career, until he was killed in April 1918."
+    "overview": "A German triplane fighter prized for its manoeuvrability, though its wings were prone to structural failure. Manfred von Richthofen flew one in the last months of his career, until he was killed in April 1918.",
+    "model": "fokker-dr1",
+    "source": "flightgear",
+    "maker": "Erik Hofman"
   },
   {
     "id": "gotha-g5",
@@ -350,7 +442,10 @@
     "power": 388,
     "maxSpeed": 38.9,
     "ceiling": 4500,
-    "overview": "A German heavy bomber used mainly for night bombing, of which about 205 were built. Its fuel tanks were moved into the fuselage, and its \"Gotha tunnel\" let a rear gun cover the blind spot beneath it."
+    "overview": "A German heavy bomber used mainly for night bombing, of which about 205 were built. Its fuel tanks were moved into the fuselage, and its \"Gotha tunnel\" let a rear gun cover the blind spot beneath it.",
+    "model": "gotha-g5",
+    "source": "flightgear",
+    "maker": "Emmanuel Baranger"
   },
   {
     "id": "pfalz-d3",
@@ -361,7 +456,10 @@
     "power": 130,
     "maxSpeed": 45.8,
     "ceiling": 5180,
-    "overview": "A German fighter that reached front-line units in August 1917, mostly with Bavarian Jastas. Its strong twin-spar lower wing let it dive hard and made it good at attacking observation balloons."
+    "overview": "A German fighter that reached front-line units in August 1917, mostly with Bavarian Jastas. Its strong twin-spar lower wing let it dive hard and made it good at attacking observation balloons.",
+    "model": "pfalz-d3",
+    "source": "x-plane",
+    "maker": "Timothy Rogers and Dan Hopgood"
   },
   {
     "id": "rumpler-c4",
@@ -372,7 +470,10 @@
     "power": 190,
     "maxSpeed": 47.5,
     "ceiling": 6400,
-    "overview": "An armed German reconnaissance two-seater that reached the front in February 1917, fast for its kind and able to climb very high, with a synchronised Spandau for its pilot and a Parabellum on a ring for its observer. It carried 100 kg of light bombs."
+    "overview": "An armed German reconnaissance two-seater that reached the front in February 1917, fast for its kind and able to climb very high, with a synchronised Spandau for its pilot and a Parabellum on a ring for its observer. It carried 100 kg of light bombs.",
+    "model": "rumpler-c4",
+    "source": "sketchfab",
+    "maker": "mgg8"
   },
   {
     "id": "staaken-r6",
@@ -383,7 +484,10 @@
     "power": 776,
     "maxSpeed": 37.5,
     "ceiling": 4320,
-    "overview": "A German giant bomber with four engines, two in each nacelle, and a span of 42 m, that bombed England from the fields about Ghent and reached the front in the summer of 1917. Its two pilots sat in an enclosed cabin, with a gunner in its nose, one on its back and one beneath it. It carried up to 2,000 kg of bombs."
+    "overview": "A German giant bomber with four engines, two in each nacelle, and a span of 42 m, that bombed England from the fields about Ghent and reached the front in the summer of 1917. Its two pilots sat in an enclosed cabin, with a gunner in its nose, one on its back and one beneath it. It carried up to 2,000 kg of bombs.",
+    "model": "staaken-r6",
+    "source": "sketchfab",
+    "maker": "mgg8"
   },
   {
     "id": "fokker-d7",
@@ -394,7 +498,10 @@
     "power": 134,
     "maxSpeed": 52.5,
     "ceiling": 6000,
-    "overview": "A German fighter of which about 3,300 were built. Pilots praised its climb, manoeuvrability and gentle stall, and Erich Löwenhardt and Hermann Göring both scored victories with it."
+    "overview": "A German fighter of which about 3,300 were built. Pilots praised its climb, manoeuvrability and gentle stall, and Erich Löwenhardt and Hermann Göring both scored victories with it.",
+    "model": "fokker-d7",
+    "source": "cgtrader",
+    "maker": null
   },
   {
     "id": "fokker-d7f",
@@ -406,7 +513,9 @@
     "maxSpeed": 55.5,
     "ceiling": 7000,
     "overview": "The D.VII fitted with the BMW IIIa, an over-compressed engine that held its power at altitude and climbed far better. It reached Jasta 11 and other front-line units from mid-1918.",
-    "model": "fokker-d7"
+    "model": "fokker-d7",
+    "source": "cgtrader",
+    "maker": null
   },
   {
     "id": "fokker-d8",
@@ -417,7 +526,10 @@
     "power": 82,
     "maxSpeed": 56.7,
     "ceiling": 7000,
-    "overview": "A German parasol monoplane fighter on the Dr.I's rotary engine, agile and quick to climb. Jasta 6 received the first in August 1918, and they were grounded when their wings failed, until the autumn."
+    "overview": "A German parasol monoplane fighter on the Dr.I's rotary engine, agile and quick to climb. Jasta 6 received the first in August 1918, and they were grounded when their wings failed, until the autumn.",
+    "model": "fokker-d8",
+    "source": "sketchfab",
+    "maker": "Jonpupu"
   },
   {
     "id": "siemens-schuckert-d4",
@@ -428,6 +540,9 @@
     "power": 120,
     "maxSpeed": 52.8,
     "ceiling": 8000,
-    "overview": "A late-war German fighter, of which only 123 were completed. Its exceptional climb and high ceiling let it outperform the Fokker D.VII above about 4,000 metres."
+    "overview": "A late-war German fighter, of which only 123 were completed. Its exceptional climb and high ceiling let it outperform the Fokker D.VII above about 4,000 metres.",
+    "model": "siemens-schuckert-d4",
+    "source": "x-plane",
+    "maker": "Gasthood"
   }
 ]

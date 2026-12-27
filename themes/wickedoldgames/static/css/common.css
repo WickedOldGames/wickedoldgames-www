@@ -26,6 +26,7 @@
 .lightbox-model canvas:active { cursor: grabbing; }
 .lightbox-model p { position: absolute; left: 0; right: 0; margin: 0; padding: 0 4rem; pointer-events: none; }
 .lightbox-model-name { top: 1rem; font-size: 1.4rem; font-weight: 700; }
+.lightbox-model-note { top: 3rem; font-size: 0.9rem; color: var(--soft); }
 .lightbox-model-status { top: 50%; }
 .lightbox-model-hint { bottom: 1rem; font-size: 0.9rem; color: var(--soft); transition: opacity 0.4s; }
 .lightbox-model.handled .lightbox-model-hint { opacity: 0; }

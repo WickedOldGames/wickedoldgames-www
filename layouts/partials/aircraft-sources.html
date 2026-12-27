@@ -1,0 +1,13 @@
+{{- /* The legend of the badges that the aircraft given wear: where their models came from. */ -}}
+{{- $aircraft := . -}}
+<ul class="sources">
+  {{ range hugo.Data.sources }}
+  {{ $n := len (where $aircraft "source" .id) }}
+  {{ if $n }}
+  <li>
+    <span class="source source-{{ .id }}" aria-hidden="true">{{ .badge }}</span>
+    <span><strong>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</strong> ({{ $n }}): {{ .about }}</span>
+  </li>
+  {{ end }}
+  {{ end }}
+</ul>

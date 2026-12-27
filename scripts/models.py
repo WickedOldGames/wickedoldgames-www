@@ -282,6 +282,6 @@ def bake(name, gltfpack):
 
 
 if __name__ == '__main__':
-    roster = sorted({a.get('model', a['id']) for a in json.loads((SITE / 'data/aircraft.json').read_text())})
+    roster = sorted({a['model'] for a in json.loads((SITE / 'data/aircraft.json').read_text())})
     for aircraft in sys.argv[2:] or roster:
         bake(aircraft, sys.argv[1])

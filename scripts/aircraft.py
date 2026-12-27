@@ -27,6 +27,50 @@ OUTPUT = Path(__file__).resolve().parent.parent / "data" / "aircraft.json"
 CREDITS = OUTPUT.with_name("credits.json")
 
 TEAMS = ("entente", "central")
+
+# Where each model came from, a key of data/sources.yaml, and who made it, as its record says, aces-data's
+# target/aces/docs/models-<model>.txt. None is a maker whom the record does not name.
+BARANGER = ("flightgear", "Emmanuel Baranger")
+MGG8 = ("sketchfab", "mgg8")
+SOURCES = {
+    "aeg-g4": MGG8,
+    "airco-dh2": BARANGER,
+    "albatros-b2": BARANGER,
+    "albatros-c3": ("flightgear", "Lester Boffo and the artists of Fighter Squadron-WWI"),
+    "albatros-d1": ("flightgear", "Lester Boffo"),
+    "albatros-d3": ("flightgear", "ArgonV and the artists of Fighter Squadron-WWI"),
+    "albatros-d5": ("x-plane", "W. E. Stephens and Kurt Schwabauer"),
+    "ansaldo-sva5": BARANGER,
+    "breguet-14": BARANGER,
+    "bristol-scout": ("flightgear", "Lester Boffo, 3DP and ArgonV"),
+    "caproni-ca3": BARANGER,
+    "caudron-g3": BARANGER,
+    "caudron-g4": BARANGER,
+    "fokker-d7": ("cgtrader", None),
+    "fokker-d8": ("sketchfab", "Jonpupu"),
+    "fokker-dr1": ("flightgear", "Erik Hofman"),
+    "fokker-e3": BARANGER,
+    "gotha-g5": BARANGER,
+    "halberstadt-d3": ("cgtrader", None),
+    "handley-page-o400": BARANGER,
+    "nieuport-11": BARANGER,
+    "nieuport-17": ("x-plane", "Paolo Matricardi and Dan Hopgood"),
+    "nieuport-28": ("unknown", None),
+    "pfalz-d3": ("x-plane", "Timothy Rogers and Dan Hopgood"),
+    "raf-be12": ("flightgear", "Lester Boffo, 3DP and ArgonV"),
+    "raf-se5a": BARANGER,
+    "rumpler-c4": MGG8,
+    "siemens-schuckert-d4": ("x-plane", "Gasthood"),
+    "sopwith-camel": ("flightgear", "AJ MacLeod and Vivian Meazza"),
+    "sopwith-dolphin": MGG8,
+    "sopwith-pup": MGG8,
+    "sopwith-snipe": MGG8,
+    "sopwith-strutter": MGG8,
+    "sopwith-triplane": ("x-plane", "BSquared18"),
+    "spad-s13": ("x-plane", "Paolo Matricardi"),
+    "spad-s7": BARANGER,
+    "staaken-r6": MGG8,
+}
 CENTRAL_NATIONS = ("germany", "austria-hungary")
 
 
@@ -87,6 +131,10 @@ def main():
         if title not in rows:
             sys.exit(f"{path}: {title!r} has no row in {readme}")
         debut, overview = rows[title]
+        model = data.get("model", path.parent.name)
+        if model not in SOURCES:
+            sys.exit(f"{path}: say in SOURCES where the model of {model} came from")
+        source, maker = SOURCES[model]
         roster.append({
             "id": path.parent.name,
             "title": title,
@@ -97,10 +145,10 @@ def main():
             "maxSpeed": data["maxSpeed"],
             "ceiling": data["ceiling"],
             "overview": overview,
+            "model": model,  # another's, for one that flies on its airframe
+            "source": source,
+            "maker": maker,
         })
-        # one that flies on another's airframe, whose model is the other's
-        if "model" in data:
-            roster[-1]["model"] = data["model"]
 
     roster.sort(key=lambda a: (TEAMS.index(a["team"]), a["debut"], a["title"]))
 

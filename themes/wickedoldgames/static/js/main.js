@@ -61,13 +61,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Model lightbox: a trigger carries its .glb's address in data-model and its name in data-name. The viewer is
+  // Model lightbox: a trigger carries its .glb's address in data-model, its name in data-name and what
+  // there is to say of it, if anything, in data-note. The viewer is
   // fetched for the first that is chosen
   document.querySelectorAll('[data-model]').forEach(trigger => {
     trigger.addEventListener('click', async () => {
       if (!lightbox || !lightboxModel) return;
       const status = lightboxModel.querySelector('.lightbox-model-status');
       lightboxModel.querySelector('.lightbox-model-name').textContent = trigger.dataset.name;
+      lightboxModel.querySelector('.lightbox-model-note').textContent = trigger.dataset.note || '';
       lightbox.classList.add('active', 'model');
       lightbox.querySelector('.lightbox-close').focus();
       chosen = trigger;

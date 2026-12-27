@@ -73,6 +73,15 @@ The light lockup goes on paper, the dark one (cream on black) on dark grounds su
 the aircraft tables of the aces README in the quetoo repository. Both are sibling checkouts. Regenerate
 it when an aircraft is added or retuned; do not edit it by hand. Counts on the site come from it.
 
+`/aces/aircraft/` teases three aircraft of each team, which the front matter of the two fleets' pages names, and each
+fleet's page holds all of its own.
+
+### Where a model came from
+
+Jay wants the site to be open about it. Every aircraft says who made its original model and where it was found, by
+`SOURCES` in `scripts/aircraft.py`, and wears the badge of its source in `data/sources.yaml`. Take both from the
+model's record, aces-data's `target/aces/docs/models-<model>.txt`; where that does not name the maker, say so, and never guess.
+
 ### Models
 
 `static/media/aces/models/*.glb` are baked from aces-data by `scripts/models.py`; do not edit them by hand. Bake an

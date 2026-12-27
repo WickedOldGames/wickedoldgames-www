@@ -1,53 +1,36 @@
 {{ define "main" }}
 {{ $all := hugo.Data.aircraft }}
-{{ $teams := slice (dict "key" "entente" "name" "The Entente" "blurb" "French, British and Italian aircraft.") (dict "key" "central" "name" "The Central Powers" "blurb" "German aircraft.") }}
 <div class="page-content container">
   <h1>{{ .Title }}</h1>
   {{ .Content }}
-  <p class="roster-count">{{ len $all }} aircraft: {{ len (where $all "team" "entente") }} Entente, {{ len (where $all "team" "central") }} Central Powers.</p>
 
-  {{ range $teams }}
-  {{ $key := .key }}
-  <section class="roster-team" id="{{ $key }}">
-    <h2>{{ .name }}</h2>
-    <p class="roster-blurb">{{ .blurb }}</p>
+  <section class="roster-sources" id="sources">
+    <h2>Where they came from</h2>
+    <p>None of these aircraft began with us. Each is somebody else's model, which we've reworked for the game, and each
+      wears a badge that says where it came from:</p>
+    {{ partial "aircraft-sources.html" $all }}
+  </section>
+
+  {{ range .RegularPages }}
+  {{ $fleet := where $all "team" .Params.team }}
+  <section class="roster-team" id="{{ .Params.team }}">
+    <h2>{{ .Params.name }}</h2>
+    <p class="roster-blurb">{{ .Params.blurb }}</p>
     <div class="roster">
-      {{ range where $all "team" $key }}
-      <article class="aircraft" id="{{ .id }}">
-        <header>
-          <h3>{{ .title }}</h3>
-          <span class="aircraft-debut">{{ .debut }}</span>
-        </header>
-        {{ $title := .title }}
-        {{ $model := printf "/media/aces/models/%s.glb" (.model | default .id) }}
-        {{ if not (fileExists (printf "static%s" $model)) }}
-        {{ errorf "The hangar has no model of %s: see scripts/models.py" .id }}
-        {{ end }}
-        {{ with (resources.Get (printf "aircraft/%s.webp" .id)) }}
-        <button class="aircraft-look" type="button" data-model="{{ $model }}" data-name="{{ $title }}" aria-label="Look over the {{ $title }}">
-          <img class="aircraft-picture" src="{{ .RelPermalink }}" alt="" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">
-          <span>Look it over</span>
-        </button>
-        {{ else }}
-        {{ errorf "The hangar has no picture of %s: see scripts/pictures.py" .id }}
-        {{ end }}
-        <p class="aircraft-overview">{{ .overview }}</p>
-        <dl class="aircraft-stats">
-          <div><dt>Crew</dt><dd>{{ .crew }}</dd></div>
-          <div><dt>Engine</dt><dd>{{ .power }} kW<small>{{ math.Round (mul .power 1.34102) | int }} hp</small></dd></div>
-          <div><dt>Speed</dt><dd>{{ math.Round (mul .maxSpeed 3.6) | int }} km/h</dd></div>
-          <div><dt>Ceiling</dt><dd>{{ lang.FormatNumber 0 .ceiling }} m</dd></div>
-        </dl>
-      </article>
+      {{ range .Params.tease }}
+      {{ range where $fleet "id" . }}{{ partial "aircraft-card.html" . }}{{ else }}{{ errorf "The hangar teases an aircraft that the fleet lacks: %s" . }}{{ end }}
       {{ end }}
     </div>
+    <p class="roster-more"><a class="btn" href="{{ .RelPermalink }}">See all {{ len $fleet }}</a></p>
   </section>
   {{ end }}
 
   <section class="roster-credits" id="credits">
     <h2>Who made them</h2>
-    <p>The models are the game's own, from <a href="https://github.com/jdolan/aces-data">aces-data</a>, its open repository, which
-      holds <a href="https://github.com/jdolan/aces-data/tree/main/target/aces/docs">each one's licence</a>. Most began as the work of others, whom we thank:</p>
+    <p>Everyone we know of whose work is in the aircraft. The models as the game has them, and
+      <a href="https://github.com/jdolan/aces-data/tree/main/target/aces/docs">the record of each one's origin and licence</a>, are in
+      <a href="https://github.com/jdolan/aces-data">aces-data</a>, the game's open repository. If one is yours and we've got it wrong,
+      or you'd rather it weren't here, <a href="https://github.com/jdolan/quetoo/issues">tell us</a> and we'll put it right.</p>
     <ul>
       {{ range hugo.Data.credits }}
       <li><strong>{{ .who }}</strong>: {{ .what }}{{ with .terms }} <small>{{ . }}</small>{{ end }}</li>

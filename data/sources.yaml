@@ -1,0 +1,26 @@
+# Where the aircraft's models came from, in the order that the hangar lists them. scripts/aircraft.py names one for each
+# aircraft.
+- id: flightgear
+  badge: FG
+  name: FlightGear
+  url: https://www.flightgear.org/
+  about: the free, open source flight simulator, and the people who build aircraft for it
+- id: x-plane
+  badge: XP
+  name: X-Plane community
+  url: https://forums.x-plane.org/
+  about: aircraft that players of X-Plane made and shared
+- id: sketchfab
+  badge: SF
+  name: Sketchfab
+  url: https://sketchfab.com/
+  about: models that artists share there
+- id: cgtrader
+  badge: CG
+  name: CGTrader
+  url: https://www.cgtrader.com/
+  about: a marketplace for models
+- id: unknown
+  badge: "?"
+  name: Unknown
+  about: the file doesn't say who made it, or where it came from

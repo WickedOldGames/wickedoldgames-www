@@ -1,0 +1,7 @@
+{{- /* Shown by main.js once a download from this page is on its way. */ -}}
+<dialog class="support-dialog" id="support-dialog" aria-labelledby="support-dialog-title">
+  <form method="dialog"><button class="support-close" aria-label="Close">&times;</button></form>
+  <h2 id="support-dialog-title" tabindex="-1" autofocus>Your download is on its way</h2>
+  <p>{{ .Get "text" }}</p>
+  {{ partial "support-panel.html" .Page }}
+</dialog>

@@ -15,7 +15,8 @@ disableKinds = ['taxonomy', 'term']
   description = 'A one-person game studio. We make Quetoo, an arena shooter, and Aces: Wind in the Wires, a First World War flight sim.'
   discord = 'https://discord.gg/unb9U4b'
   github = 'https://github.com/jdolan'
-  support = 'https://github.com/sponsors/jdolan'
+  support = '/support/'
+  sponsors = 'https://github.com/sponsors/jdolan'
   youtube = 'https://youtube.com/@WickedOldGames'
   itch = 'https://wickedoldgames.itch.io'
   # The stats service, which the stats and servers pages read, from the visitor's browser.

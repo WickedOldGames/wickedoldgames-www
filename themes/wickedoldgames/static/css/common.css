@@ -1,7 +1,9 @@
-/* What every page shares, whichever part of the site it belongs to: the lightbox, the placeholders, and the
- * stats and servers pages. Each look colors these with the variables that it sets on its body:
+/* What every page shares, whichever part of the site it belongs to: the lightbox, the placeholders, the
+ * stats and servers pages, and what asks for support. Each look colors these with the variables that it sets:
  *
- *   --panel   the ground of a card or a field
+ *   --ground  the ground of the page
+ *   --panel   the ground of a card
+ *   --field   the ground of a field
  *   --line    the edge of one
  *   --soft    the ink of a note
  *   --hot     the color of what can be chosen
@@ -62,4 +64,38 @@
 @media (max-width: 800px) {
   .service-page th, .service-page td { padding: 0.45rem 0.5rem; }
   .service-page .wide { display: none; }
+}
+
+/* ── Support: what to give, on its page and in the dialog after a download ── */
+
+.support-page { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); gap: 0 4rem; align-items: start; }
+.support-page h1 { grid-column: 1 / -1; }
+.support-why > :first-child { margin-top: 0; }
+.support-panel { padding: 1.5rem; background: var(--panel); border: 1px solid var(--line); }
+.support-panel fieldset { min-width: 0; margin: 0 0 1.25rem; padding: 0; border: 0; }
+.support-panel legend { padding: 0; margin-bottom: 0.4rem; font-size: 0.85rem; color: var(--soft); }
+.support-choices { display: grid; gap: 0.5rem; }
+.support-often { grid-template-columns: 1fr 1fr; }
+.support-amounts { grid-template-columns: repeat(3, 1fr); }
+.support-choices label { position: relative; cursor: pointer; }
+.support-choices input[type="radio"] { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+.support-choices input[type="radio"] + span { display: block; padding: 0.55rem 0.5rem; text-align: center; font-weight: 600; background: var(--field); border: 1px solid var(--line); }
+.support-choices input[type="radio"]:hover + span { border-color: var(--hot); }
+.support-choices input[type="radio"]:checked + span { border-color: var(--hot); box-shadow: inset 0 0 0 1px var(--hot); color: var(--hot); }
+.support-choices input[type="radio"]:focus-visible + span { outline: 2px solid var(--hot); outline-offset: 2px; }
+.support-other { grid-column: 1 / -1; display: flex; align-items: center; background: var(--field); border: 1px solid var(--line); }
+.support-other:focus-within { border-color: var(--hot); }
+.support-other span { padding-left: 0.8rem; color: var(--soft); }
+.support-other input { flex: 1; min-width: 0; padding: 0.55rem 0.8rem 0.55rem 0.4rem; font: inherit; color: inherit; background: none; border: 0; outline: 0; }
+.support-panel .btn { width: 100%; margin: 0; font: inherit; font-size: 1.1rem; font-weight: 800; text-align: center; cursor: pointer; }
+.support-panel .support-note { margin: 0.9rem 0 0; font-size: 0.85rem; line-height: 1.5; color: var(--soft); }
+.support-dialog { width: min(28rem, calc(100vw - 2rem)); margin: auto; padding: 1.75rem; color: inherit; background: var(--ground); border: 1px solid var(--line); }
+.support-dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
+.page-content .support-dialog h2 { margin: 0 2rem 0.75rem 0; font-size: 1.4rem; outline: 0; }
+.support-dialog .support-panel { padding: 0; background: none; border: 0; }
+.support-close { position: absolute; top: 0.75rem; right: 1rem; padding: 0; font-size: 1.8rem; line-height: 1; color: inherit; background: none; border: 0; cursor: pointer; }
+@media (max-width: 800px) {
+  .support-page { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .support-page h1 { order: -2; margin-bottom: 0; }
+  .support-page .support-panel { order: -1; }
 }

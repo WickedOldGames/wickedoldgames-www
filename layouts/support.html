@@ -1,0 +1,9 @@
+{{ define "main" }}
+<div class="page-content container support-page">
+  <h1>{{ .Title }}</h1>
+  <div class="support-why">
+    {{ .Content }}
+  </div>
+  {{ partial "support-panel.html" . }}
+</div>
+{{ end }}

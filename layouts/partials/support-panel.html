@@ -1,0 +1,18 @@
+{{- /* What to give, and how often. GitHub Sponsors takes it from there: the form asks it for a sponsorship of the
+       amount and the frequency, which a visitor confirms there. main.js names the amount on the button. */ -}}
+<form class="support-panel" action="{{ .Site.Params.sponsors }}/sponsorships">
+  <fieldset class="support-choices support-often">
+    <legend>How often</legend>
+    <label><input type="radio" name="frequency" value="recurring" checked><span>Monthly</span></label>
+    <label><input type="radio" name="frequency" value="one-time"><span>One time</span></label>
+  </fieldset>
+  <fieldset class="support-choices support-amounts">
+    <legend>How much</legend>
+    {{ range slice 5 10 15 25 50 100 }}
+    <label><input type="radio" name="amount" value="{{ . }}"{{ if eq . 10 }} checked{{ end }}><span>${{ . }}</span></label>
+    {{ end }}
+    <label class="support-other"><span>$</span><input type="number" min="1" step="1" inputmode="numeric" placeholder="Another amount" aria-label="Another amount, in US dollars"></label>
+  </fieldset>
+  <button class="btn btn-primary">Donate</button>
+  <p class="support-note">You'll finish on GitHub Sponsors, which needs a GitHub account. Monthly support can be cancelled there at any time.</p>
+</form>

@@ -36,3 +36,5 @@ It's a beta, so things will break. Tell us about it on [Discord](https://discord
 
 There are `.deb` and `.rpm` packages for Debian, Ubuntu and Fedora, on `x86-64` and `aarch64`.
 [Hosting a server](/aces/host/) has the lot.
+
+{{< support-dialog text="Aces is free, and it stays free. If you'd like to help keep it flying, here's how." >}}

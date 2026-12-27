@@ -28,6 +28,7 @@
 
 html { -webkit-text-size-adjust: 100%; }
 body {
+  --ground: var(--paper);
   --panel: #fff;
   --field: #fff;
   --line: var(--rule);
@@ -268,6 +269,7 @@ kbd {
 /* ── Aces: doped linen ── */
 
 body.theme-aces {
+  --ground: var(--linen-3);
   --panel: var(--linen-2);
   --field: var(--linen);
   --line: var(--linen-border);
@@ -304,6 +306,7 @@ body.theme-aces::before {
 .theme-aces .stencil { font-family: var(--stencil); font-size: 1.6rem; letter-spacing: 0.1em; text-transform: uppercase; }
 .theme-aces .nav-links { gap: 1.1rem; }
 .theme-aces .nav-links a { white-space: nowrap; font-family: var(--stencil); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.95rem; }
+.theme-aces .btn-support { border-color: var(--linen-border); }
 .theme-aces .nav-links a.active { border-bottom: 2px solid var(--red); }
 .theme-aces .nav-links .nav-studio { display: block; line-height: 0; opacity: 0.85; }
 .theme-aces .nav-links .nav-studio:hover { opacity: 1; }

@@ -84,3 +84,5 @@ dnf install quetoo-server-*.rpm quetoo-data-*.rpm
 ### Building from Source
 
 Quetoo builds with GNU Autotools on macOS, Linux, and BSD. For details, see the [Documentation](/quetoo/docs/) page.
+
+{{< support-dialog text="Quetoo is free, and it stays free. If you'd like to help keep the servers up, here's how." >}}

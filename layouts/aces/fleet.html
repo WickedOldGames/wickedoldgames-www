@@ -3,11 +3,6 @@
 <div class="page-content container">
   <h1>{{ .Title }}</h1>
   {{ .Content }}
-  <nav class="fleets" aria-label="Fleets">
-    <a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a>
-    {{ $here := . }}
-    {{ range .Parent.RegularPages }}{{ if ne . $here }}<a href="{{ .RelPermalink }}">{{ .Params.name }}</a>{{ end }}{{ end }}
-  </nav>
 
   {{ partial "aircraft-sources.html" $fleet }}
   <p class="roster-blurb">Each badge says where the aircraft's original model came from. <a href="{{ .Parent.RelPermalink }}#credits">Who made them</a> names everyone.</p>

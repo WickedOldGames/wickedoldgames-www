@@ -302,7 +302,9 @@ body.theme-aces::before {
 .theme-aces h1 { font-size: 2.6rem; }
 .theme-aces h2 { font-size: 1.7rem; padding-bottom: 0.3rem; border-bottom: 2px solid var(--linen-ink); }
 .theme-aces h3 { font-weight: 600; }
-.theme-aces code { background: rgba(122, 102, 73, 0.18); }
+.theme-aces code { background: rgba(122, 102, 73, 0.18); overflow-wrap: anywhere; }
+.theme-aces pre { background: var(--linen-2); border-color: var(--linen-border); }
+.theme-aces pre code { background: none; overflow-wrap: normal; }
 
 .theme-aces .site-header { background: var(--linen-ink); border-bottom: 3px solid var(--red); }
 .theme-aces .logo, .theme-aces .nav-links a { color: var(--linen-2); }
@@ -366,6 +368,14 @@ body.theme-aces::before {
 .aircraft-stats dt { color: var(--linen-soft); }
 .aircraft-stats dd { white-space: nowrap; margin: 0; font-weight: 600; text-align: right; }
 .aircraft-stats small { display: block; font-weight: 400; color: var(--linen-soft); }
+
+/* The downloads */
+
+.downloads { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+.download { background: var(--linen-2); border: 1px solid var(--linen-border); padding: 0.9rem 1.1rem; display: flex; flex-direction: column; align-items: flex-start; }
+.download h3 { margin: 0 0 0.3rem; font-family: var(--stencil); font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; font-size: 1.15rem; }
+.download p { flex: 1; font-size: 0.92rem; }
+.download .btn { margin: 0; }
 
 /* The stats and the servers, which their scripts fill */
 

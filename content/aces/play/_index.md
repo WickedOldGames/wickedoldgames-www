@@ -104,4 +104,5 @@ many players, so a server is never an empty sky. Some settings a host will want:
 
 </div>
 
-A dedicated server, for a machine that is only ever a server, takes the same settings.
+A dedicated server, for a machine that is only ever a server, takes the same settings. [Hosting a server](/aces/host/)
+tells you how to set one up.

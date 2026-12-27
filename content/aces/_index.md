@@ -1,6 +1,6 @@
 ---
 title: "Aces: Wind in the Wires"
-description: "Dogfight over the Somme in 28 aircraft of the First World War, bombers included. Free and open source, and built on the Quetoo engine."
+description: "Dogfight over the Western Front in 39 aircraft of the First World War, bombers included. Free and open source, and built on the Quetoo engine."
 layout: landing
 ---
 
@@ -10,7 +10,7 @@ layout: landing
 
 **Aces: Wind in the Wires** is the open source First World War flight combat sim. Pick a team, strap into a
 Camel, an Albatros, a SPAD, or any of the {{< aircraft-count >}} aircraft in the hangar, and go hunting
-over the Somme.
+over the lines.
 
 It's a proper flight sim, not an arcade game. It sits somewhere between _War Thunder_ and _Flying
 Circus_ on the realism scale. You can fly it with a keyboard and mouse, but you'll have a much better
@@ -24,9 +24,9 @@ without asking anybody's permission.
 
 ### Two teams, one front
 
-The **Entente** fly from Bertangles, at the west end of the map, and the **Central Powers** from Cappy,
-at the east. Pick a team and an aircraft that team flew, then taxi out from your aerodrome, or start at
-altitude and dive straight into the furball.
+The **Entente** and the **Central Powers** each hold their own side of the lines. Pick a team and an
+aircraft that team flew, then taxi out from your aerodrome, or start at altitude and dive straight into
+the furball.
 
 {{< shot name="fokker-wingover" caption="A Fokker hauls over into the sun." >}}
 
@@ -55,14 +55,21 @@ fly one yourself.
 
 {{< shot name="gothas-climb-out" caption="Gothas climb away from their aerodrome." >}}
 
-### The Somme
+### Eight maps, from Flanders to Italy
 
-One map so far, and it's a big one: _cappy_, 16 km of rolling French farmland, with woods, villages and
-rivers. Fourteen scenarios fly it through the whole war, one for every season from the summer of 1915 to
-the autumn of 1918, each with the aircraft that were at the front that season (or the closest thing
-we've got). There's a night raid on an aerodrome, too. 🌙
+Fly over the Somme, Verdun, the Argonne, the Vosges, the Ypres salient, St-Mihiel, and Monte Grappa in the
+Italian Alps. Most of them are built from real survey data, so if you know the ground, you'll know where you
+are. The eighth is London, by night, with Zeppelins overhead. 🌙
+
+Thirty scenarios take them through the war, from the spring of 1915 to the autumn of 1918, each with the
+aircraft that were at the front that season (or the closest thing we've got).
 
 {{< shot name="furball-sunset" caption="A low furball into the setting sun." >}}
+
+### A campaign
+
+Sixteen missions follow one British pilot from the summer of 1915 to the last morning of the war. Win one,
+and the next one opens.
 
 ### A war on the ground
 
@@ -114,7 +121,8 @@ There's more on the [media page](/aces/media/).
 - **[The hangar](/aces/aircraft/):** all {{< aircraft-count >}} aircraft, with their numbers and their stories.
 - **[How to fly](/aces/play/):** controls, joysticks, and getting into a match.
 - **[Media](/aces/media/):** screenshots and clips.
-- **[Download](/aces/download/):** coming soon. Real soon.
+- **[Download](/aces/download/):** the beta, for Windows, macOS and Linux.
+- **[Hosting a server](/aces/host/):** a dedicated server on Linux.
 - **Discord:** [discord.gg/unb9U4b](https://discord.gg/unb9U4b)
 
 See you over the lines. ✈️

@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{ $all := hugo.Data.aircraft }}
-{{ $teams := slice (dict "key" "entente" "name" "The Entente" "blurb" "French, British and Italian aircraft. Their pilots start at the west end of the map.") (dict "key" "central" "name" "The Central Powers" "blurb" "German aircraft. Their pilots start at the east end of the map.") }}
+{{ $teams := slice (dict "key" "entente" "name" "The Entente" "blurb" "French, British and Italian aircraft.") (dict "key" "central" "name" "The Central Powers" "blurb" "German aircraft.") }}
 <div class="page-content container">
   <h1>{{ .Title }}</h1>
   {{ .Content }}

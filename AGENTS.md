@@ -24,7 +24,7 @@ phone width.
 ## Where things live
 
 - `content/` — all page content, as Markdown with YAML front matter. `content/aces/` is the Aces
-  section: `aircraft/`, `media/`, `play/`, `servers/`, `stats/` and `download/`.
+  section: `aircraft/`, `media/`, `play/`, `servers/`, `stats/`, `download/` and `host/`.
 - `themes/wickedoldgames/layouts/` — the base templates, partials and shortcodes.
 - `themes/wickedoldgames/static/` — `css/style.css`, `js/main.js` and the images.
 - `layouts/` — project level overrides. A template here wins over the theme's at the same path.
@@ -72,8 +72,8 @@ used for meta and OpenGraph tags.
 ### Facts about Aces
 
 Take them from the aces README, aces-data and the game's code. Invent nothing; where a fact is not
-known, leave it out. There is no Aces release yet, so `/aces/download/` says "coming soon" and MUST
-NOT link to a download until the first `aces-v*` release exists.
+known, leave it out. `/aces/download/` links to the release that `acesVersion` in `hugo.toml` names, which MUST
+exist, until its script finds a newer `aces-v*` release at GitHub.
 
 ### Stats and servers
 

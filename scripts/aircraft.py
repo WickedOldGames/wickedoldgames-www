@@ -6,7 +6,8 @@ Reads every `*/aircraft.json` under aces-data's `target/aces/models/aircraft/`. 
 with `//` comments, which are stripped here, never touching a `//` inside a string (a URL, say).
 The debut year and the one-paragraph overview are not in them; they are in the Entente and Central
 Powers tables of the aces game's README, which are read for each aircraft's title. An aircraft that
-has no row there is an error, so that the roster never drifts from the game's own account of it.
+has no row there is an error, so that the roster never drifts from the game's own account of it, but for
+an airship, which no player flies. Its team is that of the first of its nations, its builder.
 
 `-I` ignores the environment, so the default paths are built from the home directory, and the
 sibling checkouts are expected where AGENTS.md puts them: `~/Coding/aces-data` and `~/Coding/quetoo`.
@@ -22,6 +23,7 @@ README = CODING / "quetoo" / "src" / "game" / "aces" / "README.md"
 OUTPUT = Path(__file__).resolve().parent.parent / "data" / "aircraft.json"
 
 TEAMS = ("entente", "central")
+CENTRAL_NATIONS = ("germany", "austria-hungary")
 
 
 def strip_comments(text):
@@ -76,15 +78,15 @@ def main():
     for path in sorted(aircraft_dir.glob("*/aircraft.json")):
         data = json.loads(strip_comments(path.read_text(encoding="utf-8")))
         title = data["title"]
-        if data["faction"] not in TEAMS:
-            sys.exit(f"{path}: faction {data['faction']!r} is neither of {TEAMS}")
+        if "gasVolume" in data:
+            continue
         if title not in rows:
             sys.exit(f"{path}: {title!r} has no row in {readme}")
         debut, overview = rows[title]
         roster.append({
             "id": path.parent.name,
             "title": title,
-            "team": data["faction"],
+            "team": "central" if data["nations"][0] in CENTRAL_NATIONS else "entente",
             "debut": debut,
             "crew": data["crew"],
             "power": data["power"],

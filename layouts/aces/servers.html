@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="page-content container service-page">
+  <h1>{{ .Title }}</h1>
+  <p>The public servers that are up now. Choose one to see who is flying.</p>
+  <div class="service-controls">
+    <label><input type="checkbox" id="hide-empty"> Hide empty</label>
+    <label><input type="checkbox" id="hide-bots"> Hide bots</label>
+    <span id="updated" class="service-note"></span>
+  </div>
+  <div id="servers" class="table-scroll"></div>
+</div>
+{{ partial "aces-service.html" (dict "page" . "script" "servers") }}
+{{ end }}

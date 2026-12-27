@@ -367,6 +367,36 @@ body.theme-aces::before {
 .aircraft-stats dd { white-space: nowrap; margin: 0; font-weight: 600; text-align: right; }
 .aircraft-stats small { display: block; font-weight: 400; color: var(--linen-soft); }
 
+/* The stats and the servers, which their scripts fill */
+
+.service-page .number { text-align: right; font-variant-numeric: tabular-nums; }
+.service-page td .btn { margin: 0; padding: 0.15rem 0.8rem; font-size: 0.9rem; }
+.service-note { color: var(--linen-soft); font-style: italic; }
+.service-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin-bottom: 1.1rem; }
+.service-controls input[type="search"], .service-controls select {
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 0.35rem 0.6rem;
+  color: var(--linen-ink);
+  background: var(--linen);
+  border: 1px solid var(--linen-border);
+  border-radius: 0;
+}
+.service-controls input[type="search"] { flex: 1 1 12rem; max-width: 20rem; }
+.service-controls input[type="checkbox"] { accent-color: var(--red); }
+.service-page th button, .server-name { font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.service-page th { white-space: nowrap; }
+.server { cursor: pointer; }
+.server-name { font-weight: 600; text-align: left; }
+.server:hover .server-name { color: var(--red); }
+.theme-aces .server-players > td { padding: 0 0 0.75rem 1.5rem; }
+.server-players table { margin: 0; font-size: 0.92rem; }
+.server-players .service-note { margin: 0.5rem 0 0; }
+.pilot-figures { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); font-size: 1rem; margin-bottom: 2rem; }
+.pilot-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 2rem; }
+.pilot-cards h3 { margin-top: 0.75rem; }
+#back { margin: 0 0 1.25rem; }
+
 /* ── Phones ── */
 
 @media (max-width: 800px) {
@@ -399,4 +429,5 @@ body.theme-aces::before {
   .theme-aces .page-content { margin: 1rem 0.6rem 2rem; padding: 1.5rem 1.1rem 1.75rem; }
   .doc-figure-right, .doc-figure-left { float: none; max-width: 100%; margin: 1rem 0; }
   .gallery { grid-template-columns: 1fr; }
+  .service-page th, .service-page td { padding: 0.45rem 0.5rem; }
 }

@@ -1,0 +1,4 @@
+{{- /* The scripts of a page that reads the stats service: what they share, then the page's own. */ -}}
+{{- $v := .page.Site.Params.cssVersion -}}
+<script src="/js/aces-service.js?v={{ $v }}" data-api="{{ .page.Site.Params.statsApi }}"></script>
+<script src="/js/aces-{{ .script }}.js?v={{ $v }}"></script>

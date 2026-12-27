@@ -20,7 +20,9 @@ disableKinds = ['taxonomy', 'term', 'RSS']
   youtube = 'https://youtube.com/@WickedOldGames'
   itch = 'https://wickedoldgames.itch.io'
   quetoo = 'https://quetoo.org'
-  cssVersion = "5"
+  # The stats service, which the Aces stats and servers pages read, from the visitor's browser.
+  statsApi = 'https://giblets.quetoo.org/api'
+  cssVersion = "6"
 
 [menu]
   [[menu.aces]]
@@ -40,9 +42,17 @@ disableKinds = ['taxonomy', 'term', 'RSS']
     url = '/aces/play/'
     weight = 4
   [[menu.aces]]
+    name = 'Servers'
+    url = '/aces/servers/'
+    weight = 5
+  [[menu.aces]]
+    name = 'Stats'
+    url = '/aces/stats/'
+    weight = 6
+  [[menu.aces]]
     name = 'Download'
     url = '/aces/download/'
-    weight = 5
+    weight = 7
 
 [markup]
   # Highlighting emits classes, not inline colors, and style.css styles none of them: code is ink on white,

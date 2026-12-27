@@ -24,7 +24,7 @@ phone width.
 ## Where things live
 
 - `content/` — all page content, as Markdown with YAML front matter. `content/aces/` is the Aces
-  section: `aircraft/`, `media/`, `play/` and `download/`.
+  section: `aircraft/`, `media/`, `play/`, `servers/`, `stats/` and `download/`.
 - `themes/wickedoldgames/layouts/` — the base templates, partials and shortcodes.
 - `themes/wickedoldgames/static/` — `css/style.css`, `js/main.js` and the images.
 - `layouts/` — project level overrides. A template here wins over the theme's at the same path.
@@ -74,6 +74,13 @@ used for meta and OpenGraph tags.
 Take them from the aces README, aces-data and the game's code. Invent nothing; where a fact is not
 known, leave it out. There is no Aces release yet, so `/aces/download/` says "coming soon" and MUST
 NOT link to a download until the first `aces-v*` release exists.
+
+### Stats and servers
+
+`/aces/stats/` and `/aces/servers/` are filled in the visitor's browser by `aces-stats.js` and
+`aces-servers.js`, from the quetoo-stats service named by `statsApi` in `hugo.toml`. The service allows this
+site's origin in its Apache vhost, and every request names `product=aces`, or it answers with Quetoo's. To
+work on the pages, run the service locally and set `HUGO_PARAMS_STATSAPI` for `hugo server`.
 
 ### Facts about the engine and the libraries
 

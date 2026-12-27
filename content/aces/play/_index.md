@@ -84,7 +84,7 @@ withhold them whatever you press.
 
 ## Joining a server
 
-Find a match in the game's server browser. It shows each server's map, and the scenario beside it, as
+Find a match in the game's server browser, or on the [servers page](/aces/servers/). It shows each server's map, and the scenario beside it, as
 `cappy (summer-1916)`. If you do not have the server's scenario, the game downloads it. You must have the
 same aircraft as the server, so keep the game up to date.
 

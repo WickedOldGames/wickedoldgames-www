@@ -12,6 +12,8 @@ only fetches what has changed.
 
 **Windows.** Extract the archive somewhere you can write to, rather than `Program Files`, and run
 `bin\aces.exe`. _SmartScreen_ may warn you about it the first time. Click **More info**, then **Run anyway**.
+If Windows says that `VCRUNTIME140.dll` or `MSVCP140.dll` is missing, install Microsoft's
+[Visual C++ runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe) and try again.
 
 **macOS.** Drag **Aces** to a folder you can write to, such as `Applications` in your home folder, and open it.
 

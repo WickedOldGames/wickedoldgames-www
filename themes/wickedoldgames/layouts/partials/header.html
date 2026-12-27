@@ -13,12 +13,12 @@
     </button>
     <ul class="nav-links">
       {{ range index .Site.Menus $product.id }}
-      <li><a href="{{ .URL }}" class="{{ if or (eq $.RelPermalink .URL) (and (ne .URL (printf "/%s/" $product.id)) (hasPrefix $.RelPermalink .URL)) }}active{{ end }}">{{ .Name }}</a></li>
+      <li><a href="{{ .URL }}" class="{{ if hasPrefix $.RelPermalink .URL }}active{{ end }}">{{ .Name }}</a></li>
       {{ end }}
       <li><a href="{{ .Site.Params.support }}" class="btn-support"><span aria-hidden="true">♥</span> Support</a></li>
-      {{ if ne $product.id "studio" }}
-      <li><a href="/" class="nav-studio" aria-label="Wicked Old Games"><img class="brand" src="/images/wog-lockup-dark.svg" alt="Wicked Old Games" width="400" height="92"></a></li>
-      {{ end }}
     </ul>
   </nav>
+  {{ if ne $product.id "studio" }}
+  <a href="/" class="nav-studio" title="Wicked Old Games"><img src="/images/wog-floppy-dark.svg" alt="Wicked Old Games" width="32" height="32"></a>
+  {{ end }}
 </header>

@@ -11,6 +11,11 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
+/* ── The studio's link, in the corner of the games' pages ── */
+
+.nav-studio { position: absolute; top: 50%; right: 1.25rem; transform: translateY(-50%); line-height: 0; opacity: 0.85; }
+.nav-studio:hover, .nav-studio:focus-visible { opacity: 1; }
+
 /* ── Lightbox ── */
 
 .lightbox { display: none; position: fixed; inset: 0; z-index: 200; background: rgba(0, 0, 0, 0.9); align-items: center; justify-content: center; }

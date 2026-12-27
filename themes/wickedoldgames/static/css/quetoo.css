@@ -60,7 +60,7 @@ h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
 .nav-container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 1.5rem;
+  padding: 0 clamp(1.5rem, 4.25rem - (100vw - 1200px) / 2, 4.25rem) 0 1.5rem; /* clear of the studio's floppy */
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -68,10 +68,6 @@ h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
 }
 
 .logo img { display: block; }
-.nav-links .nav-studio { display: block; padding: 0; margin-left: 1.25rem; }
-.nav-links .nav-studio:hover { background: none; }
-.nav-studio .brand { display: block; height: 1.7rem; width: auto; opacity: 0.85; }
-.nav-studio:hover .brand { opacity: 1; }
 
 .nav-links {
   display: flex;
@@ -764,7 +760,6 @@ audio {
 
   .nav-links li { width: 100%; }
   .nav-links a { display: block; padding: 0.75rem 1rem; }
-  .nav-links .nav-studio { margin: 0; padding: 0.75rem 1rem; }
 
   .btn-support {
     width: 100%;

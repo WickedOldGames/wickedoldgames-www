@@ -308,9 +308,7 @@ body.theme-aces::before {
 .theme-aces .nav-links a { white-space: nowrap; font-family: var(--stencil); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.95rem; }
 .theme-aces .btn-support { border-color: var(--linen-border); }
 .theme-aces .nav-links a.active { border-bottom: 2px solid var(--red); }
-.theme-aces .nav-links .nav-studio { display: block; line-height: 0; opacity: 0.85; }
-.theme-aces .nav-links .nav-studio:hover { opacity: 1; }
-.theme-aces .nav-links .nav-studio .brand { height: 1.7rem; }
+.theme-aces .nav-container { padding-right: clamp(1.25rem, 4.25rem - (100vw - var(--max)) / 2, 4.25rem); } /* clear of the studio's floppy */
 
 .theme-aces .btn { font-family: var(--stencil); text-transform: uppercase; letter-spacing: 0.06em; border-radius: 0; background: var(--red); color: #f3e7cb; border-color: var(--red-dark); }
 .theme-aces .btn:hover { background: #7d1c15; color: #f3e7cb; }

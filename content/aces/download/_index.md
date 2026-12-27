@@ -26,7 +26,7 @@ quit if you'd rather fly first. New aircraft and maps come down at launch. Every
 
 ## Fly it
 
-Read [How to play](/aces/play/) first. It'll save you a few crashes. Then find a match on the
+Read [How to play](/aces/docs/) first. It'll save you a few crashes. Then find a match on the
 [servers page](/aces/servers/) or in the game's own browser, or start one of your own with bots.
 
 It's a beta, so things will break. Tell us about it on [Discord](https://discord.gg/unb9U4b), or open an

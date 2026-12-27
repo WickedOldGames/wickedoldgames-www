@@ -25,7 +25,7 @@ phone width.
 ## Where things live
 
 - `content/` — all page content, as Markdown with YAML front matter. `content/aces/` is the Aces
-  section: `aircraft/`, `media/`, `play/`, `servers/`, `stats/`, `download/` and `host/`.
+  section: `aircraft/`, `media/`, `docs/`, `servers/`, `stats/`, `download/` and `host/`.
   `content/quetoo/` is Quetoo's: `news/`, `docs/`, `media/`, `downloads/`, `servers/`, `stats/` and `privacy.md`.
 - `themes/wickedoldgames/layouts/` — the base templates, partials and shortcodes.
 - `themes/wickedoldgames/static/` — the stylesheets, the scripts and the images.
@@ -64,7 +64,8 @@ gets copied for one.
 The studio's mark is a beige-and-black 3.5-inch floppy with the name set beside it: Libre Franklin caps
 and "old" in red Lobster. The SVGs in `themes/wickedoldgames/static/images/` (`wog-*`, `favicon.svg`) are
 the source of truth and have their type outlined; use them, and do not redraw or retype the mark.
-The light lockup goes on paper, the dark one (cream on black) on dark grounds such as the Aces footer.
+The light lockup goes on paper, the dark one (cream on black) on dark grounds such as the Aces footer. The games' headers carry the
+floppy alone, `wog-floppy-dark.svg`, cut from the dark lockup.
 
 ### The roster is generated
 

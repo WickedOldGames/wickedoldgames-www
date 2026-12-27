@@ -116,33 +116,29 @@ disableKinds = ['taxonomy', 'term']
     weight = 7
 
   [[menu.aces]]
-    name = 'Overview'
-    url = '/aces/'
-    weight = 1
-  [[menu.aces]]
     name = 'Aircraft'
     url = '/aces/aircraft/'
-    weight = 2
+    weight = 1
   [[menu.aces]]
     name = 'Media'
     url = '/aces/media/'
-    weight = 3
+    weight = 2
   [[menu.aces]]
-    name = 'Play'
-    url = '/aces/play/'
-    weight = 4
+    name = 'Docs'
+    url = '/aces/docs/'
+    weight = 3
   [[menu.aces]]
     name = 'Servers'
     url = '/aces/servers/'
-    weight = 5
+    weight = 4
   [[menu.aces]]
     name = 'Stats'
     url = '/aces/stats/'
-    weight = 6
+    weight = 5
   [[menu.aces]]
     name = 'Download'
     url = '/aces/download/'
-    weight = 7
+    weight = 6
 
 [markup]
   # Highlighting emits classes, not inline colors, and style.css styles none of them: code is ink on white,

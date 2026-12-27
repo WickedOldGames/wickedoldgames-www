@@ -121,7 +121,7 @@ There's more on the [media page](/aces/media/).
 ## Where to next
 
 - **[The hangar](/aces/aircraft/):** all {{< aircraft-count >}} aircraft, with their numbers and their stories.
-- **[How to fly](/aces/play/):** controls, joysticks, and getting into a match.
+- **[How to fly](/aces/docs/):** controls, joysticks, and getting into a match.
 - **[Media](/aces/media/):** screenshots and clips.
 - **[Download](/aces/download/):** the beta, for Windows, macOS and Linux.
 - **[Hosting a server](/aces/host/):** a dedicated server on Linux.

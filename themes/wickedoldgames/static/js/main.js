@@ -1,4 +1,6 @@
 // Mobile nav toggle
+const version = new URL(document.currentScript.src).search;
+
 document.addEventListener('DOMContentLoaded', () => {
   const toggle = document.querySelector('.nav-toggle');
   const links = document.querySelector('.nav-links');
@@ -20,12 +22,17 @@ document.addEventListener('DOMContentLoaded', () => {
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightbox-img');
   const lightboxVideo = document.getElementById('lightbox-video');
+  const lightboxModel = document.getElementById('lightbox-model');
+  let viewer = null, chosen = null;
 
   function closeLightbox() {
     if (!lightbox) return;
-    lightbox.classList.remove('active');
+    lightbox.classList.remove('active', 'model');
     if (lightboxImg) { lightboxImg.src = ''; lightboxImg.style.display = ''; }
     if (lightboxVideo) { lightboxVideo.src = ''; lightboxVideo.style.display = 'none'; }
+    if (viewer) viewer.hide();
+    if (chosen) chosen.focus({ preventScroll: true });
+    chosen = null;
   }
 
   // Image lightbox (screenshots)
@@ -53,6 +60,29 @@ document.addEventListener('DOMContentLoaded', () => {
       lightbox.classList.add('active');
     });
   });
+
+  // Model lightbox: a trigger carries its .glb's address in data-model and its name in data-name. The viewer is
+  // fetched for the first that is chosen
+  document.querySelectorAll('[data-model]').forEach(trigger => {
+    trigger.addEventListener('click', async () => {
+      if (!lightbox || !lightboxModel) return;
+      const status = lightboxModel.querySelector('.lightbox-model-status');
+      lightboxModel.querySelector('.lightbox-model-name').textContent = trigger.dataset.name;
+      lightbox.classList.add('active', 'model');
+      lightbox.querySelector('.lightbox-close').focus();
+      chosen = trigger;
+      status.textContent = 'Loading';
+      try {
+        viewer = viewer || await import(`/js/viewer.js${version}`);
+        if (!lightbox.classList.contains('active')) return;
+        await viewer.show(lightboxModel.querySelector('canvas'), trigger.dataset.model, text => { status.textContent = text; });
+      } catch (e) {
+        console.error(e);
+        status.textContent = 'This model could not be shown.';
+      }
+    });
+  });
+  if (lightboxModel) lightboxModel.addEventListener('click', e => e.stopPropagation());
 });
 
 // Quetoo's download counter: its releases alone, as Aces shares its repository and tags its own aces-v*

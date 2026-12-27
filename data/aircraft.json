@@ -52,7 +52,8 @@
     "power": 75,
     "maxSpeed": 46.5,
     "ceiling": 5950,
-    "overview": "The Scout C refined, the last of the Bristol Scouts, here with the 100 hp Gnome Monosoupape that fifty of the RNAS's had, which gave it 104 mph. Few had the synchronised Vickers that would have made it a fighter, and the RFC sent no more to France after the summer of 1916."
+    "overview": "The Scout C refined, the last of the Bristol Scouts, here with the 100 hp Gnome Monosoupape that fifty of the RNAS's had, which gave it 104 mph. Few had the synchronised Vickers that would have made it a fighter, and the RFC sent no more to France after the summer of 1916.",
+    "model": "bristol-scout"
   },
   {
     "id": "nieuport-11",
@@ -404,7 +405,8 @@
     "power": 150,
     "maxSpeed": 55.5,
     "ceiling": 7000,
-    "overview": "The D.VII fitted with the BMW IIIa, an over-compressed engine that held its power at altitude and climbed far better. It reached Jasta 11 and other front-line units from mid-1918."
+    "overview": "The D.VII fitted with the BMW IIIa, an over-compressed engine that held its power at altitude and climbed far better. It reached Jasta 11 and other front-line units from mid-1918.",
+    "model": "fokker-d7"
   },
   {
     "id": "fokker-d8",

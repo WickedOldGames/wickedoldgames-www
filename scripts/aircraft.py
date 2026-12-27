@@ -1,4 +1,4 @@
-"""Builds data/aircraft.json, the roster that /aces/aircraft/ renders.
+"""Builds data/aircraft.json, the roster that /aces/aircraft/ renders, and data/credits.json, who made its models.
 
     python3 -I scripts/aircraft.py [AIRCRAFT_DIR [README]]
 
@@ -8,6 +8,9 @@ The debut year and the one-paragraph overview are not in them; they are in the E
 Powers tables of the aces game's README, which are read for each aircraft's title. An aircraft that
 has no row there is an error, so that the roster never drifts from the game's own account of it, but for
 an airship, which no player flies. Its team is that of the first of its nations, its builder.
+
+The credits are the aircraft's among those that the game's own credits page shows, aces-data's
+`target/aces/docs/credits.json`.
 
 `-I` ignores the environment, so the default paths are built from the home directory, and the
 sibling checkouts are expected where AGENTS.md puts them: `~/Coding/aces-data` and `~/Coding/quetoo`.
@@ -21,6 +24,7 @@ CODING = Path.home() / "Coding"
 AIRCRAFT_DIR = CODING / "aces-data" / "target" / "aces" / "models" / "aircraft"
 README = CODING / "quetoo" / "src" / "game" / "aces" / "README.md"
 OUTPUT = Path(__file__).resolve().parent.parent / "data" / "aircraft.json"
+CREDITS = OUTPUT.with_name("credits.json")
 
 TEAMS = ("entente", "central")
 CENTRAL_NATIONS = ("germany", "austria-hungary")
@@ -94,12 +98,20 @@ def main():
             "ceiling": data["ceiling"],
             "overview": overview,
         })
+        # one that flies on another's airframe, whose model is the other's
+        if "model" in data:
+            roster[-1]["model"] = data["model"]
 
     roster.sort(key=lambda a: (TEAMS.index(a["team"]), a["debut"], a["title"]))
 
     OUTPUT.parent.mkdir(exist_ok=True)
     OUTPUT.write_text(json.dumps(roster, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(roster)} aircraft -> {OUTPUT}")
+
+    sections = json.loads(strip_comments((aircraft_dir.parent.parent / "docs" / "credits.json").read_text(encoding="utf-8")))
+    makers = next(s["credits"] for s in sections if s["section"] == "Aircraft")
+    CREDITS.write_text(json.dumps(makers, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"{len(makers)} makers -> {CREDITS}")
 
 
 if __name__ == "__main__":

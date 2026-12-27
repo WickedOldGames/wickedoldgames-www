@@ -73,6 +73,30 @@ The light lockup goes on paper, the dark one (cream on black) on dark grounds su
 the aircraft tables of the aces README in the quetoo repository. Both are sibling checkouts. Regenerate
 it when an aircraft is added or retuned; do not edit it by hand. Counts on the site come from it.
 
+### Models
+
+`static/media/aces/models/*.glb` are baked from aces-data by `scripts/models.py`; do not edit them by hand. Bake an
+aircraft again when its model or its default livery changes, or the hangar goes on showing the old one: nothing checks.
+
+An element with a `data-model`, the address of a `.glb`, and a `data-name` opens it in the lightbox. Nothing in the
+viewer is about aircraft: Quetoo's models can use it once something bakes them. `main.js` imports `viewer.js`, and
+three.js with it, when the first is chosen, so a page costs nothing for having them. The vertex colors of a model are
+the game's baked occlusion, which `viewer.js` takes from the light of the sky alone, as the game does.
+
+`static/js/vendor/three-<version>.js` in the theme is three.js, cut down to what `viewer.js` imports. To add to it or
+to move to a newer one, bundle these with esbuild (`--bundle --minify --format=esm --legal-comments=inline`), and
+name the file for the version:
+
+```js
+export {
+  BackSide, Box3, Color, DirectionalLight, Mesh, NeutralToneMapping, PerspectiveCamera, PMREMGenerator, Scene, ShaderMaterial,
+  SphereGeometry, Vector3, WebGLRenderer,
+} from 'three';
+export { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+export { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+export { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+```
+
 ### Teams, not sides
 
 The Entente and the Central Powers are "teams", in code and in prose. "Side" means a brush side.

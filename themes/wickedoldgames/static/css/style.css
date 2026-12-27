@@ -359,6 +359,14 @@ body.theme-aces::before {
 .aircraft h3 { margin: 0 0 0.3rem; font-family: var(--stencil); font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; font-size: 1.15rem; }
 .aircraft-debut { font-family: var(--stencil); color: var(--red); }
 .aircraft-picture { display: block; width: 100%; height: 10rem; object-fit: contain; margin-bottom: 0.6rem; }
+.theme-aces .lightbox-model-name { font-family: var(--stencil); text-transform: uppercase; letter-spacing: 0.03em; }
+.aircraft-look { position: relative; display: block; width: 100%; padding: 0; background: none; border: 0; color: inherit; font: inherit; cursor: pointer; }
+.aircraft-look span { position: absolute; right: 0; bottom: 0.6rem; padding: 0.15rem 0.5rem; background: var(--linen-2); border: 1px solid var(--linen-border); font-size: 0.8rem; color: var(--linen-soft); }
+.aircraft-look:hover span, .aircraft-look:focus-visible span { color: var(--red); border-color: var(--red); }
+.roster-credits { margin-top: 2.5rem; }
+.roster-credits ul { padding: 0; list-style: none; columns: 20rem; column-gap: 2rem; font-size: 0.92rem; }
+.roster-credits li { margin-bottom: 0.5rem; break-inside: avoid; }
+.roster-credits small { white-space: nowrap; color: var(--linen-soft); }
 .aircraft-overview { font-size: 0.92rem; line-height: 1.5; flex: 1; }
 .aircraft-stats, .figures { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.4rem 1rem; margin: 0.4rem 0 0; font-size: 0.9rem; }
 .aircraft-stats div, .figures div { display: flex; justify-content: space-between; gap: 0.5rem; border-bottom: 1px dotted var(--linen-border); }

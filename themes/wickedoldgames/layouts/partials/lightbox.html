@@ -1,7 +1,13 @@
 <div class="lightbox" id="lightbox">
-  <button class="lightbox-close">&times;</button>
+  <button class="lightbox-close" aria-label="Close">&times;</button>
   <img id="lightbox-img" src="" alt="Screenshot">
   <iframe id="lightbox-video" src="" title="Video" frameborder="0"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
     allowfullscreen></iframe>
+  <div class="lightbox-model" id="lightbox-model">
+    <canvas></canvas>
+    <p class="lightbox-model-name"></p>
+    <p class="lightbox-model-status" role="status"></p>
+    <p class="lightbox-model-hint">Drag to turn it, scroll or pinch to zoom, and drag with the right button or two fingers to move it.</p>
+  </div>
 </div>

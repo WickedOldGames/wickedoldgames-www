@@ -21,8 +21,7 @@
   {{ partial "aircraft-figures.html" $aircraft }}
   <p class="aircraft-source">
     <span class="source source-{{ $aircraft.source }}" aria-hidden="true">{{ $source.badge }}</span>
-    <span>Original model by {{ $aircraft.maker | default "an unknown maker" }}, from <a href="{{ $source.url }}">{{ $source.name }}</a>.
-      <a href="https://github.com/jdolan/aces-data/blob/main/target/aces/docs/models-{{ $aircraft.model }}.txt">Its full record</a></span>
+    <span>Original model by {{ $aircraft.maker | default "an unknown maker" }}, from <a href="{{ $source.url }}">{{ $source.name }}</a>.</span>
   </p>
 </div>
 <script type="module" src="/js/viewer.js?v={{ .Site.Params.cssVersion }}"></script>

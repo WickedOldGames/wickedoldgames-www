@@ -10,10 +10,9 @@ The download is only the engine and the game. The first time you start it, Aces 
 and sounds, about 2.3 GB, so give it a few minutes on your home connection and then you're set. After that it
 only fetches what has changed.
 
-**Windows.** Extract the archive somewhere you can write to, rather than `Program Files`, and run
-`bin\aces.exe`. _SmartScreen_ may warn you about it the first time. Click **More info**, then **Run anyway**.
-If Windows says that `VCRUNTIME140.dll` or `MSVCP140.dll` is missing, install Microsoft's
-[Visual C++ runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe) and try again.
+**Windows.** Run the installer. It puts Aces in `Program Files` and on the Start menu, and lets it through
+Windows' firewall. _SmartScreen_ may warn you about it. Click **More info**, then **Run anyway**. If you'd rather
+not install anything, extract the `.zip` to a folder you can write to and run `bin\aces.exe`.
 
 **macOS.** Drag **Aces** to a folder you can write to, such as `Applications` in your home folder, and open it.
 

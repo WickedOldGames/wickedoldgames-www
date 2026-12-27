@@ -23,7 +23,7 @@ disableKinds = ['taxonomy', 'term', 'RSS']
   # The stats service, which the Aces stats and servers pages read, from the visitor's browser.
   statsApi = 'https://giblets.quetoo.org/api'
   # The Aces release that the download page links to until its script finds a newer one: a release that exists
-  acesVersion = "0.1.1"
+  acesVersion = "0.1.2"
   cssVersion = "7"
 
 [menu]

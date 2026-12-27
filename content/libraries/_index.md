@@ -3,7 +3,7 @@ title: "The Libraries"
 description: "Objectively, ObjectivelyGPU and ObjectivelyMVC: open source C libraries for objects, GPU graphics and game interfaces. Zlib licensed."
 ---
 
-Quetoo is written in C. C gives you structs, function pointers, and plenty of rope. It does not give you
+The Quetoo engine is written in C. C gives you structs, function pointers, and plenty of rope. It does not give you
 objects, collections, a GPU, or a way to build a menu. So we wrote three libraries to fill the gaps, and
 they've grown up enough to stand on their own.
 

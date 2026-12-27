@@ -4,18 +4,12 @@
   <h1>{{ .Title }}</h1>
   {{ .Content }}
 
-  <section class="roster-sources" id="sources">
-    <h2>Where they came from</h2>
-    <p>None of these aircraft began with us. Each is somebody else's model, which we've reworked for the game, and each
-      wears a badge that says where it came from:</p>
-    {{ partial "aircraft-sources.html" $all }}
-  </section>
-
+  {{ partial "aircraft-sources.html" $all }}
+  
   {{ range .RegularPages }}
   {{ $fleet := where $all "team" .Params.team }}
   <section class="roster-team" id="{{ .Params.team }}">
     <h2>{{ .Params.name }}</h2>
-    <p class="roster-blurb">{{ .Params.blurb }}</p>
     <div class="roster">
       {{ range .Params.tease }}
       {{ range where $fleet "id" . }}{{ partial "aircraft-card.html" . }}{{ else }}{{ errorf "The hangar teases an aircraft that the fleet lacks: %s" . }}{{ end }}
@@ -24,18 +18,5 @@
     <p class="roster-more"><a class="btn" href="{{ .RelPermalink }}">See all {{ len $fleet }}</a></p>
   </section>
   {{ end }}
-
-  <section class="roster-credits" id="credits">
-    <h2>Who made them</h2>
-    <p>Everyone we know of whose work is in the aircraft. The models as the game has them, and
-      <a href="https://github.com/jdolan/aces-data/tree/main/target/aces/docs">the record of each one's origin and licence</a>, are in
-      <a href="https://github.com/jdolan/aces-data">aces-data</a>, the game's open repository. If one is yours and we've got it wrong,
-      or you'd rather it weren't here, <a href="https://github.com/jdolan/quetoo/issues">tell us</a> and we'll put it right.</p>
-    <ul>
-      {{ range hugo.Data.credits }}
-      <li><strong>{{ .who }}</strong>: {{ .what }}{{ with .terms }} <small>{{ . }}</small>{{ end }}</li>
-      {{ end }}
-    </ul>
-  </section>
 </div>
 {{ end }}

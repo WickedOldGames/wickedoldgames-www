@@ -5,8 +5,7 @@
   {{ .Content }}
 
   {{ partial "aircraft-sources.html" $fleet }}
-  <p class="roster-blurb">Each badge says where the aircraft's original model came from. <a href="{{ .Parent.RelPermalink }}#credits">Who made them</a> names everyone.</p>
-
+  
   <div class="roster">
     {{ range $fleet }}{{ partial "aircraft-card.html" . }}{{ end }}
   </div>

@@ -9,4 +9,4 @@ weight: 1
 tease: [sopwith-camel, spad-s7, handley-page-o400]
 ---
 
-French, British and Italian aircraft, in the order they reached the front. Click a picture to turn one about and look it over.
+French, British and Italian aircraft, in the order they reached the front.

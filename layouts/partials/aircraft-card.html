@@ -3,8 +3,8 @@
 {{- $model := printf "/media/aces/models/%s.glb" .model -}}
 {{- if not (fileExists (printf "static%s" $model)) }}{{ errorf "The hangar has no model of %s: see scripts/models.py" .id }}{{ end -}}
 {{- $source := index (where hugo.Data.sources "id" .source) 0 -}}
-{{- $origin := printf "Original model: %s, maker unknown" $source.name -}}
-{{- if .maker }}{{ $origin = printf "Original model: %s, %s" .maker $source.name }}{{ end -}}
+{{- $origin := printf "%s, maker unknown" $source.name -}}
+{{- if .maker }}{{ $origin = printf "%s" .maker }}{{ end -}}
 <article class="aircraft" id="{{ .id }}">
   <header>
     <h3>{{ .title }}</h3>
@@ -13,7 +13,6 @@
   {{ with (resources.Get (printf "aircraft/%s.webp" .id)) }}
   <button class="aircraft-look" type="button" data-model="{{ $model }}" data-name="{{ $title }}" data-note="{{ $origin }}" aria-label="Look over the {{ $title }}">
     <img class="aircraft-picture" src="{{ .RelPermalink }}" alt="" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">
-    <span>Look it over</span>
   </button>
   {{ else }}
   {{ errorf "The hangar has no picture of %s: see scripts/pictures.py" .id }}

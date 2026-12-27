@@ -351,7 +351,6 @@ body.theme-aces::before {
 
 /* Aircraft */
 
-.roster-blurb { color: var(--linen-soft); }
 .roster { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1rem; margin-bottom: 1rem; }
 .aircraft { background: var(--linen-2); border: 1px solid var(--linen-border); padding: 0.9rem 1.1rem 1rem; display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; } /* so that a row's cards share their lines */
 .aircraft header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--linen-border); margin-bottom: 0.6rem; }
@@ -362,7 +361,7 @@ body.theme-aces::before {
 .aircraft-look { position: relative; display: block; width: 100%; padding: 0; background: none; border: 0; color: inherit; font: inherit; cursor: pointer; }
 .aircraft-look span { position: absolute; right: 0; bottom: 0.6rem; padding: 0.15rem 0.5rem; background: var(--linen-2); border: 1px solid var(--linen-border); font-size: 0.8rem; color: var(--linen-soft); }
 .aircraft-look:hover span, .aircraft-look:focus-visible span { color: var(--red); border-color: var(--red); }
-.aircraft-source { display: flex; align-items: start; gap: 0.5rem; margin: 0.8rem 0 0; font-size: 0.82rem; line-height: 1.35; min-height: 1.9rem; color: var(--linen-soft); }
+.aircraft-source { display: flex; align-items: start; gap: 0.5rem; margin: 0.8rem 0 0; font-size: 0.82rem; line-height: 2; min-height: 1.9rem; color: var(--linen-soft); }
 .roster-more { text-align: center; }
 
 /* Where a model came from: a badge like a cockade, with the source's letters */

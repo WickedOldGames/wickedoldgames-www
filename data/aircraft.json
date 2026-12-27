@@ -25,7 +25,7 @@
     "overview": "A small, fast British scout, among the first single-seaters at the front, flown by the RFC and the RNAS in 1915 and 1916 with a Lewis gun over its wing or angled out past its propeller. In one Lanoe Hawker shot down two German aircraft and forced down a third on 25 July 1915, and won the first Victoria Cross for air combat.",
     "model": "bristol-scout",
     "source": "flightgear",
-    "maker": "Lester Boffo, 3DP and ArgonV"
+    "maker": "Lester Boffo, 3DP & ArgonV"
   },
   {
     "id": "caudron-g4",
@@ -235,7 +235,7 @@
     "overview": "A British fighter famous for its agility in a dogfight, though hard to fly for novices. It is credited with more kills than any other Allied fighter of the war, and Billy Barker scored 46 victories in one.",
     "model": "sopwith-camel",
     "source": "flightgear",
-    "maker": "AJ MacLeod and Vivian Meazza"
+    "maker": "AJ MacLeod & Vivian Meazza"
   },
   {
     "id": "ansaldo-sva5",
@@ -347,7 +347,7 @@
     "overview": "An armed German reconnaissance two-seater, with a synchronised Spandau for its pilot and a Parabellum on a ring for its observer, which reached the front in December 1915 and replaced the B.II. It spotted for the artillery, photographed the lines and dropped light bombs, and was praised for its handling. It was relegated to secondary duties in mid-1917.",
     "model": "albatros-c3",
     "source": "flightgear",
-    "maker": "Lester Boffo and the artists of Fighter Squadron-WWI"
+    "maker": "Lester Boffo"
   },
   {
     "id": "albatros-d1",
@@ -375,7 +375,7 @@
     "overview": "A German sesquiplane fighter, with two guns, that reached the Jagdstaffeln in December 1916. It gave them the air in Bloody April, and the D.V that followed it offered so little more that many pilots kept it. Its single-spar lower wing could fail in a dive.",
     "model": "albatros-d3",
     "source": "flightgear",
-    "maker": "ArgonV and the artists of Fighter Squadron-WWI"
+    "maker": "ArgonV"
   },
   {
     "id": "halberstadt-d3",
@@ -417,7 +417,7 @@
     "overview": "An improved Albatros D.V, and the main German fighter until the Fokker D.VII arrived in mid-1918. Its wing structure had problems that were only partly fixed.",
     "model": "albatros-d5",
     "source": "x-plane",
-    "maker": "W. E. Stephens and Kurt Schwabauer"
+    "maker": "W. E. Stephens & Kurt Schwabauer"
   },
   {
     "id": "fokker-dr1",
@@ -459,7 +459,7 @@
     "overview": "A German fighter that reached front-line units in August 1917, mostly with Bavarian Jastas. Its strong twin-spar lower wing let it dive hard and made it good at attacking observation balloons.",
     "model": "pfalz-d3",
     "source": "x-plane",
-    "maker": "Timothy Rogers and Dan Hopgood"
+    "maker": "Timothy Rogers & Dan Hopgood"
   },
   {
     "id": "rumpler-c4",

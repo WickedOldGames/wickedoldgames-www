@@ -46,7 +46,7 @@ SOURCES = {
     "caproni-ca3": BARANGER,
     "caudron-g3": BARANGER,
     "caudron-g4": BARANGER,
-    "fokker-d7": ("cgtrader", None),
+    "fokker-d7": ("cgtrader", "crazyyaun"),
     "fokker-d8": ("sketchfab", "Jonpupu"),
     "fokker-dr1": ("flightgear", "Erik Hofman"),
     "fokker-e3": BARANGER,

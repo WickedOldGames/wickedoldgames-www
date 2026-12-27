@@ -276,8 +276,8 @@
     "ceiling": 5200,
     "overview": "A French rotary-engined fighter, slim and fast, which the French passed over for the SPAD S.XIII, and the first fighter of the American pursuit squadrons. In it Douglas Campbell and Alan Winslow of the 94th Aero Squadron, the Hat in the Ring, scored the AEF's first victories on 14 April 1918, and Eddie Rickenbacker became an ace.",
     "model": "nieuport-28",
-    "source": "unknown",
-    "maker": null
+    "source": "cgtrader",
+    "maker": "wadimwall"
   },
   {
     "id": "sopwith-dolphin",

@@ -55,7 +55,7 @@ SOURCES = {
     "handley-page-o400": BARANGER,
     "nieuport-11": BARANGER,
     "nieuport-17": ("x-plane", "Paolo Matricardi and Dan Hopgood"),
-    "nieuport-28": ("unknown", None),
+    "nieuport-28": ("cgtrader", "wadimwall"),
     "pfalz-d3": ("x-plane", "Timothy Rogers and Dan Hopgood"),
     "raf-be12": ("flightgear", "Lester Boffo, 3DP and ArgonV"),
     "raf-se5a": BARANGER,

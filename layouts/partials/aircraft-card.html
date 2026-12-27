@@ -4,7 +4,7 @@
 {{- if not (fileExists (printf "static%s" $model)) }}{{ errorf "The hangar has no model of %s: see scripts/models.py" .id }}{{ end -}}
 {{- $source := index (where hugo.Data.sources "id" .source) 0 -}}
 {{- $origin := printf "Original model: %s, maker unknown" $source.name -}}
-{{- if .maker }}{{ $origin = printf "Original model: %s, %s" .maker $source.name }}{{ else if eq .source "unknown" }}{{ $origin = "Original model: source and maker unknown" }}{{ end -}}
+{{- if .maker }}{{ $origin = printf "Original model: %s, %s" .maker $source.name }}{{ end -}}
 <article class="aircraft" id="{{ .id }}">
   <header>
     <h3>{{ .title }}</h3>

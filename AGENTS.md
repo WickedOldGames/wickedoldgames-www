@@ -74,7 +74,8 @@ the aircraft tables of the aces README in the quetoo repository. Both are siblin
 it when an aircraft is added or retuned; do not edit it by hand. Counts on the site come from it.
 
 `/aces/aircraft/` teases three aircraft of each team, which the front matter of the two fleets' pages names, and each
-fleet's page holds all of its own.
+fleet's page holds all of its own. Each aircraft has a page too, `/aces/aircraft/<id>/`, with the viewer at its top:
+`content/aces/aircraft/_content.gotmpl` makes them from the roster, and `layouts/aces/aircraft-page.html` draws them.
 
 ### Where a model came from
 
@@ -87,10 +88,10 @@ model's record, aces-data's `target/aces/docs/models-<model>.txt`; where that do
 `static/media/aces/models/*.glb` are baked from aces-data by `scripts/models.py`; do not edit them by hand. Bake an
 aircraft again when its model or its default livery changes, or the hangar goes on showing the old one: nothing checks.
 
-An element with a `data-model`, the address of a `.glb`, and a `data-name` opens it in the lightbox. Nothing in the
-viewer is about aircraft: Quetoo's models can use it once something bakes them. `main.js` imports `viewer.js`, and
-three.js with it, when the first is chosen, so a page costs nothing for having them. The vertex colors of a model are
-the game's baked occlusion, which `viewer.js` takes from the light of the sky alone, as the game does.
+A page shows one in a `.viewer`, whose `data-model` is the address of the `.glb`, and loads `viewer.js`, which brings
+three.js with it: see `layouts/aces/aircraft-page.html`. Nothing in the viewer is about aircraft: Quetoo's models can use
+it once something bakes them. The wheel scrolls the page until the visitor has clicked the model. The vertex colors of a
+model are the game's baked occlusion, which `viewer.js` takes from the light of the sky alone, as the game does.
 
 `static/js/vendor/three-<version>.js` in the theme is three.js, cut down to what `viewer.js` imports. To add to it or
 to move to a newer one, bundle these with esbuild (`--bundle --minify --format=esm --legal-comments=inline`), and

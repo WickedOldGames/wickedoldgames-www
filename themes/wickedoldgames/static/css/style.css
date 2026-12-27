@@ -355,14 +355,21 @@ body.theme-aces::before {
 .aircraft { background: var(--linen-2); border: 1px solid var(--linen-border); padding: 0.9rem 1.1rem 1rem; display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; } /* so that a row's cards share their lines */
 .aircraft header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--linen-border); margin-bottom: 0.6rem; }
 .aircraft h3 { margin: 0 0 0.3rem; font-family: var(--stencil); font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; font-size: 1.15rem; }
+.aircraft h3 a { color: inherit; text-decoration: none; }
+.aircraft h3 a:hover, .aircraft h3 a:focus-visible { color: var(--red); }
 .aircraft-debut { font-family: var(--stencil); color: var(--red); }
 .aircraft-picture { display: block; width: 100%; height: 10rem; object-fit: contain; margin-bottom: 0.6rem; }
-.theme-aces .lightbox-model-name { font-family: var(--stencil); text-transform: uppercase; letter-spacing: 0.03em; }
-.aircraft-look { position: relative; display: block; width: 100%; padding: 0; background: none; border: 0; color: inherit; font: inherit; cursor: pointer; }
-.aircraft-look span { position: absolute; right: 0; bottom: 0.6rem; padding: 0.15rem 0.5rem; background: var(--linen-2); border: 1px solid var(--linen-border); font-size: 0.8rem; color: var(--linen-soft); }
-.aircraft-look:hover span, .aircraft-look:focus-visible span { color: var(--red); border-color: var(--red); }
+.aircraft-look { display: block; }
 .aircraft-source { display: flex; align-items: start; gap: 0.5rem; margin: 0.8rem 0 0; font-size: 0.82rem; line-height: 2; min-height: 1.9rem; color: var(--linen-soft); }
 .roster-more { text-align: center; }
+
+/* An aircraft's own page: the viewer fills the top of its panel, to the edges */
+.aircraft-page .viewer { margin: -2.25rem -2.5rem 1.75rem; background: var(--linen-2); border-bottom: 2px solid var(--linen-ink); }
+.aircraft-page header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.aircraft-page .aircraft-debut { font-size: 1.7rem; }
+.aircraft-page .aircraft-stats { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); font-size: 1rem; margin: 1.25rem 0; }
+.aircraft-page .aircraft-stats small { display: inline; margin-left: 0.4rem; }
+.aircraft-page .aircraft-source { align-items: center; font-size: 0.92rem; line-height: 1.5; }
 
 /* Where a model came from: a badge like a cockade, with the source's letters */
 .source { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--badge); box-shadow: inset 0 0 0 2px var(--badge), inset 0 0 0 3px var(--linen-2); color: #fff; font: 700 0.72rem/1 var(--stencil); }
@@ -427,6 +434,7 @@ body.theme-aces::before {
   .footer-container { grid-template-columns: 1fr 1fr; }
   .footer-brand { grid-column: 1 / -1; }
   .theme-aces .page-content { margin: 1rem 0.6rem 2rem; padding: 1.5rem 1.1rem 1.75rem; }
+  .aircraft-page .viewer { margin: -1.5rem -1.1rem 1.25rem; }
   .doc-figure-right, .doc-figure-left { float: none; max-width: 100%; margin: 1rem 0; }
   .gallery { grid-template-columns: 1fr; }
 }

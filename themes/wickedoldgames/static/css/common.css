@@ -1,4 +1,4 @@
-/* What every page shares, whichever part of the site it belongs to: the lightbox, the placeholders, the
+/* What every page shares, whichever part of the site it belongs to: the lightbox, the viewer, the placeholders, the
  * stats and servers pages, and what asks for support. Each look colors these with the variables that it sets:
  *
  *   --ground  the ground of the page
@@ -17,20 +17,20 @@
 .lightbox.active { display: flex; }
 .lightbox img { max-width: 94vw; max-height: 92vh; }
 .lightbox iframe { display: none; width: min(94vw, 160vh); aspect-ratio: 16 / 9; border: 0; }
-.lightbox.model { background: var(--ground); }
-.lightbox.model .lightbox-close { color: inherit; }
-.lightbox.model > img { display: none; }
-.lightbox-model { display: none; position: absolute; inset: 0; text-align: center; }
-.lightbox.model .lightbox-model { display: block; }
-.lightbox-model canvas { display: block; width: 100%; height: 100%; cursor: grab; outline: 0; }
-.lightbox-model canvas:active { cursor: grabbing; }
-.lightbox-model p { position: absolute; left: 0; right: 0; margin: 0; padding: 0 4rem; pointer-events: none; }
-.lightbox-model-name { top: 1rem; font-size: 1.4rem; font-weight: 700; }
-.lightbox-model-note { top: 3rem; font-size: 0.9rem; color: var(--soft); }
-.lightbox-model-status { top: 50%; }
-.lightbox-model-hint { bottom: 1rem; font-size: 0.9rem; color: var(--soft); transition: opacity 0.4s; }
-.lightbox-model.handled .lightbox-model-hint { opacity: 0; }
 .lightbox-close { z-index: 1; position: absolute; top: 0.5rem; right: 1rem; background: none; border: 0; color: #fff; font-size: 2.5rem; cursor: pointer; }
+
+/* ── A model, to turn about ── */
+
+.viewer { position: relative; height: clamp(18rem, 52vw, min(35rem, 75vh)); text-align: center; }
+.viewer canvas, .viewer-picture { position: absolute; inset: 0; width: 100%; height: 100%; }
+.viewer canvas { opacity: 0; cursor: grab; outline: 0; }
+.viewer canvas:active { cursor: grabbing; }
+.viewer.shown canvas { opacity: 1; }
+.viewer-picture { padding: 8%; object-fit: contain; }
+.viewer.shown .viewer-picture { visibility: hidden; }
+.viewer p { position: absolute; left: 0; right: 0; bottom: 0.8rem; margin: 0; padding: 0 1rem; font-size: 0.9rem; color: var(--soft); pointer-events: none; }
+.viewer-hint { opacity: 0; transition: opacity 0.4s; }
+.viewer.shown:not(.handled) .viewer-hint { opacity: 1; }
 
 /* ── Placeholders ── */
 

@@ -1,0 +1,29 @@
+{{ define "main" }}
+{{ $aircraft := index (where hugo.Data.aircraft "id" .Params.aircraft) 0 }}
+{{ $source := index (where hugo.Data.sources "id" $aircraft.source) 0 }}
+{{ $model := printf "/media/aces/models/%s.glb" $aircraft.model }}
+{{ if not (fileExists (printf "static%s" $model)) }}{{ errorf "The hangar has no model of %s: see scripts/models.py" $aircraft.id }}{{ end }}
+<div class="page-content container aircraft-page">
+  <div class="viewer" data-model="{{ $model }}">
+    {{ with resources.Get (printf "aircraft/%s.webp" $aircraft.id) }}
+    <img class="viewer-picture" src="{{ .RelPermalink }}" alt="{{ $aircraft.title }}" width="{{ .Width }}" height="{{ .Height }}">
+    {{ end }}
+    <canvas></canvas>
+    <p class="viewer-status" role="status"></p>
+    <p class="viewer-hint">Drag to turn it. To zoom, click it and scroll, or pinch.</p>
+  </div>
+
+  <header>
+    <h1>{{ .Title }}</h1>
+    <span class="aircraft-debut">{{ $aircraft.debut }}</span>
+  </header>
+  <p>{{ $aircraft.overview }}</p>
+  {{ partial "aircraft-figures.html" $aircraft }}
+  <p class="aircraft-source">
+    <span class="source source-{{ $aircraft.source }}" aria-hidden="true">{{ $source.badge }}</span>
+    <span>Original model by {{ $aircraft.maker | default "an unknown maker" }}, from <a href="{{ $source.url }}">{{ $source.name }}</a>.
+      <a href="https://github.com/jdolan/aces-data/blob/main/target/aces/docs/models-{{ $aircraft.model }}.txt">Its full record</a></span>
+  </p>
+</div>
+<script type="module" src="/js/viewer.js?v={{ .Site.Params.cssVersion }}"></script>
+{{ end }}

@@ -48,7 +48,7 @@ python3 -I scripts/aircraft.py
 Every aircraft needs a picture, or the site does not build. Take a screenshot in the game's aircraft viewer, and cut
 it out with `scripts/pictures.py`, whose head says how.
 
-It needs a model too, which a visitor turns about in the lightbox. `scripts/models.py` bakes it from aces-data's, with
+It needs a model too, which a visitor turns about at the top of the aircraft's page. `scripts/models.py` bakes it from aces-data's, with
 [gltfpack](https://github.com/zeux/meshoptimizer/tree/master/gltf), numpy and Pillow:
 
 ```sh

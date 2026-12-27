@@ -1,0 +1,12 @@
+{{- /* A page for each aircraft of data/aircraft.json, at /aces/aircraft/<id>/, which layouts/aces/aircraft-page.html draws. */ -}}
+{{ range hugo.Data.aircraft }}
+  {{ $picture := "" }}
+  {{ with resources.Get (printf "aircraft/%s.webp" .id) }}{{ $picture = (.Process "jpg #efe3c6").RelPermalink }}{{ end }}
+  {{ $.AddPage (dict
+    "path" .id
+    "title" .title
+    "description" (truncate 160 .overview)
+    "layout" "aircraft-page"
+    "params" (dict "aircraft" .id "image" $picture)
+  ) }}
+{{ end }}

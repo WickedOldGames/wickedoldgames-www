@@ -1,28 +1,21 @@
 {{- /* One aircraft of data/aircraft.json, as the hangar and the two fleets show it. */ -}}
-{{- $title := .title -}}
-{{- $model := printf "/media/aces/models/%s.glb" .model -}}
-{{- if not (fileExists (printf "static%s" $model)) }}{{ errorf "The hangar has no model of %s: see scripts/models.py" .id }}{{ end -}}
+{{- $page := printf "/aces/aircraft/%s/" .id -}}
 {{- $source := index (where hugo.Data.sources "id" .source) 0 -}}
 {{- $origin := printf "%s, maker unknown" $source.name -}}
 {{- if .maker }}{{ $origin = printf "%s" .maker }}{{ end -}}
 <article class="aircraft" id="{{ .id }}">
   <header>
-    <h3>{{ .title }}</h3>
+    <h3><a href="{{ $page }}">{{ .title }}</a></h3>
     <span class="aircraft-debut">{{ .debut }}</span>
   </header>
   {{ with (resources.Get (printf "aircraft/%s.webp" .id)) }}
-  <button class="aircraft-look" type="button" data-model="{{ $model }}" data-name="{{ $title }}" data-note="{{ $origin }}" aria-label="Look over the {{ $title }}">
+  <a class="aircraft-look" href="{{ $page }}" tabindex="-1" aria-hidden="true">
     <img class="aircraft-picture" src="{{ .RelPermalink }}" alt="" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">
-  </button>
+  </a>
   {{ else }}
   {{ errorf "The hangar has no picture of %s: see scripts/pictures.py" .id }}
   {{ end }}
   <p class="aircraft-overview">{{ .overview }}</p>
-  <dl class="aircraft-stats">
-    <div><dt>Crew</dt><dd>{{ .crew }}</dd></div>
-    <div><dt>Engine</dt><dd>{{ .power }} kW<small>{{ math.Round (mul .power 1.34102) | int }} hp</small></dd></div>
-    <div><dt>Speed</dt><dd>{{ math.Round (mul .maxSpeed 3.6) | int }} km/h</dd></div>
-    <div><dt>Ceiling</dt><dd>{{ lang.FormatNumber 0 .ceiling }} m</dd></div>
-  </dl>
+  {{ partial "aircraft-figures.html" . }}
   <p class="aircraft-source"><span class="source source-{{ .source }}" aria-hidden="true">{{ $source.badge }}</span>{{ $origin }}</p>
 </article>

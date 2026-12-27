@@ -67,7 +67,7 @@
     "overview": "The Scout C refined, the last of the Bristol Scouts, here with the 100 hp Gnome Monosoupape that fifty of the RNAS's had, which gave it 104 mph. Few had the synchronised Vickers that would have made it a fighter, and the RFC sent no more to France after the summer of 1916.",
     "model": "bristol-scout",
     "source": "flightgear",
-    "maker": "Lester Boffo, 3DP and ArgonV"
+    "maker": "Lester Boffo, 3DP & ArgonV"
   },
   {
     "id": "nieuport-11",
@@ -95,7 +95,7 @@
     "overview": "An improved French sesquiplane with better climb and manoeuvrability. Georges Guynemer, Albert Ball and Billy Bishop all flew it, and it was used by the Escadrille Lafayette.",
     "model": "nieuport-17",
     "source": "x-plane",
-    "maker": "Paolo Matricardi and Dan Hopgood"
+    "maker": "Paolo Matricardi & Dan Hopgood"
   },
   {
     "id": "raf-be12",
@@ -109,7 +109,7 @@
     "overview": "The B.E.2c with the 150 hp RAF 4a air-cooled V-12 and a single seat, built to fight, in service with Nos. 19 and 21 Squadrons in France from August 1916 and withdrawn in March 1917. Its synchronised Vickers sat on the port side, and it carried up to 336 lb of bombs. It was stable, and no more manoeuvrable than the B.E.2c: Lieutenant Watkins of No. 37 Squadron shot down the Zeppelin L 48 in one in June 1917.",
     "model": "raf-be12",
     "source": "flightgear",
-    "maker": "Lester Boffo, 3DP and ArgonV"
+    "maker": "Lester Boffo, 3DP & ArgonV"
   },
   {
     "id": "spad-s7",

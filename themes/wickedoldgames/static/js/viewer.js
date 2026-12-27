@@ -1,6 +1,6 @@
 /**
- * Shows a model, a .glb, in the lightbox, to turn about and look over. main.js loads this, and three.js with it,
- * once a visitor chooses something with a `data-model`: a page that is only read never fetches either.
+ * Shows a model, a .glb, in the page's `.viewer`, to turn about and look over: its `data-model` is the model's address.
+ * Only a page that has one loads this, and three.js with it.
  */
 import {
   BackSide, Box3, Color, DirectionalLight, Mesh, NeutralToneMapping, PerspectiveCamera, PMREMGenerator, Quaternion, Scene,
@@ -9,9 +9,8 @@ import {
 
 const FOV = 30;
 
-let renderer, scene, camera, controls, sun, model;
+let renderer, scene, camera, controls, sun;
 const sunward = new Vector3(), framed = new Quaternion(), lit = new Quaternion(), turned = new Quaternion();
-let shown = 0; // which of the models asked for is wanted: one that comes after another was chosen is dropped
 
 /** The light of the sky: bright overhead, brighter at the horizon, and the ground's below. */
 function skyLight(renderer) {
@@ -57,10 +56,16 @@ function setUp(canvas) {
   controls = new OrbitControls(camera, canvas);
   controls.enableDamping = true;
   controls.autoRotateSpeed = 1.2;
+
+  // the wheel, and a finger that moves up or down, scroll the page, until the visitor takes hold of the model
+  controls.enableZoom = false;
+  canvas.style.touchAction = 'pan-y';
   controls.addEventListener('start', () => {
     controls.autoRotate = false;
+    controls.enableZoom = true;
     canvas.parentElement.classList.add('handled');
   });
+  canvas.addEventListener('pointerleave', () => { controls.enableZoom = false; });
 }
 
 function draw() {
@@ -133,53 +138,35 @@ function frame(model) {
   controls.autoRotate = !matchMedia('(prefers-reduced-motion: reduce)').matches;
 }
 
-function drop() {
-  if (!model) return;
-  scene.remove(model);
-  model.traverse(o => {
-    if (!o.isMesh) return;
-    o.geometry.dispose();
-    for (const value of Object.values(o.material)) if (value?.isTexture) value.dispose();
-    o.material.dispose();
-  });
-  model = null;
+/** Shows the viewer's model, in place of the picture that is there until it has loaded. */
+async function show(viewer) {
+  const canvas = viewer.querySelector('canvas'), status = viewer.querySelector('.viewer-status');
+  status.textContent = 'Loading';
+  try {
+    setUp(canvas);
+    const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+    const { scene: model } = await loader.loadAsync(viewer.dataset.model, e => {
+      if (e.lengthComputable) status.textContent = `Loading ${Math.round(100 * e.loaded / e.total)}%`;
+    });
+    scene.add(model);
+    model.traverse(o => {
+      if (!o.isMesh) return;
+      o.castShadow = !o.material.transparent;
+      o.receiveShadow = true;
+      if (o.material.map) o.material.map.anisotropy = 8;
+      if (o.geometry.hasAttribute('color')) shade(o.material);
+    });
+    frame(model);
+    draw();
+    viewer.classList.add('shown');
+    status.textContent = '';
+
+    // it turns only while it is in view
+    new IntersectionObserver(seen => renderer.setAnimationLoop(seen.at(-1).isIntersecting ? draw : null)).observe(viewer);
+  } catch (e) {
+    console.error(e);
+    status.textContent = 'This model could not be shown.';
+  }
 }
 
-/**
- * Shows the model at the address on the canvas.
- *
- * @param say  is told how far along it is, and nothing once the model shows
- */
-export async function show(canvas, url, say) {
-  const turn = ++shown;
-  say('Loading');
-  if (!renderer) setUp(canvas);
-  canvas.parentElement.classList.remove('handled');
-  drop();
-  const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
-  const { scene: loaded } = await loader.loadAsync(url, e => {
-    if (turn === shown && e.lengthComputable) say(`Loading ${Math.round(100 * e.loaded / e.total)}%`);
-  });
-  if (turn !== shown) return;
-  model = loaded;
-  scene.add(model);
-  model.traverse(o => {
-    if (!o.isMesh) return;
-    o.castShadow = !o.material.transparent;
-    o.receiveShadow = true;
-    if (o.material.map) o.material.map.anisotropy = 8;
-    if (o.geometry.hasAttribute('color')) shade(o.material);
-  });
-  frame(model);
-  renderer.setAnimationLoop(draw);
-  say('');
-}
-
-/** Stops drawing, and lets the model go. */
-export function hide() {
-  shown++;
-  if (!renderer) return;
-  renderer.setAnimationLoop(null);
-  renderer.clear();
-  drop();
-}
+show(document.querySelector('.viewer'));

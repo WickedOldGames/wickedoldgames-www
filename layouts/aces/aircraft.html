@@ -6,7 +6,7 @@
 
   {{ partial "aircraft-sources.html" $all }}
   
-  {{ range .RegularPages }}
+  {{ range where .RegularPages "Layout" "fleet" }}
   {{ $fleet := where $all "team" .Params.team }}
   <section class="roster-team" id="{{ .Params.team }}">
     <h2>{{ .Params.name }}</h2>

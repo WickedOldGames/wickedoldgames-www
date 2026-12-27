@@ -1,0 +1,7 @@
+{{- /* The figures of one aircraft of data/aircraft.json, for its card and its page. */ -}}
+<dl class="aircraft-stats">
+  <div><dt>Crew</dt><dd>{{ .crew }}</dd></div>
+  <div><dt>Engine</dt><dd>{{ .power }} kW<small>{{ math.Round (mul .power 1.34102) | int }} hp</small></dd></div>
+  <div><dt>Speed</dt><dd>{{ math.Round (mul .maxSpeed 3.6) | int }} km/h</dd></div>
+  <div><dt>Ceiling</dt><dd>{{ lang.FormatNumber 0 .ceiling }} m</dd></div>
+</dl>

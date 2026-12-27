@@ -21,8 +21,8 @@ with Vulkan.
 
 ## Updates
 
-Aces updates itself. It offers a new version when you launch it, and installs it when you quit. New aircraft
-and maps come down at launch. Everybody in a match needs the same version, so take the update.
+Aces updates itself. It offers a new version when you launch it, and restarts to install it, or waits until you
+quit if you'd rather fly first. New aircraft and maps come down at launch. Everybody in a match needs the same version, so take the update.
 
 ## Fly it
 

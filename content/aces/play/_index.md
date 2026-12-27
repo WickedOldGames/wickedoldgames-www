@@ -28,7 +28,10 @@ pilots work the radiator only. The server decides whether auto-mixture and auto-
 | Does | Key |
 |---|---|
 | Fire the guns | Mouse 1 |
+| Fire the second guns, if you have any | Mouse 2 |
 | Drop a bomb, one each press | <kbd>X</kbd> |
+| Set how many bombs a press drops: 1, 2, 4 or 8 | <kbd>Shift</kbd>+<kbd>X</kbd> |
+| Look through a level bomber's bomb sight, and away again | <kbd>Z</kbd> |
 | Fire a flare, one each press | <kbd>F</kbd> |
 | Engine magnetos on and off | <kbd>Shift</kbd>+<kbd>E</kbd> |
 | Hold a rotary's blip switch | <kbd>B</kbd> |
@@ -39,8 +42,13 @@ pilots work the radiator only. The server decides whether auto-mixture and auto-
 | Double and halve the time scale, 0.25 to 8 | <kbd>]</kbd> and <kbd>[</kbd> |
 | Raise and lower the pilot's seat | <kbd>Page Up</kbd> and <kbd>Page Down</kbd> |
 | Move the seat forward and back | <kbd>Insert</kbd> and <kbd>Delete</kbd> |
+| Look closer, while you hold it | <kbd>Left Alt</kbd> |
 | Show or hide the chart | <kbd>M</kbd> |
+| Zoom the chart | Mouse wheel |
 | Show or hide the markers | <kbd>I</kbd> |
+| Talk, while you hold it | <kbd>V</kbd> |
+| Chat with everybody, or your team | <kbd>T</kbd>, or <kbd>Y</kbd> |
+| See the scoreboard, while you hold it | <kbd>Tab</kbd> |
 
 </div>
 
@@ -85,7 +93,7 @@ withhold them whatever you press.
 ## Joining a server
 
 Find a match in the game's server browser, or on the [servers page](/aces/servers/). It shows each server's map, and the scenario beside it, as
-`cappy (summer-1916)`. If you do not have the server's scenario, the game downloads it. You must have the
+`cappy multiplayer-autumn-1917`. If you do not have the server's scenario, the game downloads it. You must have the
 same aircraft as the server, so keep the game up to date.
 
 ## Hosting a server

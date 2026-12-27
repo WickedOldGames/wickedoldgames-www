@@ -35,7 +35,7 @@ the furball.
 Torque, inertia, stalls and spins. Engines have a power curve, they spool up, and they wear out.
 Rotaries kick with gyroscopic torque, have a blip switch, and give you a castor oil shower, just like
 the real thing. (Ask a Camel pilot what that did for their stomach.) Water-cooled engines have a
-radiator to mind, and every engine has a mixture lever: too rich and she smokes, too lean and she quits.
+radiator to mind, and most have a mixture lever: too rich and she smokes, too lean and she quits.
 
 {{< clip name="camel-roll" caption="A Camel rolls over the fields." >}}
 

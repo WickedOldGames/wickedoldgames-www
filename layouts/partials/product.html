@@ -1,0 +1,6 @@
+{{- /* The part of the site that a page belongs to, from hugo.toml's products: a game's, or the studio's. */ -}}
+{{- $id := "studio" -}}
+{{- range $game := slice "aces" "quetoo" -}}
+  {{- if hasPrefix $.RelPermalink (printf "/%s/" $game) -}}{{- $id = $game -}}{{- end -}}
+{{- end -}}
+{{- return merge (index site.Params.products $id) (dict "id" $id) -}}

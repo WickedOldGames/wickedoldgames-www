@@ -1,32 +1,119 @@
 baseURL = 'https://wickedoldgames.com/'
 title = 'Wicked Old Games'
 theme = 'wickedoldgames'
-disableKinds = ['taxonomy', 'term', 'RSS']
+disableKinds = ['taxonomy', 'term']
+
+# Quetoo's news alone has a feed, which its front matter asks for
+[outputs]
+  home = ['html']
+  section = ['html']
 
 [language]
   locale = 'en-us'
-
-[services]
-  [services.googleAnalytics]
-    # Jay is creating the GA4 property. Until its ID (G-XXXXXXXXXX) is set here, the tag is not
-    # emitted, even in production builds.
-    ID = ''
 
 [params]
   description = 'A one-person game studio. We make Quetoo, an arena shooter, and Aces: Wind in the Wires, a First World War flight sim.'
   discord = 'https://discord.gg/unb9U4b'
   github = 'https://github.com/jdolan'
-  sponsor = 'https://github.com/sponsors/jdolan'
+  support = 'https://github.com/sponsors/jdolan'
   youtube = 'https://youtube.com/@WickedOldGames'
   itch = 'https://wickedoldgames.itch.io'
-  quetoo = 'https://quetoo.org'
-  # The stats service, which the Aces stats and servers pages read, from the visitor's browser.
+  # The stats service, which the stats and servers pages read, from the visitor's browser.
   statsApi = 'https://giblets.quetoo.org/api'
   # The Aces release that the download page links to until its script finds a newer one: a release that exists
   acesVersion = "0.1.2"
-  cssVersion = "8"
+  cssVersion = "9"
+
+# The parts of the site, each with a look of its own. partials/product.html picks a page's by its address: a game's
+# pages are under its name, and the rest are the studio's.
+[params.products]
+  [params.products.studio]
+    name = 'Wicked Old Games'
+    stylesheet = 'style'
+    fonts = 'family=Libre+Franklin:ital,wght@0,400;0,600;0,800;1,400'
+    image = 'images/social-wog.jpg'
+    icons = [
+      { rel = 'icon', href = '/images/favicon.svg' },
+      { rel = 'apple-touch-icon', href = '/images/apple-touch-icon.png' }
+    ]
+    # Jay is creating the GA4 property. Until its ID (G-XXXXXXXXXX) is set here, and for Aces below, their pages
+    # carry no tag, even in production builds.
+    analytics = ''
+  [params.products.aces]
+    name = 'Aces: Wind in the Wires'
+    player = 'pilot'
+    stylesheet = 'style'
+    fonts = 'family=Libre+Franklin:ital,wght@0,400;0,600;0,800;1,400&family=Stardos+Stencil:wght@700'
+    image = 'images/social.jpg'
+    icons = [{ rel = 'icon', href = '/images/aces-icon.svg' }]
+    analytics = ''
+  [params.products.quetoo]
+    name = 'Quetoo'
+    player = 'player'
+    stylesheet = 'quetoo'
+    fonts = 'family=Coda:wght@400;800'
+    image = 'quetoo/images/hero.jpg'
+    icons = [{ rel = 'icon', href = '/images/quetoo-logo.png' }]
+    analytics = 'G-071NWTJCT1'
+    github = 'https://github.com/jdolan/quetoo'
+    itch = 'https://wickedoldgames.itch.io/quetoo'
+    facebook = 'https://www.facebook.com/@Quetoo.org'
 
 [menu]
+  [[menu.studio]]
+    name = 'Aces'
+    url = '/aces/'
+    weight = 1
+  [[menu.studio]]
+    name = 'Quetoo'
+    url = '/quetoo/'
+    weight = 2
+  [[menu.studio]]
+    name = 'Engine'
+    url = '/engine/'
+    weight = 3
+  [[menu.studio]]
+    name = 'Libraries'
+    url = '/libraries/'
+    weight = 4
+  [[menu.studio]]
+    name = 'YouTube'
+    url = 'https://youtube.com/@WickedOldGames'
+    weight = 5
+  [[menu.studio]]
+    name = 'Discord'
+    url = 'https://discord.gg/unb9U4b'
+    weight = 6
+
+  [[menu.quetoo]]
+    name = 'News'
+    url = '/quetoo/news/'
+    weight = 1
+  [[menu.quetoo]]
+    name = 'Media'
+    url = '/quetoo/media/'
+    weight = 2
+  [[menu.quetoo]]
+    name = 'Downloads'
+    url = '/quetoo/downloads/'
+    weight = 3
+  [[menu.quetoo]]
+    name = 'Docs'
+    url = '/quetoo/docs/'
+    weight = 4
+  [[menu.quetoo]]
+    name = 'Servers'
+    url = '/quetoo/servers/'
+    weight = 5
+  [[menu.quetoo]]
+    name = 'Stats'
+    url = '/quetoo/stats/'
+    weight = 6
+  [[menu.quetoo]]
+    name = 'Discord'
+    url = 'https://discord.gg/unb9U4b'
+    weight = 7
+
   [[menu.aces]]
     name = 'Overview'
     url = '/aces/'

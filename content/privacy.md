@@ -13,12 +13,12 @@ There are no accounts, no forms, no advertising and no comments here. The fonts 
 Fonts, so your browser asks Google's servers for them. Trailers come from YouTube, but nothing loads from
 YouTube until you press play; then the video plays from youtube-nocookie.com.
 
-The [servers](/aces/servers/) and [stats](/aces/stats/) pages of Aces ask giblets.quetoo.org, our own
-server, for what they show. The pilots' names and scores there come from matches on public servers.
+The servers and stats pages of [Aces](/aces/stats/) and [Quetoo](/quetoo/stats/) ask giblets.quetoo.org, our
+own server, for what they show. The names and scores there come from matches on public servers.
 
 ## The games
 
-Aces is built on Quetoo's engine. Quetoo's own [privacy page](https://quetoo.org/privacy/) says what the
+Aces is built on Quetoo's engine. Quetoo's own [privacy page](/quetoo/privacy/) says what the
 engine sends when it runs.
 
 Questions go to the [Discord](https://discord.gg/unb9U4b).

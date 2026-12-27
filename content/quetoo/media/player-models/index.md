@@ -1,0 +1,28 @@
+---
+title: "Player Models"
+description: "A gallery of Quetoo's player models — from battle-worn marines to alien horrors, each with unique skins and animations."
+date: 2026-09-13
+---
+
+<p class="ab-section-intro">Eighteen community-made player models, from the legendary Quake3 PPM community, remastered with ❤️</p>
+
+<div class="gallery-grid full media-gallery">
+  <a href="/quetoo/images/player-models/bloodseeker.jpg" class="gallery-item" data-full="/quetoo/images/player-models/bloodseeker.jpg"><img src="/quetoo/images/player-models/bloodseeker.jpg" alt="Bloodseeker player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/bunker.jpg" class="gallery-item" data-full="/quetoo/images/player-models/bunker.jpg"><img src="/quetoo/images/player-models/bunker.jpg" alt="Bunker player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/caustic.jpg" class="gallery-item" data-full="/quetoo/images/player-models/caustic.jpg"><img src="/quetoo/images/player-models/caustic.jpg" alt="Caustic player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/creech.jpg" class="gallery-item" data-full="/quetoo/images/player-models/creech.jpg"><img src="/quetoo/images/player-models/creech.jpg" alt="Creech player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/cruentus.jpg" class="gallery-item" data-full="/quetoo/images/player-models/cruentus.jpg"><img src="/quetoo/images/player-models/cruentus.jpg" alt="Cruentus player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/dragoon.jpg" class="gallery-item" data-full="/quetoo/images/player-models/dragoon.jpg"><img src="/quetoo/images/player-models/dragoon.jpg" alt="Dragoon player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/enforcer.jpg" class="gallery-item" data-full="/quetoo/images/player-models/enforcer.jpg"><img src="/quetoo/images/player-models/enforcer.jpg" alt="Enforcer player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/enforcer-action.jpg" class="gallery-item" data-full="/quetoo/images/player-models/enforcer-action.jpg"><img src="/quetoo/images/player-models/enforcer-action.jpg" alt="Enforcer player model firing a machinegun" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/gammy.jpg" class="gallery-item" data-full="/quetoo/images/player-models/gammy.jpg"><img src="/quetoo/images/player-models/gammy.jpg" alt="Gammy player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/gaunt.jpg" class="gallery-item" data-full="/quetoo/images/player-models/gaunt.jpg"><img src="/quetoo/images/player-models/gaunt.jpg" alt="Gaunt player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/gladiator.jpg" class="gallery-item" data-full="/quetoo/images/player-models/gladiator.jpg"><img src="/quetoo/images/player-models/gladiator.jpg" alt="Gladiator player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/gork.jpg" class="gallery-item" data-full="/quetoo/images/player-models/gork.jpg"><img src="/quetoo/images/player-models/gork.jpg" alt="Gork player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/guard.jpg" class="gallery-item" data-full="/quetoo/images/player-models/guard.jpg"><img src="/quetoo/images/player-models/guard.jpg" alt="Guard player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/mantis.jpg" class="gallery-item" data-full="/quetoo/images/player-models/mantis.jpg"><img src="/quetoo/images/player-models/mantis.jpg" alt="Mantis player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/merc.jpg" class="gallery-item" data-full="/quetoo/images/player-models/merc.jpg"><img src="/quetoo/images/player-models/merc.jpg" alt="Merc player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/nitro.jpg" class="gallery-item" data-full="/quetoo/images/player-models/nitro.jpg"><img src="/quetoo/images/player-models/nitro.jpg" alt="Nitro player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/captain.jpg" class="gallery-item" data-full="/quetoo/images/player-models/captain.jpg"><img src="/quetoo/images/player-models/captain.jpg" alt="Captain player model" loading="lazy"></a>
+  <a href="/quetoo/images/player-models/violator.jpg" class="gallery-item" data-full="/quetoo/images/player-models/violator.jpg"><img src="/quetoo/images/player-models/violator.jpg" alt="Violator player model" loading="lazy"></a>
+</div>

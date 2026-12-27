@@ -1,0 +1,9 @@
+{{- /* A page's name and its product's; a product's front page, whose name is the product's, takes the studio's. */ -}}
+{{- $product := partial "product.html" . -}}
+{{- $title := .Title -}}
+{{- if ne .Title $product.name -}}
+  {{- $title = printf "%s — %s" .Title $product.name -}}
+{{- else if ne .Title .Site.Title -}}
+  {{- $title = printf "%s — %s" .Title .Site.Title -}}
+{{- end -}}
+{{- return $title -}}

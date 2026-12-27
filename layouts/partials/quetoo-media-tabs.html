@@ -1,0 +1,6 @@
+<nav class="media-tabs">
+  <a href="/quetoo/media/" class="{{ if eq .RelPermalink "/quetoo/media/" }}active{{ end }}">Maps</a>
+  <a href="/quetoo/media/player-models/" class="{{ if hasPrefix .RelPermalink "/quetoo/media/player-models" }}active{{ end }}">Player Models</a>
+  <a href="/quetoo/media/trailers/" class="{{ if hasPrefix .RelPermalink "/quetoo/media/trailers" }}active{{ end }}">Trailers</a>
+  <a href="/quetoo/media/then-and-now/" class="{{ if hasPrefix .RelPermalink "/quetoo/media/then-and-now" }}active{{ end }}">Then &amp; Now</a>
+</nav>

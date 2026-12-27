@@ -1,0 +1,13 @@
+<li class="news-card">
+  {{ with .Params.featured_image }}
+  <a href="{{ $.RelPermalink }}" class="news-card-img-link">
+    <img src="{{ . }}" alt="{{ $.Title }}" class="news-card-img" loading="lazy">
+  </a>
+  {{ end }}
+  <div class="news-card-body">
+    <span class="news-date">{{ .Date.Format "January 2, 2006" }}</span>
+    <a href="{{ .RelPermalink }}" class="news-title">{{ .Title }}</a>
+    {{ with .Description }}<p class="news-desc">{{ . }}</p>{{ end }}
+    <a href="{{ .RelPermalink }}" class="news-read-more">Read more →</a>
+  </div>
+</li>

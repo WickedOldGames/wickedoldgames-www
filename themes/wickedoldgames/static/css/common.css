@@ -1,0 +1,65 @@
+/* What every page shares, whichever part of the site it belongs to: the lightbox, the placeholders, and the
+ * stats and servers pages. Each look colors these with the variables that it sets on its body:
+ *
+ *   --panel   the ground of a card or a field
+ *   --line    the edge of one
+ *   --soft    the ink of a note
+ *   --hot     the color of what can be chosen
+ */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+/* ── Lightbox ── */
+
+.lightbox { display: none; position: fixed; inset: 0; z-index: 200; background: rgba(0, 0, 0, 0.9); align-items: center; justify-content: center; }
+.lightbox.active { display: flex; }
+.lightbox img { max-width: 94vw; max-height: 92vh; }
+.lightbox iframe { display: none; width: min(94vw, 160vh); aspect-ratio: 16 / 9; border: 0; }
+.lightbox-close { position: absolute; top: 0.5rem; right: 1rem; background: none; border: 0; color: #fff; font-size: 2.5rem; cursor: pointer; }
+
+/* ── Placeholders ── */
+
+.asset-placeholder {
+  margin: 1.5rem 0;
+  padding: 2rem 1.5rem;
+  border: 2px dashed #b9741a;
+  background: rgba(185, 116, 26, 0.08);
+  text-align: center;
+}
+.asset-placeholder-video, .asset-placeholder-image { aspect-ratio: 21 / 9; display: flex; flex-direction: column; justify-content: center; }
+.asset-placeholder-tag { font-family: monospace; font-weight: bold; color: #b9741a; margin-bottom: 0.5rem; }
+.asset-placeholder p { margin: 0; font-size: 0.95rem; }
+
+/* ── The stats and the servers, which their scripts fill ── */
+
+.table-scroll { overflow-x: auto; }
+.service-page .number { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.service-page td .btn { margin: 0; padding: 0.15rem 0.8rem; font-size: 0.9rem; }
+.service-note { color: var(--soft); font-style: italic; }
+.service-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin-bottom: 1.1rem; }
+.service-controls input[type="search"], .service-controls select {
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 0.35rem 0.6rem;
+  color: inherit;
+  background: var(--field);
+  border: 1px solid var(--line);
+  border-radius: 0;
+}
+.service-controls input[type="search"] { flex: 1 1 12rem; max-width: 20rem; }
+.service-controls input[type="checkbox"] { accent-color: var(--hot); }
+.service-page th button, .server-name { font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.service-page th { white-space: nowrap; }
+.server { cursor: pointer; }
+.server-name { font-weight: 600; text-align: left; }
+.server:hover .server-name { color: var(--hot); }
+.page-content .server-players > td { padding: 0 0 0.75rem 1.5rem; }
+.server-players table { margin: 0; font-size: 0.92rem; }
+.server-players .service-note { margin: 0.5rem 0 0; }
+.player-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 2rem; }
+.player-cards h3 { margin-top: 0.75rem; }
+#back { margin: 0 0 1.25rem; }
+@media (max-width: 800px) {
+  .service-page th, .service-page td { padding: 0.45rem 0.5rem; }
+  .service-page .wide { display: none; }
+}

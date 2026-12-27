@@ -2,6 +2,8 @@
 title: "Aces: Wind in the Wires"
 description: "Dogfight over the Western Front in 39 aircraft of the First World War, bombers included. Free and open source, and built on the Quetoo engine."
 layout: landing
+aliases:
+  - /quetoo/aces/ # quetoo.org/aces/, where Aces lived before
 ---
 
 {{< clip name="gothas-takeoff" caption="Gothas take off for a raid, summer 1918." >}}
@@ -16,7 +18,7 @@ It's a proper flight sim, not an arcade game. It sits somewhere between _War Thu
 Circus_ on the realism scale. You can fly it with a keyboard and mouse, but you'll have a much better
 time with a joystick, and a better time still with a HOTAS and head tracking.
 
-And like [Quetoo](https://quetoo.org), it's 100% free and open source. Aces runs on Quetoo's engine, so
+And like [Quetoo](/quetoo/), it's 100% free and open source. Aces runs on Quetoo's engine, so
 you get bots, a server browser, dedicated servers, and the freedom to host a match for your buddies
 without asking anybody's permission.
 

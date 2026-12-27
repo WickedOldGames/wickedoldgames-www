@@ -89,9 +89,9 @@ Sound goes through OpenAL, Opus and libsndfile, and the filesystem through Physi
 
 - **Engine and games:** [github.com/jdolan/quetoo](https://github.com/jdolan/quetoo), GPL v2
 - **Game data:** [github.com/jdolan/quetoo-data](https://github.com/jdolan/quetoo-data), Creative Commons
-- **Compiling:** [quetoo.org/docs/compiling](https://quetoo.org/docs/compiling/)
-- **Mapping:** [quetoo.org/docs/mapping](https://quetoo.org/docs/mapping/)
-- **Modding:** [quetoo.org/docs/modding](https://quetoo.org/docs/modding/)
+- **Compiling:** [the compiling guide](/quetoo/docs/compiling/)
+- **Mapping:** [the mapping guide](/quetoo/docs/mapping/)
+- **Modding:** [the modding guide](/quetoo/docs/modding/)
 - **Discord:** [discord.gg/unb9U4b](https://discord.gg/unb9U4b)
 
 Fork it. We'll wait.

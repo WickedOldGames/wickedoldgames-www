@@ -1,0 +1,41 @@
+{{ define "main" }}
+{{ $product := partial "product.html" . }}
+{{ $who := $product.player }}
+<div class="page-content container service-page">
+
+  <section id="leaderboard">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+    <div class="service-controls">
+      <input id="search" type="search" placeholder="Find a {{ $who }}" aria-label="Find a {{ $who }}" autocomplete="off" spellcheck="false">
+      <select id="server" aria-label="Server"><option value="">All servers</option></select>
+      <select id="level" aria-label="Map"><option value="">All maps</option></select>
+      {{ if .Params.bots }}
+      <select id="ai" aria-label="Bots">
+        <option value="1">Include bots</option>
+        <option value="0">Humans only</option>
+      </select>
+      {{ end }}
+      <select id="period" aria-label="Period">{{ partial "periods.html" . }}</select>
+      <select id="limit" aria-label="How many">
+        <option value="25">Top 25</option>
+        <option value="50">Top 50</option>
+        <option value="100">Top 100</option>
+      </select>
+    </div>
+    <div id="leaderboard-body" class="table-scroll"></div>
+  </section>
+
+  <section id="player" hidden>
+    <button id="back" class="btn btn-quiet">Back to the leaderboard</button>
+    <h1 id="player-name"></h1>
+    <p id="player-aliases"></p>
+    <div class="service-controls">
+      <select id="player-period" aria-label="Period">{{ partial "periods.html" . }}</select>
+    </div>
+    <div id="player-body"></div>
+  </section>
+
+</div>
+{{ partial "service.html" (dict "page" . "script" "stats") }}
+{{ end }}

@@ -1,33 +1,33 @@
+{{- $product := partial "product.html" . -}}
+{{- $v := .Site.Params.cssVersion -}}
+{{- if hugo.IsDevelopment }}{{ $v = now.Unix }}{{ end -}}
 <!DOCTYPE html>
 <html lang="{{ .Site.Language.Locale }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ if not .IsHome }}{{ .Title }} — {{ end }}{{ .Site.Title }}</title>
+  <title>{{ partial "title.html" . }}</title>
   {{ partial "seo.html" . }}
-  {{ if hasPrefix .RelPermalink "/aces/" }}
-  <link rel="icon" type="image/svg+xml" href="/images/aces-icon.svg">
-  {{ else }}
-  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  {{ range $product.icons }}
+  <link rel="{{ .rel }}" href="{{ .href }}">
   {{ end }}
+  {{ with (.Site.GetPage "/quetoo/news").OutputFormats.Get "rss" }}{{ if eq $product.id "quetoo" }}
+  <link rel="alternate" type="application/rss+xml" title="Quetoo news" href="{{ .Permalink }}">
+  {{ end }}{{ end }}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,600;0,800;1,400&family=Stardos+Stencil:wght@700&display=swap" rel="stylesheet">
-  {{ if hugo.IsProduction }}{{ partial "google-analytics.html" . }}{{ end }}
-  {{ if hugo.IsDevelopment }}
-  <link rel="stylesheet" href="/css/style.css?v={{ now.Unix }}">
-  {{ else }}
-  <link rel="stylesheet" href="/css/style.css?v={{ .Site.Params.cssVersion }}">
-  {{ end }}
+  <link href="https://fonts.googleapis.com/css2?{{ $product.fonts | safeURL }}&display=swap" rel="stylesheet">
+  {{ if hugo.IsProduction }}{{ partial "google-analytics.html" $product.analytics }}{{ end }}
+  <link rel="stylesheet" href="/css/common.css?v={{ $v }}">
+  <link rel="stylesheet" href="/css/{{ $product.stylesheet }}.css?v={{ $v }}">
 </head>
-<body class="{{ if hasPrefix .RelPermalink "/aces/" }}theme-aces{{ else }}theme-studio{{ end }}">
+<body class="theme-{{ $product.id }}">
   {{ partial "header.html" . }}
   <main>
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "lightbox.html" . }}
   {{ partial "footer.html" . }}
-  <script src="/js/main.js"></script>
+  <script src="/js/main.js?v={{ $v }}"></script>
 </body>
 </html>

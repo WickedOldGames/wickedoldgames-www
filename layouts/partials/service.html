@@ -1,0 +1,5 @@
+{{- /* The scripts of a page that reads the stats service: what they share, then the page's own. */ -}}
+{{- $v := .page.Site.Params.cssVersion -}}
+{{- $product := partial "product.html" .page -}}
+<script src="/js/service.js?v={{ $v }}" data-api="{{ .page.Site.Params.statsApi }}" data-product="{{ $product.id }}"></script>
+<script src="/js/{{ .script }}.js?v={{ $v }}"></script>

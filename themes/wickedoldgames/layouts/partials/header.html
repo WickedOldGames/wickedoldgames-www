@@ -1,32 +1,23 @@
-{{ $aces := hasPrefix .RelPermalink "/aces/" }}
+{{ $product := partial "product.html" . }}
 <header class="site-header">
   <nav class="nav-container">
-    {{ if $aces }}
-    <a href="/aces/" class="logo logo-aces" aria-label="Aces: Wind in the Wires">
-      <span class="stencil">Aces</span>
-    </a>
+    {{ if eq $product.id "aces" }}
+    <a href="/aces/" class="logo" aria-label="{{ $product.name }}"><span class="stencil">Aces</span></a>
+    {{ else if eq $product.id "quetoo" }}
+    <a href="/quetoo/" class="logo"><img src="/images/quetoo-logo.png" alt="Quetoo" height="36"></a>
     {{ else }}
-    <a href="/" class="logo" aria-label="Wicked Old Games">
-      <img class="brand" src="/images/wog-lockup-light.svg" alt="Wicked Old Games" width="400" height="92">
-    </a>
+    <a href="/" class="logo"><img class="brand" src="/images/wog-lockup-light.svg" alt="Wicked Old Games" width="400" height="92"></a>
     {{ end }}
     <button class="nav-toggle" aria-label="Toggle navigation">
       <span></span><span></span><span></span>
     </button>
     <ul class="nav-links">
-      {{ if $aces }}
-      {{ range .Site.Menus.aces }}
-      <li><a href="{{ .URL }}" class="{{ if eq $.RelPermalink .URL }}active{{ end }}">{{ .Name }}</a></li>
+      {{ range index .Site.Menus $product.id }}
+      <li><a href="{{ .URL }}" class="{{ if or (eq $.RelPermalink .URL) (and (ne .URL (printf "/%s/" $product.id)) (hasPrefix $.RelPermalink .URL)) }}active{{ end }}">{{ .Name }}</a></li>
       {{ end }}
+      <li><a href="{{ .Site.Params.support }}" class="btn-support"><span aria-hidden="true">♥</span> Support</a></li>
+      {{ if ne $product.id "studio" }}
       <li><a href="/" class="nav-studio" aria-label="Wicked Old Games"><img class="brand" src="/images/wog-lockup-dark.svg" alt="Wicked Old Games" width="400" height="92"></a></li>
-      {{ else }}
-      <li><a href="/aces/">Aces</a></li>
-      <li><a href="{{ .Site.Params.quetoo }}">Quetoo</a></li>
-      <li><a href="/engine/" class="{{ if eq .RelPermalink "/engine/" }}active{{ end }}">Engine</a></li>
-      <li><a href="/libraries/" class="{{ if eq .RelPermalink "/libraries/" }}active{{ end }}">Libraries</a></li>
-      <li><a href="{{ .Site.Params.youtube }}">YouTube</a></li>
-      <li><a href="{{ .Site.Params.discord }}">Discord</a></li>
-      <li><a href="{{ .Site.Params.sponsor }}" class="btn-sponsor"><span aria-hidden="true">♥</span> Sponsor</a></li>
       {{ end }}
     </ul>
   </nav>

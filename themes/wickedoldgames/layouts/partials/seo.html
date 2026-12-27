@@ -6,7 +6,9 @@
 {{- else if and .IsPage .Summary -}}
   {{- $description = .Summary | plainify | truncate 160 -}}
 {{- end -}}
-{{- $image := absURL (.Params.featured_image | default .Params.image | default $product.image) -}}
+{{- $image := .Params.featured_image | default .Params.image | default $product.image -}}
+{{- with resources.Get $image }}{{ $image = (.Process "jpg #efe3c6").RelPermalink }}{{ end -}}
+{{- $image = absURL $image -}}
 <link rel="canonical" href="{{ .Permalink }}">
 <meta name="description" content="{{ $description }}">
 <meta property="og:site_name" content="{{ $product.name }}">

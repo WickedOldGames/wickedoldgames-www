@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{ $aircraft := index (where hugo.Data.aircraft "id" .Params.aircraft) 0 }}
+{{ $aircraft := index (where hugo.Data.aircraft "id" .File.ContentBaseName) 0 }}
 {{ $source := index (where hugo.Data.sources "id" $aircraft.source) 0 }}
 {{ $model := printf "/media/aces/models/%s.glb" $aircraft.model }}
 {{ if not (fileExists (printf "static%s" $model)) }}{{ errorf "The hangar has no model of %s: see scripts/models.py" $aircraft.id }}{{ end }}
@@ -17,8 +17,9 @@
     <h1>{{ .Title }}</h1>
     <span class="aircraft-debut">{{ $aircraft.debut }}</span>
   </header>
-  <p>{{ $aircraft.overview }}</p>
+  <p class="aircraft-lead">{{ $aircraft.overview }}</p>
   {{ partial "aircraft-figures.html" $aircraft }}
+  {{ .Content }}
   <p class="aircraft-source">
     <span class="source source-{{ $aircraft.source }}" aria-hidden="true">{{ $source.badge }}</span>
     <span>Original model by {{ $aircraft.maker | default "an unknown maker" }}, from <a href="{{ $source.url }}">{{ $source.name }}</a>.</span>

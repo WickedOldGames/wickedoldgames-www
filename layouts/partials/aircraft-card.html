@@ -1,5 +1,6 @@
 {{- /* One aircraft of data/aircraft.json, as the hangar and the two fleets show it. */ -}}
 {{- $page := printf "/aces/aircraft/%s/" .id -}}
+{{- if not (site.GetPage $page) }}{{ errorf "The hangar has no page for %s: see AGENTS.md" .id }}{{ end -}}
 {{- $source := index (where hugo.Data.sources "id" .source) 0 -}}
 {{- $origin := printf "%s, maker unknown" $source.name -}}
 {{- if .maker }}{{ $origin = printf "%s" .maker }}{{ end -}}

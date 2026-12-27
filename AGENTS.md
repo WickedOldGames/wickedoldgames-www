@@ -76,7 +76,10 @@ it when an aircraft is added or retuned; do not edit it by hand. Counts on the s
 
 `/aces/aircraft/` teases three aircraft of each team, which the front matter of the two fleets' pages names, and each
 fleet's page holds all of its own. Each aircraft has a page too, `/aces/aircraft/<id>/`, with the viewer at its top:
-`content/aces/aircraft/_content.gotmpl` makes them from the roster, and `layouts/aces/aircraft-page.html` draws them.
+`layouts/aces/aircraft-page.html` draws it from the roster, and its story is in `content/aces/aircraft/<id>.md`, without
+which the site does not build. A story has three parts, Development, At the front and In the air, and takes its facts
+from published histories that agree. It does not give a speed, a ceiling or an engine's power that the figures above it
+contradict: those are the game's own.
 
 ### Where a model came from
 

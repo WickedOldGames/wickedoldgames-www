@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Join | Aces: Wind in the Wires</title>
+  <script>
+    // opens the game on the server of the link, /aces/join/?host:port, as an https link can be put where an aces:// one can not
+    const address = location.search.slice(1);
+    location.replace(/^[\w.-]+(:\d+)?$/.test(address) ? `aces://${address}` : '/aces/servers/');
+  </script>
+</head>
+<body></body>
+</html>

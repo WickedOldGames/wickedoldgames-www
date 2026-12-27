@@ -82,6 +82,9 @@ NOT link to a download until the first `aces-v*` release exists.
 site's origin in its Apache vhost, and every request names `product=aces`, or it answers with Quetoo's. To
 work on the pages, run the service locally and set `HUGO_PARAMS_STATSAPI` for `hugo server`.
 
+`static/aces/join/index.html` opens the game on a server, from `/aces/join/?<host>:<port>`. The master
+server's Discord notices link to it, so its address MUST NOT change.
+
 ### Facts about the engine and the libraries
 
 `/engine/` takes its facts from the quetoo repository's README and AGENTS.md and from quetoo.org's

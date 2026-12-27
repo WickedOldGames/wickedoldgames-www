@@ -70,15 +70,16 @@ h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
 .logo img { display: block; }
 
 .nav-links {
+  --pad: clamp(0.5rem, 5vw - 2rem, 1rem); /* narrower in a small window, clear of the studio's floppy */
   display: flex;
   list-style: none;
-  gap: 0.25rem;
+  gap: clamp(0.5rem, 4vw - 1.6rem, 1rem);
   align-items: center;
 }
 
 .nav-links a {
   color: var(--text-muted);
-  padding: 0.5rem 1rem;
+  padding: 0.5rem var(--pad);
   border-radius: 6px;
   font-size: 0.95rem;
   transition: color 0.2s, background 0.2s;
@@ -99,7 +100,7 @@ h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
 .btn-support {
   display: inline-flex;
   align-items: center;
-  padding: calc(0.5rem - 2px) calc(1rem - 2px);
+  padding: calc(0.5rem - 2px) calc(var(--pad, 1rem) - 2px);
   border: 2px solid transparent;
   font-weight: 800;
   border-radius: 6px;

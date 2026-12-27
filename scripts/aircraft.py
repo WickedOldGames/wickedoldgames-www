@@ -29,7 +29,7 @@ CREDITS = OUTPUT.with_name("credits.json")
 TEAMS = ("entente", "central")
 
 # Where each model came from, a key of data/sources.yaml, and who made it, as its record says, aces-data's
-# target/aces/docs/models-<model>.txt. None is a maker whom the record does not name.
+# target/aces/docs/models-<model>.txt. Every maker is named there; None would be one who is not.
 BARANGER = ("flightgear", "Emmanuel Baranger")
 MGG8 = ("sketchfab", "mgg8")
 SOURCES = {
@@ -51,7 +51,7 @@ SOURCES = {
     "fokker-dr1": ("flightgear", "Erik Hofman"),
     "fokker-e3": BARANGER,
     "gotha-g5": BARANGER,
-    "halberstadt-d3": ("cgtrader", None),
+    "halberstadt-d3": ("cgtrader", "wayokama72"),
     "handley-page-o400": BARANGER,
     "nieuport-11": BARANGER,
     "nieuport-17": ("x-plane", "Paolo Matricardi and Dan Hopgood"),

@@ -174,8 +174,9 @@ development.
 - Match the surrounding code. Templates use two space indentation; CSS and JS follow the existing
   files.
 - Text files MUST end with a newline.
-- Prose is informal and a little irreverent on the studio's pages; Aces's may be a touch more period.
-  Neither takes marketing filler. Read a neighboring page before writing new copy.
+- Prose is Jay's voice: plain, direct and short. Say what a thing is, what it does and what to do with it, in
+  whole sentences, then stop. Leave out aphorisms, wry closing lines, rows of clipped fragments, aircraft with
+  feelings, and headings that need decoding. Read `content/aces/_index.md` and Quetoo's news before writing copy.
 - No emoji, in code, copy or commit messages. Quetoo's pages have a few on purpose; leave them alone.
 - Run Python with `-I`.
 

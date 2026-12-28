@@ -7,8 +7,7 @@
 {{- $release := printf "https://github.com/jdolan/quetoo/releases/download/aces-v%s" .Site.Params.acesVersion }}
 <div class="page-content container">
   <h1>{{ .Title }}</h1>
-  <p>Aces is in beta: version <strong id="aces-version">{{ .Site.Params.acesVersion }}</strong>. It is free, there is nothing to sign up for, and it keeps
-  itself up to date.</p>
+  <p>Aces is in beta. The latest version is <strong id="aces-version">{{ .Site.Params.acesVersion }}</strong>.</p>
   <div class="downloads">
     {{ range $files }}
     <div class="download">

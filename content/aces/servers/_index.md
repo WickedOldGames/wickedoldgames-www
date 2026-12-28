@@ -1,7 +1,7 @@
 ---
 title: "Servers"
-description: "The public servers of Aces: Wind in the Wires that are up now, with their map, their scenario and who is flying."
+description: "Live status for all public Aces: Wind in the Wires servers."
 layout: servers
 ---
 
-The public servers that are up now. Choose one to see who is flying.
+Live public servers. Click one to see who's flying.

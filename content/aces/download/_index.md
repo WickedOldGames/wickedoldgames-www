@@ -4,37 +4,41 @@ description: "Download Aces: Wind in the Wires for Windows, macOS and Linux. Fre
 layout: download
 ---
 
-## First launch
+## Installing
 
-The download is only the engine and the game. The first time you start it, Aces fetches its aircraft, maps
-and sounds, about 2.3 GB, so give it a few minutes on your home connection and then you're set. After that it
-only fetches what has changed.
+Aces downloads its game data the first time you run it. That's about 2.3 GB, so give it a few minutes. After
+that, it only downloads what's changed.
 
-**Windows.** Run the installer. It puts Aces in `Program Files` and on the Start menu, and lets it through
-Windows' firewall. _SmartScreen_ may warn you about it. Click **More info**, then **Run anyway**. If you'd rather
-not install anything, extract the `.zip` to a folder you can write to and run `bin\aces.exe`.
+### Windows
 
-**macOS.** Drag **Aces** to a folder you can write to, such as `Applications` in your home folder, and open it.
+Run the installer. Windows _SmartScreen_ may warn you about it. Click **More info**, then **Run anyway** to
+proceed. If you'd rather not install anything, extract the `.zip` to a folder you can write to, and run
+`bin\aces.exe`.
 
-**Linux.** Extract the archive where you like, and run `./aces/bin/aces`. It wants a graphics card and driver
-with Vulkan.
+### macOS
+
+Drag **Aces** to a folder you can write to, such as `~/Applications`, and launch it to play.
+
+### Linux
+
+Extract the archive to a location of your liking and run `./aces/bin/aces`. You'll need a graphics card that
+supports Vulkan.
+
+### Linux server
+
+We have `.deb` and `.rpm` packages for Debian, Ubuntu and Fedora. See [Hosting a server](/aces/host/).
 
 ## Updates
 
-Aces updates itself. It offers a new version when you launch it, and restarts to install it, or waits until you
-quit if you'd rather fly first. New aircraft and maps come down at launch. Everybody in a match needs the same version, so take the update.
+Aces updates itself. New releases are offered when you launch, and installed with a restart, or when you quit if
+you'd rather fly first. You'll need the latest version to play online.
 
-## Fly it
+## Playing
 
-Read [How to play](/aces/docs/) first. It'll save you a few crashes. Then find a match on the
-[servers page](/aces/servers/) or in the game's own browser, or start one of your own with bots.
+Check out [How to play](/aces/docs/) before your first flight. Then find a match on the
+[servers page](/aces/servers/), or start your own with bots.
 
-It's a beta, so things will break. Tell us about it on [Discord](https://discord.gg/unb9U4b), or open an
-[issue on GitHub](https://github.com/jdolan/quetoo/issues).
+Aces is still in beta, so expect some bugs. Please report them on [Discord](https://discord.gg/unb9U4b) or
+[GitHub](https://github.com/jdolan/quetoo/issues).
 
-## Run a server
-
-There are `.deb` and `.rpm` packages for Debian, Ubuntu and Fedora, on `x86-64` and `aarch64`.
-[Hosting a server](/aces/host/) has the lot.
-
-{{< support-dialog text="Aces is free, and it stays free. If you'd like to help keep it flying, here's how." >}}
+{{< support-dialog text="Aces is free, and it stays free. If you'd like to help keep the servers up, here's how." >}}

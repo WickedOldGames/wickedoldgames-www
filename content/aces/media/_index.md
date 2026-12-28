@@ -8,11 +8,11 @@ layout: media
 
 ## Clips
 
-{{< clip name="sunset-dogfight" caption="A dogfight at sunset." >}}
+{{< clip name="dogfight-sunset" caption="A dogfight at sunset." >}}
 {{< clip name="camel-contact" caption="A Camel starts up and takes off from Bertangles." >}}
-{{< clip name="pfalz-burns" caption="A Pfalz goes down in flames." >}}
-{{< clip name="gotha-bombs" caption="A Gotha bombs an aerodrome." >}}
-{{< clip name="camel-roll-flanders" caption="A Camel rolls over Flanders." >}}
+{{< clip name="pfalz-in-flames" caption="A Pfalz goes down in flames." >}}
+{{< clip name="gotha-raid" caption="A Gotha bombs an aerodrome." >}}
+{{< clip name="camel-rolls" caption="A Camel rolls over Flanders." >}}
 
 ## Screenshots
 

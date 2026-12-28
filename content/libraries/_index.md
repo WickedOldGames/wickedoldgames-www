@@ -1,26 +1,23 @@
 ---
 title: "The Libraries"
-description: "Objectively, ObjectivelyGPU and ObjectivelyMVC: open source C libraries for objects, GPU graphics and game interfaces. Zlib licensed."
+description: "Objectively, ObjectivelyGPU and ObjectivelyMVC: open source C libraries for games."
 ---
 
-The Quetoo engine is written in C. C gives you structs, function pointers, and plenty of rope. It does not give you
-objects, collections, a GPU, or a way to build a menu. So we wrote three libraries to fill the gaps, and
-they've grown up enough to stand on their own.
+We've written three open source C libraries for the [Quetoo engine](/engine/), and you can use them in your own
+projects. They run on Android, iOS, macOS, Linux and Windows, and they're Zlib licensed.
 
-They stack. Objectively is at the bottom, ObjectivelyGPU is built on it and SDL3, and ObjectivelyMVC is
-built on both. Quetoo leans on all three. Each one builds for Android, iOS, macOS, Linux and
-Windows, and each is Zlib licensed, so take them and make something.
-
-| Library | What it is | Maturity |
+| Library | Description | Maturity |
 |---|---|---|
 | [Objectively](#objectively) | Object oriented framework for C | Stable |
 | [ObjectivelyGPU](#objectivelygpu) | Object oriented graphics for SDL3 and C | Beta |
 | [ObjectivelyMVC](#objectivelymvc) | Object oriented game UI for SDL3 and C | Stable |
 
+ObjectivelyGPU requires Objectively, and ObjectivelyMVC requires them both.
+
 ## Objectively
 
-Classes, single-parent inheritance, strongly typed methods and reference counting, in plain C. No C++,
-and no code generation. Declare a type once, then use it like any other:
+Objectively is an ultra-lightweight object oriented framework for C. It provides classes, single inheritance,
+strongly typed methods and reference counting, without C++ or code generation:
 
 ```c
 Hello *hello = $(alloc(Hello), initWithGreeting, "Hello, World!");
@@ -30,10 +27,12 @@ $(hello, sayHello);
 hello = release(hello);
 ```
 
-`alloc` and `release` manage the lifecycle, and `$` dispatches through the type's interface. Overrides,
-`super` and shared instances work the way you'd expect them to. On top of that you get Unicode strings,
-collections (Array, Dictionary, List, Set and more), concurrency (Thread, ThreadPool, OperationQueue and
-friends), and networking with URLSession, JSONContext and RESTClient. Quetoo threw out glib for it.
+It also includes:
+
+- Unicode strings
+- Collections such as Array, Dictionary, List and Set
+- Concurrency with Thread, ThreadPool and OperationQueue
+- Networking and JSON with URLSession, RESTClient and JSONContext
 
 [GitHub](https://github.com/jdolan/Objectively) &middot;
 [Installation](https://jdolan.github.io/Objectively/install.html) &middot;
@@ -42,24 +41,18 @@ friends), and networking with URLSession, JSONContext and RESTClient. Quetoo thr
 
 ## ObjectivelyGPU
 
-SDL3's GPU API puts Metal, Vulkan and Direct3D 12 behind one interface. ObjectivelyGPU makes it pleasant
-to use. Buffers, textures, samplers, shaders and pipelines are reference-counted objects that set
-themselves up and tear themselves down. Render, compute and copy passes are typed, and they catch your
-mistakes before the GPU does. A Framebuffer handles multiple render targets, depth and MSAA, with the
-resolve done for you, and shaders load by name in whatever format your platform wants. There's a math
-library for vectors, matrices and quaternions, too.
+ObjectivelyGPU wraps SDL3's GPU API, which supports Metal, Vulkan and Direct3D 12. Buffers, textures, samplers,
+shaders and pipelines are all reference-counted objects. It handles the tedious parts for you, such as staging
+buffers, multisample resolves and loading shaders in the right format for each platform. A math library for
+vectors, matrices and quaternions is included.
 
-Uploading an image to the GPU is one call. The staging buffer and the copy pass are handled for you:
+For example, this uploads an image to the GPU:
 
 ```c
 SDL_Surface *surface = IMG_Load("crate.png");
 Texture *texture = $(device, createTextureFromSurface, surface, SDL_GPU_TEXTUREUSAGE_SAMPLER);
 SDL_DestroySurface(surface);
 ```
-
-And at the end of a frame, `endFrame` resolves the multisampled framebuffer and presents it. No resolve
-targets to wire up, no store-op bookkeeping. It's what Quetoo's renderer was ported to when it left
-OpenGL behind.
 
 {{< placeholder type="image" id="objectivelygpu-examples" caption="The Hello and HelloCompute examples: a spinning, multisampled cube, and particles animated by a compute shader." >}}
 
@@ -70,9 +63,11 @@ OpenGL behind.
 
 ## ObjectivelyMVC
 
-A user interface framework for building modern game interfaces in C. It never hijacks your main loop.
-Your game owns the window, the GPU device and the events; you hand ObjectivelyMVC each event and a frame
-to draw into, and it tells you whether it used the event.
+ObjectivelyMVC is a user interface framework for games. It includes all of the widgets you'd expect: buttons,
+checkboxes, sliders, selects, text fields, tables, tabs and more. You can lay out your views in JSON, and style
+them with a stylesheet language that's based on CSS. High-DPI displays and TrueType fonts are supported.
+
+It doesn't take over your main loop. Your game sends it events, and tells it when to draw:
 
 ```c
 $(windowController, respondToEvent, &event);
@@ -80,13 +75,7 @@ $(windowController, respondToEvent, &event);
 $(windowController, render);
 ```
 
-There's a complete widget set (buttons, checkboxes, sliders, selects, text fields, tables, collections,
-tabs, pages and more), high-DPI displays and TrueType fonts are handled, and an entire interface can be
-described in JSON and inflated with one call. It's themed with selectors and stylesheets that look an
-awful lot like CSS, because they are meant to.
-
-Quetoo's menus and HUD are built with it. So are Aces's menus, and the doped linen on
-[our Aces pages](/aces/) comes straight from their stylesheet.
+The menus and HUDs in both Quetoo and Aces are built with ObjectivelyMVC.
 
 {{< placeholder type="image" id="objectivelymvc-hello" caption="The Hello example: a themed menu over a 3D scene, laid out in JSON." >}}
 
@@ -95,7 +84,6 @@ Quetoo's menus and HUD are built with it. So are Aces's menus, and the doped lin
 [User Guide](https://jdolan.github.io/ObjectivelyMVC/guide.html) &middot;
 [API docs](https://jdolan.github.io/ObjectivelyMVC/)
 
-## Using them
+## Getting help
 
-Start with Objectively's Installation guide and work up the stack. If you ship something with them, or
-they bite you, come tell us on [Discord](https://discord.gg/unb9U4b).
+If you have questions, or if you build something with these, let us know on [Discord](https://discord.gg/unb9U4b).

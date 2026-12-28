@@ -13,8 +13,8 @@ runs on macOS, Linux, BSD and Windows.
 
 ### Modern rendering
 
-Real-time dynamic lighting with soft shadow mapping, parallax occlusion mapping, HDR, bloom, portals and
-reflections. Quetoo renders with SDL3's GPU API and our own [ObjectivelyGPU](/libraries/#objectivelygpu), using
+Real-time lighting with soft shadow mapping, parallax occlusion mapping, HDR, bloom, portals and
+reflections. Quetoo renders with [ObjectivelyGPU](/libraries/#objectivelygpu), using
 Metal on macOS and Vulkan on Linux and Windows. It will run just fine on a 10 year old rig.
 
 {{< picture image="screenshots/quetoo001.jpg" caption="Dynamic lighting and soft shadows on a Quetoo map." >}}
@@ -29,10 +29,7 @@ materials in real time:
 quetoo +set editor 1 +map mymap
 ```
 
-All of our maps, textures and models are available in [quetoo-data](https://github.com/jdolan/quetoo-data) under
-the Creative Commons license.
-
-{{< picture image="editor/editor-lights.jpg" caption="Editing a light in the in-game editor." >}}
+{{< picture video="/media/quetoo/in-game-editor" caption="Editing a light in the in-game editor." >}}
 
 ### Mods
 
@@ -45,6 +42,8 @@ to write any code at all.
 
 Bots generate their own navigation when a map loads, so they can play any map or mod out of the box. They strafe
 jump, dodge projectiles and spring traps.
+
+{{< picture video="/media/quetoo/bots" caption="The navigation that a bot generates when a map loads." >}}
 
 ### Multiplayer
 

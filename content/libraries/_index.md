@@ -54,9 +54,9 @@ Texture *texture = $(device, createTextureFromSurface, surface, SDL_GPU_TEXTUREU
 SDL_DestroySurface(surface);
 ```
 
-{{< picture video="/media/libraries/gpu-hello" caption="The Hello example: a spinning, multisampled cube." >}}
+{{< picture small="true" video="/media/libraries/gpu-hello" caption="The Hello example: a spinning, multisampled cube." >}}
 
-{{< picture video="/media/libraries/gpu-compute" caption="The HelloCompute example: particles animated by a compute shader." >}}
+{{< picture small="true" video="/media/libraries/gpu-compute" caption="The HelloCompute example: particles animated by a compute shader." >}}
 
 [GitHub](https://github.com/jdolan/ObjectivelyGPU) &middot;
 [Installation](https://jdolan.github.io/ObjectivelyGPU/install.html) &middot;
@@ -79,7 +79,7 @@ $(windowController, render);
 
 The menus and HUDs in both Quetoo and Aces are built with ObjectivelyMVC.
 
-{{< picture video="/media/libraries/mvc-hello" caption="The Hello example: a themed menu over a 3D scene, laid out in JSON." >}}
+{{< picture small="true" video="/media/libraries/mvc-hello" caption="The Hello example: a themed menu over a 3D scene, laid out in JSON." >}}
 
 [GitHub](https://github.com/jdolan/ObjectivelyMVC) &middot;
 [Installation](https://jdolan.github.io/ObjectivelyMVC/install.html) &middot;

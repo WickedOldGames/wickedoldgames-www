@@ -1,7 +1,8 @@
 {{- /* A picture or a looping clip for a studio page, with a caption. `image` is a path under static/quetoo/images, shown
        at 1600 pixels and opening in full in the lightbox; `video` is the address of a clip in static, without its
-       extension, which has an .mp4 and a -poster.jpg beside it. */ -}}
-<figure class="picture">
+       extension, which has an .mp4 and a -poster.jpg beside it, and which plays muted, with controls for its sound.
+       `small` keeps a clip of low resolution from being stretched. */ -}}
+<figure class="picture{{ if .Get "small" }} picture-small{{ end }}">
   {{- with .Get "image" }}
   {{- $full := printf "/quetoo/images/%s" . }}
   {{- with resources.Get (printf "quetoo/%s" .) }}
@@ -10,7 +11,7 @@
   {{- end }}
   {{- end }}
   {{- with .Get "video" }}
-  <video src="{{ . }}.mp4" poster="{{ . }}-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="{{ $.Get "caption" }}"></video>
+  <video src="{{ . }}.mp4" poster="{{ . }}-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="{{ $.Get "caption" }}"></video>
   {{- end }}
   {{- with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
 </figure>

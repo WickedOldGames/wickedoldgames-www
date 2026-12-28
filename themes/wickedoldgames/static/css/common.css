@@ -122,5 +122,5 @@
 
 .picture { margin: 1.75rem 0; }
 .picture img, .picture video { display: block; width: 100%; height: auto; border-radius: var(--round, 0); }
-.picture video { max-width: 640px; }
+.picture-small video { max-width: 640px; }
 .picture figcaption { margin-top: 0.45rem; font-size: 0.92rem; color: var(--soft); }

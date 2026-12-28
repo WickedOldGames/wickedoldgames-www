@@ -89,8 +89,8 @@ kbd {
 /* ── Brand: the studio lockup, an image ── */
 
 .brand { display: block; height: 2.1rem; width: auto; }
-.brand-hero { margin: 0 0 1.5rem; line-height: 0; }
-.brand-hero img { display: block; width: min(100%, 30rem); height: auto; }
+.brand-hero { margin: 0; line-height: 0; }
+.brand-hero img { display: block; width: min(100%, 25rem); height: auto; }
 
 /* ── Header ── */
 
@@ -133,7 +133,8 @@ kbd {
 
 /* ── Studio front page ── */
 
-.studio-hero { padding: 4.5rem 0 2.5rem; }
+.studio-hero { padding: 3.5rem 0 2.5rem; }
+.studio-hero .container { display: grid; grid-template-columns: 25rem 1fr; gap: 3.5rem; align-items: center; }
 .studio-note {  font-size: 1.2rem; }
 .studio-note p:last-child { margin-bottom: 0; }
 .section-label {
@@ -455,6 +456,8 @@ body.theme-aces::before {
   .nav-links a { display: block; padding: 0.6rem 0; }
   .theme-aces .nav-toggle { color: var(--linen-2); }
   .studio-hero { padding-top: 2.5rem; }
+  .studio-hero .container { grid-template-columns: 1fr; gap: 1.75rem; }
+  .brand-hero img { margin: 0 auto; }
   .game-cards { grid-template-columns: 1fr; }
   .feature-row { grid-template-columns: 1fr; }
   .footer-container { grid-template-columns: 1fr 1fr; }

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" width="240" height="210"><title>Wicked Old Games</title>
+<g transform="translate(-10.00 -14.00) scale(1)">
+<rect x="40" y="14" width="180" height="146" rx="10" fill="#e8dcc3"/>
+<rect x="54" y="28" width="152" height="118" rx="4" fill="#14110f"/>
+<g transform="translate(36.5 8) scale(0.85)">
+<path d="M110 152 C80 152 62 128 68 100 C72 78 86 70 78 34 C97 52 105 70 110 90 C115 70 123 52 142 34 C134 70 148 78 152 100 C158 128 140 152 110 152 Z" fill="#e5472b"/>
+<path d="M110 152 C94 152 84 138 88 122 C91 110 104 108 110 96 C116 108 129 110 132 122 C136 138 126 152 110 152 Z" fill="#f2b33d"/>
+<path d="M90 112 L104 120 L92 124 Z" fill="#14110f"/>
+<path d="M130 112 L116 120 L128 124 Z" fill="#14110f"/>
+<path d="M96 134 Q110 146 124 134" fill="none" stroke="#14110f" stroke-width="4" stroke-linecap="round"/>
+</g>
+<rect x="60" y="160" width="140" height="8" fill="#b8ab8f"/>
+<path d="M34 168 H226 L250 214 H10 Z" fill="#e8dcc3"/>
+<path d="M48 174 H212 L222 196 H38 Z" fill="#14110f"/>
+<path d="M45 181.5 H215 M42 189 H218" stroke="#e8dcc3" stroke-width="2"/>
+<circle cx="130" cy="205" r="5" fill="#e5472b"/>
+<rect x="10" y="214" width="240" height="10" rx="3" fill="#b8ab8f"/>
+</g>
+</svg>

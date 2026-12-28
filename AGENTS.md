@@ -48,7 +48,7 @@ of `cssVersion`, or deployed visitors keep the cached stylesheet.
 
 ### Three looks
 
-The studio pages are plain: paper, ink and one red. Everything under `/aces/` is the game's menus,
+The studio pages are plain: near-black, bone and one red. Everything under `/aces/` is the game's menus,
 "doped linen": the palette and type of `src/cgame/aces/ui/aces.css` in the quetoo repository, in Stardos
 Stencil and Libre Franklin. Everything under `/quetoo/` is dark glass and teal, in Coda, as Quetoo's menus are.
 
@@ -61,11 +61,14 @@ three share, colored by the variables that each look sets. Keep the studio's loo
 What two parts of the site both have MUST be written once: a script or a layout asks for its product, and never
 gets copied for one.
 
-The studio's mark is a beige-and-black 3.5-inch floppy with the name set beside it: Libre Franklin caps
-and "old" in red Lobster. The SVGs in `themes/wickedoldgames/static/images/` (`wog-*`, `favicon.svg`) are
-the source of truth and have their type outlined; use them, and do not redraw or retype the mark.
-The light lockup goes on paper, the dark one (cream on black) on dark grounds such as the Aces footer. The games' headers carry the
-floppy alone, `wog-floppy-dark.svg`, cut from the dark lockup.
+The studio's logo is an old laptop with a horned, grinning flame on its screen, over "Wicked Old Games" and "No
+Publisher · No DRM · No Masters" in IM Fell English SC. The SVGs in `themes/wickedoldgames/static/images/` are the
+source of truth and have their type outlined; use them, and do not redraw or retype the logo. All are for dark grounds:
+
+- `wog-lockup.svg`, the whole of it, for the front page and the social card, `social-wog.jpg`;
+- `wog-lockup-wide.svg`, the laptop with the name beside it, for the studio's header and every footer;
+- `wog-mark.svg`, the laptop alone, for the games' headers, and `apple-touch-icon.png`;
+- `favicon.svg`, the flame alone, which is all that can be read at a tab's size.
 
 ### The roster is generated
 

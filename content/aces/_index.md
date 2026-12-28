@@ -90,7 +90,7 @@ collision, you might lose a wing, your propeller or your pilot. 🪦
 Dogfights for the sake of dogfights almost never happened. In WW1, pilots went up to face cold death
 to achieve objectives. Often, that meant escorting multi-seat reconnaissance aircraft or bombers.
 In Aces, you can escort them, or fly one yourself. Load up a Gotha, a Handley Page or the massive 
-four-engine Staaken R.VI with the ordinance of your choosing. Watch carnage unfold at your enemy's
+four-engine Staaken R.VI with the ordnance of your choosing. Watch carnage unfold at your enemy's
 aerodrome through your bomb sight while your gunners try to keep attacking fighters at bay. In several
 missions, you even have the opportunity to attack or defend a giant Zeppelin L-30 looming over London.  
 
@@ -110,6 +110,7 @@ of flashy colors from the opposing side.
 Aces is 100% free to download, play and modify. It runs natively on Linux, macOS and Windows, and it's built
 on the [Quetoo engine](/engine/). The source code is licensed under GPL v2, and all of our aircraft, maps and 
 scenarios are released under various open licenses.
+
 ## Media
 
 <div class="gallery">

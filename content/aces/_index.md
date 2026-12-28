@@ -8,7 +8,7 @@ aliases:
 
 ## World War 1
 
-Between 1914 and 1918, the world was at war. Terrifying inventions like the machinegun and poison gas
+Between 1914 and 1918, the world was at war. Terrifying inventions like the machine gun and poison gas
 brought horror on a scale the world had not seen. In the skies, brave young men fought and died 
 in an entirely new type of warfare: aerial combat. 
 
@@ -16,87 +16,100 @@ Would you have survived? Would you have been an ace?
 
 {{< clip name="gothas-takeoff" caption="Gothas take off for a raid, summer 1918." >}}
 
-## Contact
+## Contact!
 
 **Aces: Wind in the Wires** is the open source First World War combat flight simulator. Choose from 
 {{< aircraft-count >}} flyable aircraft and take to the skies! You can fly Aces with a keyboard and 
 mouse, but you'll have a better experience with a joystick and head tracking. If you have a web camera,
-headtracking is only a few clicks away with [OpenTrack](https://github.com/opentrack/opentrack).
+head tracking is only a few clicks away with [OpenTrack](https://github.com/opentrack/opentrack).
 
-### Two factions, one front
+## Theaters of War
+
+### The Western Front
 
 The **Entente** and the **Central Powers** each hold their side of the Western Front. Aces ships
 with 6 maps, each depicting a different portion of the front. Each map features multiple scenarios
 spanning the months and years of the war. Both sides employ artillery, flak, observation balloons
-and machinegun nests. The front itself is a wasteland, scarred by shell bursts 
-and teeming with groundfire eager to take pot shots at low-flying aircraft.
+and machine gun nests. The front itself is a wasteland, scarred by shell bursts 
+and teeming with ground fire eager to take pot shots at low-flying aircraft.
 
 ### Beyond the Western Front
 
 Defend London from Zeppelins at night, or fly over the Italian Alps at Monte Grappa.
 
-## Check your six
+## Enlist
+
+Aces offers three main gameplay modes: Campaign, Sortie and Multiplayer.
+
+{{< shot name="fokker-wingover" caption="A Fokker Dr.I wings over into the sun." >}}
 
 ### Campaign
 
-Aces offers a single player campaign mode, where you progress through the war. From observation missions 
+In single-player campaign mode, you progress through the war. From observation missions 
 in late 1914 to the battles of the Somme and Verdun, you'll experience the evolution of aerial warfare
-in its first few years. You're likely to encounter a few real aces along the way, and if you survive
-long enough, you might even become one.
-
-{{< shot name="fokker-wingover" caption="A Fokker hauls over into the sun." >}}
+in its infancy. Complete each mission's objectives to unlock the next. You're likely to encounter 
+a few real aces along the way, and if you survive long enough, you might even become one.
 
 ### Sortie
 
-Sortie is a quick flight / free flight mode where any match you can dream up can be flown. Choose up
-to four flights per side, up to 64 aircraft in total. Select your map, your season, the time of day
+Sortie is a quick flight / free flight mode where any scenario you can dream up can be flown. Choose up
+to four flight groups per side, up to 64 aircraft in total. Select your map, your season, the time of day
 and the weather. Toggle artillery, balloons and other gameplay elements with a click. Tune the realism 
 settings to whatever you find fun.
 
 ### Multiplayer
 
-Join a public server or host your own. Aces ships with over 20 multiplayer scenarios spanning all
+Join a public server or host your own. Aces ships with over 20 multiplayer missions spanning all
 maps and time periods. Win a round for your team by working together to achieve objectives. Kills are
 not the goal, but they do boost your [stats](./stats/).
 
 ## Balanced realism
 
-Torque, gyroscopic forces, stalls and spins are all simulated, and every aircraft is tuned to its published
-top speed, climb rate and weight. You'll manage your own mixture and radiator, and if you're flying a
-rotary, a blip switch too. If that sounds like too much work, auto-mixture and auto-radiator
-will handle it for you.
+### Flight models we all can agree on 😉
+
+Aces strikes a balance between realism and playability. Aircraft performance figures like horsepower, 
+top speed, climb rate, weight and more are based on published data from reputable sources. Maneuverability is
+then hand-tuned to match historical accounts. Propeller torque, gyroscopic forces, stalls and spins are
+modeled, too. On full-realism settings, you'll manage your own mixture and radiator. At the same time, you won't 
+need a multi-page manual just to start your engine. `SHIFT+e` will do. And, crucially, you'll enjoy steady high
+frame rates on modest hardware.
 
 {{< clip name="camel-roll" caption="A Camel rolls over the fields." >}}
 
 ### Damage model
 
-Bullets tear up your wings and your engine. A damaged engine will smoke, lose power and eventually catch
+Bullets tear up your wings and bludgeon your engine. Control surfaces can be shot away, or torn off
+in a high speed dive. A damaged engine will smoke, lose power and eventually catch
 fire. Engines also wear out if you overheat them, so keep an eye on your temperature. In a midair
-collision, you might lose a wing, your propeller or your pilot.
+collision, you might lose a wing, your propeller or your pilot. 🪦
 
 {{< clip name="midair-explosion" caption="A dogfight ends in a midair explosion." >}}
 
-### Heavy bombers
+### Heavies & Dirigibles
 
-Fly a Gotha, a Handley Page or the massive four-engine Staaken R.VI. You fly the plane and drop the bombs,
-while your AI gunners keep the fighters off of you.
+Dogfights for the sake of dogfights almost never happened. In WW1, pilots went up to face cold death
+to achieve objectives. Often, that meant escorting multi-seat reconnaissance aircraft or bombers.
+In Aces, you can escort them, or fly one yourself. Load up a Gotha, a Handley Page or the massive 
+four-engine Staaken R.VI with the ordinance of your choosing. Watch carnage unfold at your enemy's
+aerodrome through your bomb sight while your gunners try to keep attacking fighters at bay. In several
+missions, you even have the opportunity to attack or defend a giant Zeppelin L-30 looming over London.  
 
 {{< shot name="gothas-climb-out" caption="Gothas climb away from their aerodrome." >}}
 
-### Bots
+### You'll always have a wingman
 
-Bots fill the empty seats in any match. They fly in flights, cover their teammates, and defend their
-balloons and artillery. Most of them are average pilots, but each side has an ace or two.
+Aces includes AI pilots that feel pretty convincing. They patrol and hunt, they escort their multi-seat 
+friends; they'll even form up on your wing. In a fight, they'll break off if they lose the advantage. 
+Some of them are seasoned veterans, others are rookies. Look out for fancy liveries and steer clear
+of flashy colors from the opposing side.
 
 {{< shot name="furball-sunset" caption="A dogfight at sunset." >}}
 
 ## Free and open source
 
 Aces is 100% free to download, play and modify. It runs natively on Linux, macOS and Windows, and it's built
-on the [Quetoo engine](/engine/). The [source code](https://github.com/jdolan/quetoo) is licensed under
-GPL v2, and all of our aircraft, maps and scenarios are available in
-[aces-data](https://github.com/jdolan/aces-data).
-
+on the [Quetoo engine](/engine/). The source code is licensed under GPL v2, and all of our aircraft, maps and 
+scenarios are released under various open licenses.
 ## Media
 
 <div class="gallery">

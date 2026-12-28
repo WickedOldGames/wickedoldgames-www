@@ -71,6 +71,9 @@ source of truth and have their type outlined; use them, and do not redraw or ret
 - `favicon.svg`, the flame alone, which is all that can be read at a tab's size.
 - `wog-roundel.svg`, a disc with the laptop in it, the name curved over it and the tagline under it, for an avatar or a
   sticker. Its script, `roundel.py`, is beside `logo.py` in aces-sources' `tools/logo/`.
+- `wog-avatar.svg` and `wog-avatar-mark.svg`, with a `.png` of each at 1024 pixels, for a profile picture, which a site
+  crops to a circle and shows at 128 pixels or less: a square with the art well inside it. The first has the name in
+  two arcs, the second the laptop alone.
 
 ### The roster is generated
 

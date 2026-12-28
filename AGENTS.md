@@ -69,6 +69,8 @@ source of truth and have their type outlined; use them, and do not redraw or ret
 - `wog-lockup-wide.svg`, the laptop with the name beside it, for the studio's header and every footer;
 - `wog-mark.svg`, the laptop alone, for the games' headers, and `apple-touch-icon.png`;
 - `favicon.svg`, the flame alone, which is all that can be read at a tab's size.
+- `wog-roundel.svg`, a disc with the laptop in it, the name curved over it and the tagline under it, for an avatar or a
+  sticker. Its script, `roundel.py`, is beside `logo.py` in aces-sources' `tools/logo/`.
 
 ### The roster is generated
 

@@ -6,33 +6,56 @@ aliases:
   - /quetoo/aces/ # quetoo.org/aces/, where Aces lived before
 ---
 
+## World War 1
+
+Between 1914 and 1918, the world was at war. Terrifying inventions like the machinegun and poison gas
+brought horror on a scale the world had not seen. In the skies, brave young men fought and died 
+in an entirely new type of warfare: aerial combat. 
+
+Would you have survived? Would you have been an ace?
+
 {{< clip name="gothas-takeoff" caption="Gothas take off for a raid, summer 1918." >}}
 
-## Contact!
+## Contact
 
-**Aces: Wind in the Wires** is the open source First World War flight combat sim. Pick a team, strap into a
-Camel, an Albatros, a SPAD, or any of the {{< aircraft-count >}} aircraft in the hangar, and go hunting
-over the lines.
+**Aces: Wind in the Wires** is the open source First World War combat flight simulator. Choose from 
+{{< aircraft-count >}} flyable aircraft and take to the skies! You can fly Aces with a keyboard and 
+mouse, but you'll have a better experience with a joystick and head tracking. If you have a web camera,
+headtracking is only a few clicks away with [OpenTrack](https://github.com/opentrack/opentrack).
 
-It's a proper flight sim, not an arcade game. It sits somewhere between _War Thunder_ and _Flying
-Circus_ on the realism scale. You can fly it with a keyboard and mouse, but you'll have a much better
-time with a joystick, and a better time still with a HOTAS and head tracking.
+### Two factions, one front
 
-And like [Quetoo](/quetoo/), it's 100% free and open source. Aces runs on Quetoo's engine, so
-you get bots, a server browser, dedicated servers, and the freedom to host a match for your buddies
-without asking anybody's permission.
+The **Entente** and the **Central Powers** each hold their side of the Western Front. Aces ships
+with 6 maps, each depicting a different portion of the front. Each map features multiple scenarios
+spanning the months and years of the war. Both sides employ artillery, flak, observation balloons
+and machinegun nests. The front itself is a wasteland, scarred by shell bursts 
+and teeming with groundfire eager to take pot shots at low-flying aircraft.
 
-## What you get
+## Check your six
 
-### Two teams, one front
+### Campaign
 
-The **Entente** and the **Central Powers** each hold their own side of the lines. Pick a team and an
-aircraft that team flew, then taxi out from your aerodrome, or start at altitude and dive straight into
-the furball.
+Aces offers a single player campaign mode, where you progress through the war. From observation missions 
+in late 1914 to the battles of the Somme and Verdun, you'll experience the evolution of aerial warfare
+in its first few years. You're likely to encounter a few real aces along the way, and if you survive
+long enough, you might even become one.
 
 {{< shot name="fokker-wingover" caption="A Fokker hauls over into the sun." >}}
 
-### A flight model with opinions
+### Sortie
+
+Sortie is a quick flight / free flight mode where any match you can dream up can be flown. Choose up
+to four flights per side, up to 64 aircraft in total. Select your map, your season, the time of day
+and the weather. Toggle artillery, balloons and other gameplay elements with a click. Tune the realism 
+settings to whatever you find fun.
+
+### Multiplayer
+
+Join a public server or host your own. Aces ships with over 20 multiplayer scenarios spanning all
+maps and time periods. Win a round for your team by working together to achieve objectives. Kills are
+not the goal, but they do boost your [stats](./stats/).
+
+## Balanced realism
 
 Torque, inertia, stalls and spins. Engines have a power curve, they spool up, and they wear out.
 Rotaries kick with gyroscopic torque, have a blip switch, and give you a castor oil shower, just like

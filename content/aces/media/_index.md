@@ -4,9 +4,7 @@ description: "Screenshots and clips of Aces: Wind in the Wires."
 layout: media
 ---
 
-Every one of these was caught in a match between bots over _cappy_, in the summers of 1917 and 1918,
-by a camera that goes looking for the action on its own. No staging, no Photoshop. Click a screenshot
-to see it full size.
+
 
 ## Clips
 

@@ -69,6 +69,8 @@ When a match ends, the intermission shows your stats in a panel beside the score
 
 ![The generated nav mesh drawn in game, with its nodes and the walk and jump links between them, and the nav node readout in the corner](nav.jpg)
 
+{{< picture video="/media/quetoo/bots" caption="The nav mesh, as a bot sees it, drawn in game." >}}
+
 **Traps.** Tag a mover with `"ai_hint" "trap"` to let bots spring it. Doors, plats, walls and water all qualify, and bots follow the button through up to four `trigger_relay`s to find it.
 
 **Choose the bots.** A level's `ai` key, in the map list or on worldspawn, names the bots that always join that level. See [Bots](/quetoo/docs/server-admin/#bots) in the server admin docs.

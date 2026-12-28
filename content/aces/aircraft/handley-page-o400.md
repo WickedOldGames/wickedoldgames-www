@@ -20,7 +20,7 @@ The navy's O/100s had shown the way since the end of 1916. They tried bombing by
 over to the night. The O/400 came in April 1918, just as the Royal Air Force was formed, and was its standard heavy
 bomber.
 
-Nos. 97, 100, 115, 215 and 216 Squadrons flew it, most of them in the Independent Force, which was set up to bomb
+Nos. 97, 100, 115, 207, 214, 215 and 216 Squadrons flew it, most of them in the Independent Force, which was set up to bomb
 Germany itself. They went for railways, aerodromes, chemical works and steelworks, as many as 40 on a night. The largest
 bomb weighed 1,650 lb, and an O/400 could carry one. In October they bombed Kaiserslautern, Mannheim and Koblenz.
 

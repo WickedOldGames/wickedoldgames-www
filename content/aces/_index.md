@@ -14,7 +14,7 @@ in an entirely new type of warfare: aerial combat.
 
 Would you have survived? Would you have been an ace?
 
-{{< clip name="gothas-takeoff" caption="Gothas take off for a raid, summer 1918." >}}
+{{< clip name="sunset-dogfight" caption="A dogfight at sunset." >}}
 
 ## Contact!
 
@@ -22,6 +22,8 @@ Would you have survived? Would you have been an ace?
 {{< aircraft-count >}} flyable aircraft and take to the skies! You can fly Aces with a keyboard and 
 mouse, but you'll have a better experience with a joystick and head tracking. If you have a web camera,
 head tracking is only a few clicks away with [OpenTrack](https://github.com/opentrack/opentrack).
+
+{{< clip name="camel-contact" caption="A Camel starts up and takes off from Bertangles." >}}
 
 ## Theaters of War
 
@@ -33,15 +35,21 @@ spanning the months and years of the war. Both sides employ artillery, flak, obs
 and machine gun nests. The front itself is a wasteland, scarred by shell bursts 
 and teeming with ground fire eager to take pot shots at low-flying aircraft.
 
+{{< shot name="spad-verdun-trenches" caption="A SPAD S.VII, low over the front at Verdun." >}}
+
+{{< shot name="chart-cappy" caption="The chart at Cappy, on the Somme. Pick an aerodrome and an aircraft, and off you go." >}}
+
 ### Beyond the Western Front
 
 Defend London from Zeppelins at night, or fly over the Italian Alps at Monte Grappa.
 
+{{< shot name="zeppelin-london" caption="L 30 in the searchlights, over the Thames." >}}
+
+{{< shot name="camel-grappa" caption="A Camel over Monte Grappa in winter." >}}
+
 ## Enlist
 
 Aces offers three main gameplay modes: Campaign, Sortie and Multiplayer.
-
-{{< shot name="fokker-wingover" caption="A Fokker Dr.I wings over into the sun." >}}
 
 ### Campaign
 
@@ -56,6 +64,8 @@ Sortie is a quick flight / free flight mode where any scenario you can dream up 
 to four flight groups per side, up to 64 aircraft in total. Select your map, your season, the time of day
 and the weather. Toggle artillery, balloons and other gameplay elements with a click. Tune the realism 
 settings to whatever you find fun.
+
+{{< shot name="menu-sortie" caption="28 against 28, over the Somme." >}}
 
 ### Multiplayer
 
@@ -74,7 +84,7 @@ modeled, too. On full-realism settings, you'll manage your own mixture and radia
 need a multi-page manual just to start your engine. `SHIFT+e` will do. And, crucially, you'll enjoy steady high
 frame rates on modest hardware.
 
-{{< clip name="camel-roll" caption="A Camel rolls over the fields." >}}
+{{< clip name="camel-roll-flanders" caption="A Camel rolls over Flanders." >}}
 
 ### Damage model
 
@@ -83,7 +93,7 @@ in a high speed dive. A damaged engine will smoke, lose power and eventually cat
 fire. Engines also wear out if you overheat them, so keep an eye on your temperature. In a midair
 collision, you might lose a wing, your propeller or your pilot. 🪦
 
-{{< clip name="midair-explosion" caption="A dogfight ends in a midair explosion." >}}
+{{< clip name="pfalz-burns" caption="A Pfalz goes down in flames." >}}
 
 ### Heavies & Dirigibles
 
@@ -94,7 +104,7 @@ four-engine Staaken R.VI with the ordnance of your choosing. Watch carnage unfol
 aerodrome through your bomb sight while your gunners try to keep attacking fighters at bay. In several
 missions, you even have the opportunity to attack or defend a giant Zeppelin L-30 looming over London.  
 
-{{< shot name="gothas-climb-out" caption="Gothas climb away from their aerodrome." >}}
+{{< clip name="gotha-bombs" caption="A Gotha bombs an aerodrome." >}}
 
 ### You'll always have a wingman
 
@@ -103,7 +113,7 @@ friends; they'll even form up on your wing. In a fight, they'll break off if the
 Some of them are seasoned veterans, others are rookies. Look out for fancy liveries and steer clear
 of flashy colors from the opposing side.
 
-{{< shot name="furball-sunset" caption="A dogfight at sunset." >}}
+{{< shot name="wingman-se5a" caption="A wingman off your left wing, over the Somme." >}}
 
 ## Free and open source
 
@@ -114,12 +124,12 @@ scenarios are released under various open licenses.
 ## Media
 
 <div class="gallery">
-{{< shot name="spad-tumbles" alt="A SPAD tumbles out of the smoke" >}}
-{{< shot name="albatros-wingover" alt="An Albatros in lozenge camouflage wingovers through smoke trails" >}}
-{{< shot name="wings-vertical" alt="A fighter stands on its wingtip against the sun" >}}
-{{< shot name="furball-cloud-bank" alt="A furball tumbles out of a cloud bank" >}}
-{{< shot name="furball-hills" alt="A high furball above the hills" >}}
-{{< shot name="furball-smoke" alt="Smoke trails mark a furball over the hills" >}}
+{{< shot name="se5a-sunset" alt="An S.E.5a goes after an Albatros at sunset" >}}
+{{< shot name="balloon-burns" alt="A Fokker Dr.I pulls away from a burning balloon" >}}
+{{< shot name="udet-argonne" alt="Ernst Udet's Fokker D.VII over the Argonne" >}}
+{{< shot name="gunner-breguet" alt="Four Fokkers on the tail of a Breguet, from its gunner's seat" >}}
+{{< shot name="snow-vosges" alt="A Nieuport and a Fokker Eindecker in the snow over the Vosges" >}}
+{{< shot name="camel-inverted" alt="A Camel rolls inverted as a Fokker D.VII comes in" >}}
 </div>
 
 [View all media](/aces/media/)

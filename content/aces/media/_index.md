@@ -8,23 +8,27 @@ layout: media
 
 ## Clips
 
-{{< clip name="gothas-takeoff" caption="Gothas take off for a raid, summer 1918." >}}
-{{< clip name="camel-roll" caption="A Camel rolls over the fields." >}}
-{{< clip name="midair-explosion" caption="A dogfight ends in a midair explosion." >}}
+{{< clip name="sunset-dogfight" caption="A dogfight at sunset." >}}
+{{< clip name="camel-contact" caption="A Camel starts up and takes off from Bertangles." >}}
+{{< clip name="pfalz-burns" caption="A Pfalz goes down in flames." >}}
+{{< clip name="gotha-bombs" caption="A Gotha bombs an aerodrome." >}}
+{{< clip name="camel-roll-flanders" caption="A Camel rolls over Flanders." >}}
 
 ## Screenshots
 
 <div class="gallery">
-{{< shot name="gothas-climb-out" alt="Gothas climb away from their aerodrome" >}}
-{{< shot name="fokker-wingover" alt="A Fokker hauls over into the sun" >}}
-{{< shot name="furball-sunset" alt="A low furball into the setting sun" >}}
-{{< shot name="furball-smoke" alt="Smoke trails mark a furball over the hills" >}}
-{{< shot name="spad-tumbles" alt="A SPAD tumbles out of the smoke" >}}
-{{< shot name="albatros-wingover" alt="An Albatros in lozenge camouflage wingovers through smoke trails" >}}
-{{< shot name="wings-vertical" alt="A fighter stands on its wingtip against the sun" >}}
-{{< shot name="furball-cloud-bank" alt="A furball tumbles out of a cloud bank" >}}
-{{< shot name="furball-hills" alt="A high furball above the hills" >}}
-{{< shot name="midair-explosion" alt="A midair explosion in a dogfight" >}}
+{{< shot name="se5a-sunset" alt="An S.E.5a goes after an Albatros at sunset" >}}
+{{< shot name="balloon-burns" alt="A Fokker Dr.I pulls away from a burning balloon" >}}
+{{< shot name="udet-argonne" alt="Ernst Udet's Fokker D.VII over the Argonne" >}}
+{{< shot name="gunner-breguet" alt="Four Fokkers on the tail of a Breguet, from its gunner's seat" >}}
+{{< shot name="snow-vosges" alt="A Nieuport and a Fokker Eindecker in the snow over the Vosges" >}}
+{{< shot name="camel-inverted" alt="A Camel rolls inverted as a Fokker D.VII comes in" >}}
+{{< shot name="zeppelin-london" alt="A Zeppelin in the searchlights over London" >}}
+{{< shot name="camel-grappa" alt="A Camel over Monte Grappa in winter" >}}
+{{< shot name="spad-verdun-trenches" alt="A SPAD S.VII low over the front at Verdun" >}}
+{{< shot name="wingman-se5a" alt="An S.E.5a flies off another's left wing, over the Somme" >}}
+{{< shot name="chart-cappy" alt="The chart at Cappy, with an aircraft picked and ready to fly" >}}
+{{< shot name="menu-sortie" alt="The Sortie menu, set up for 56 aircraft" >}}
 </div>
 
 ## Video

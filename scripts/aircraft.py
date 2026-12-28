@@ -66,7 +66,7 @@ SOURCES = {
     "sopwith-pup": MGG8,
     "sopwith-snipe": MGG8,
     "sopwith-strutter": MGG8,
-    "sopwith-triplane": ("x-plane", "BSquared18"),
+    "sopwith-triplane": MGG8,
     "spad-s13": ("x-plane", "Paolo Matricardi"),
     "spad-s7": BARANGER,
     "staaken-r6": MGG8,

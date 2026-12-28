@@ -8,6 +8,28 @@ disableKinds = ['taxonomy', 'term']
   home = ['html']
   section = ['html']
 
+# Quetoo's pictures stay in static, at the addresses that they have always had; this lets a page make smaller
+# copies of them, as resources
+[module]
+  [[module.mounts]]
+    source = 'assets'
+    target = 'assets'
+  [[module.mounts]]
+    source = 'static/quetoo/images'
+    target = 'assets/quetoo'
+  [[module.mounts]]
+    source = 'static'
+    target = 'static'
+  [[module.mounts]]
+    source = 'layouts'
+    target = 'layouts'
+  [[module.mounts]]
+    source = 'content'
+    target = 'content'
+  [[module.mounts]]
+    source = 'data'
+    target = 'data'
+
 [language]
   locale = 'en-us'
 
@@ -21,7 +43,7 @@ disableKinds = ['taxonomy', 'term']
   itch = 'https://wickedoldgames.itch.io'
   # The stats service, which the stats and servers pages read, from the visitor's browser.
   statsApi = 'https://giblets.quetoo.org/api'
-  cssVersion = "12"
+  cssVersion = "13"
 
 # The parts of the site, each with a look of its own. partials/product.html picks a page's by its address: a game's
 # pages are under its name, and the rest are the studio's.

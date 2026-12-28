@@ -31,25 +31,25 @@ quetoo +set editor 1 +map mymap
 
 {{< picture video="/media/quetoo/in-game-editor" caption="Editing a light in the in-game editor." >}}
 
-### Mods
+### Mod support
 
 Gameplay lives in two modules: `game`, which runs on the server, and `cgame`, which runs on the client. Mods
 share their sources with the default game and use hooks to change it, so you only write what's different. Capture
 the Flag, Lithium, Race and Aces are all built this way. If your mod is just maps and settings, you don't need
 to write any code at all.
 
-### Bots
+### Sophisticated AI
 
-Bots generate their own navigation when a map loads, so they can play any map or mod out of the box. They strafe
-jump, dodge projectiles and spring traps.
+Bots generate their own navigation mesh when a map loads, so they can play any map or mod out of the box, 
+with your physics. They strafe jump, dodge projectiles and spring traps.
 
 {{< picture video="/media/quetoo/bots" caption="The navigation that a bot generates when a map loads." >}}
 
 ### Multiplayer
 
-Host public or private servers, with packages for Debian and Red Hat Linux. The engine includes a master server,
-an in-game server browser and voice chat. Choose from five movement styles: Quetoo, Quetoo Race, Quake, Quake II
-and Quake III Arena.
+Host public or private servers of up to 64 players. The engine includes a master server, an in-game server
+browser and voice chat. It runs on a 40Hz tick rate, and uses delta compression over UDP to operate well
+even on mobile-grade connections.
 
 ### Demos and HUD
 

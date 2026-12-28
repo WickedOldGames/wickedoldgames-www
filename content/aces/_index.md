@@ -14,7 +14,7 @@ in an entirely new type of warfare: aerial combat.
 
 Would you have survived? Would you have been an ace?
 
-{{< clip name="sunset-dogfight" caption="A dogfight at sunset." >}}
+{{< clip name="dogfight-sunset" caption="A dogfight at sunset." >}}
 
 ## Contact!
 
@@ -84,7 +84,7 @@ modeled, too. On full-realism settings, you'll manage your own mixture and radia
 need a multi-page manual just to start your engine. `SHIFT+e` will do. And, crucially, you'll enjoy steady high
 frame rates on modest hardware.
 
-{{< clip name="camel-roll-flanders" caption="A Camel rolls over Flanders." >}}
+{{< clip name="camel-rolls" caption="A Camel rolls over Flanders." >}}
 
 ### Damage model
 
@@ -93,7 +93,7 @@ in a high speed dive. A damaged engine will smoke, lose power and eventually cat
 fire. Engines also wear out if you overheat them, so keep an eye on your temperature. In a midair
 collision, you might lose a wing, your propeller or your pilot. 🪦
 
-{{< clip name="pfalz-burns" caption="A Pfalz goes down in flames." >}}
+{{< clip name="pfalz-in-flames" caption="A Pfalz goes down in flames." >}}
 
 ### Heavies & Dirigibles
 
@@ -104,7 +104,7 @@ four-engine Staaken R.VI with the ordnance of your choosing. Watch carnage unfol
 aerodrome through your bomb sight while your gunners try to keep attacking fighters at bay. In several
 missions, you even have the opportunity to attack or defend a giant Zeppelin L-30 looming over London.  
 
-{{< clip name="gotha-bombs" caption="A Gotha bombs an aerodrome." >}}
+{{< clip name="gotha-raid" caption="A Gotha bombs an aerodrome." >}}
 
 ### You'll always have a wingman
 

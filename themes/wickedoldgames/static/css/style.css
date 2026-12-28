@@ -1,16 +1,12 @@
 /* Wicked Old Games.
  *
- * Two looks share this file. The studio's is plain: paper and ink, one red. Aces's, under
+ * Two looks share this file. The studio's is plain: ink, with paper for its print, one red, and round corners. Aces's, under
  * `body.theme-aces`, is the game's menus: doped linen (src/cgame/aces/ui/aces.css in the quetoo
  * repository), in Stardos Stencil and Libre Franklin. Quetoo's look is quetoo.css, and what all three
  * share is common.css.
  */
 
 :root {
-  --paper: #f4f1ea;
-  --ink: #1c1a17;
-  --ink-soft: #5d574c;
-  --rule: #d8d1c1;
   --red: #a8261d;
   --red-dark: #5e140f;
 
@@ -26,13 +22,32 @@
   --max: 1080px;
 }
 
-html { -webkit-text-size-adjust: 100%; }
-body {
+/* The studio's palette. --red is the ink of a link, and --stamp the ground of a button, on which white is read */
+body.theme-studio {
+  --paper: #171512;
+  --card: #211e1a;
+  --well: #110f0d;
+  --ink: #ece5d6;
+  --ink-soft: #a79d8a;
+  --rule: #37322a;
+  --edge: #4b4437;
+  --red: #e0604f;
+  --red-dark: #f08a7b;
+  --stamp: #b3382b;
+  --stamp-dark: #8d2a20;
+  --round: 12px;
+  --round-small: 6px;
+
   --ground: var(--paper);
-  --panel: #fff;
-  --field: #fff;
+  --panel: var(--card);
+  --field: var(--well);
   --line: var(--rule);
   --soft: var(--ink-soft);
+}
+html:has(body.theme-studio) { color-scheme: dark; background: #171512; }
+
+html { -webkit-text-size-adjust: 100%; }
+body {
   --hot: var(--red);
   margin: 0;
   font-family: var(--sans);
@@ -57,7 +72,8 @@ code {
   font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
   font-size: 0.9em;
   padding: 0.1em 0.35em;
-  background: rgba(0, 0, 0, 0.07);
+  background: rgba(236, 229, 214, 0.1);
+  border-radius: 4px;
 }
 kbd {
   font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
@@ -65,6 +81,7 @@ kbd {
   padding: 0.05em 0.4em;
   border: 1px solid currentColor;
   border-bottom-width: 2px;
+  border-radius: var(--round-small, 0);
   white-space: nowrap;
 }
 .container { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
@@ -92,7 +109,7 @@ kbd {
 .nav-links { list-style: none; display: flex; gap: clamp(0.75rem, 12vw - 5.3rem, 2.25rem); margin: 0; padding: 0; align-items: center; }
 .nav-links a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
 .nav-links a:hover, .nav-links a.active { color: var(--red); }
-.btn-support { border: 1px solid var(--ink); padding: 0.25rem 0.8rem; }
+.btn-support { border: 1px solid var(--edge); border-radius: var(--round-small, 0); padding: 0.25rem 0.8rem; }
 .btn-support:hover { border-color: var(--red); }
 .nav-toggle { display: none; background: none; border: 0; padding: 0.5rem; cursor: pointer; }
 .nav-toggle span { display: block; width: 24px; height: 2px; background: currentColor; margin: 5px 0; }
@@ -102,14 +119,15 @@ kbd {
 .btn {
   display: inline-block;
   padding: 0.6rem 1.4rem;
-  background: var(--red);
+  background: var(--stamp);
   color: #fff;
-  border: 1px solid var(--red-dark);
+  border: 1px solid var(--stamp);
+  border-radius: var(--round-small, 0);
   font-weight: 600;
   text-decoration: none;
   margin: 0 0.4rem 0.5rem 0;
 }
-.btn:hover { background: #7d1c15; color: #fff; }
+.btn:hover { background: var(--stamp-dark); color: #fff; }
 .btn-quiet { background: transparent; color: var(--ink); border-color: var(--ink); }
 .btn-quiet:hover { background: var(--ink); color: var(--paper); }
 
@@ -123,7 +141,7 @@ kbd {
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--ink-soft);
-  border-top: 2px solid var(--ink);
+  border-top: 2px solid var(--edge);
   padding-top: 0.6rem;
   margin: 2.5rem 0 1.25rem;
 }
@@ -133,10 +151,12 @@ kbd {
   flex-direction: column;
   color: var(--ink);
   text-decoration: none;
-  border: 1px solid var(--ink);
-  background: #fff;
+  border: 1px solid var(--edge);
+  border-radius: var(--round);
+  overflow: hidden;
+  background: var(--card);
 }
-.game-card:hover, .code-card:hover { color: var(--ink); box-shadow: 6px 6px 0 var(--ink); transform: translate(-3px, -3px); }
+.game-card:hover, .code-card:hover { color: var(--ink); border-color: var(--stamp); box-shadow: 6px 6px 0 var(--stamp); transform: translate(-3px, -3px); }
 .game-card, .code-card { transition: transform 0.12s, box-shadow 0.12s; }
 .game-card-art { display: flex; align-items: center; justify-content: center; height: 200px; padding: 1.25rem; }
 .game-card-art img { max-height: 100%; width: auto; }
@@ -146,7 +166,7 @@ kbd {
 }
 .game-card-quetoo .game-card-art { background: #15171c; }
 /* Three screenshots under a game's art, each in turn, crossfading */
-.game-card-shots { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--ink); border-top: 1px solid var(--ink); }
+.game-card-shots { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--well); border-top: 1px solid var(--edge); }
 .game-card-shots img {
   position: absolute;
   inset: 0;
@@ -167,7 +187,7 @@ kbd {
   .game-card-shots img { animation: none; }
   .game-card-shots img:first-child { opacity: 1; }
 }
-.game-card-body { padding: 1.25rem 1.5rem 1.5rem; border-top: 1px solid var(--ink); flex: 1; display: flex; flex-direction: column; }
+.game-card-body { padding: 1.25rem 1.5rem 1.5rem; border-top: 1px solid var(--edge); flex: 1; display: flex; flex-direction: column; }
 .game-card-body h3, .code-card h3 { margin: 0 0 0.5rem; font-size: 1.35rem; }
 .game-card-body p, .code-card p { flex: 1; }
 .game-card-go { font-weight: 600; color: var(--red); }
@@ -177,11 +197,11 @@ kbd {
 /* A feature row: a video beside its card, as the engine's trailer and the libraries' menus clip */
 .feature-row { display: grid; grid-template-columns: 3fr 2fr; gap: 1.5rem; align-items: stretch; }
 .libraries .feature-row { margin-bottom: 1.5rem; }
-.menus-clip { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--ink); border: 1px solid var(--ink); }
-.feature-note { padding: 1.25rem 1.5rem; border: 1px solid var(--rule); background: #fff; }
+.menus-clip { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--well); border: 1px solid var(--edge); border-radius: var(--round); }
+.feature-note { padding: 1.25rem 1.5rem; border: 1px solid var(--rule); border-radius: var(--round); background: var(--card); }
 .feature-note h3 { margin: 0 0 0.5rem; font-size: 1.35rem; }
 .feature-note p { margin: 0; }
-.trailer { position: relative; display: block; border: 1px solid var(--ink); background: var(--ink); color: #fff; text-decoration: none; overflow: hidden; }
+.trailer { position: relative; display: block; border: 1px solid var(--edge); border-radius: var(--round); background: var(--well); color: #fff; text-decoration: none; overflow: hidden; }
 .trailer img { display: block; width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; opacity: 0.85; transition: opacity 0.12s; }
 .trailer:hover { color: #fff; }
 .trailer:hover img { opacity: 1; }
@@ -193,7 +213,7 @@ kbd {
   height: 4.5rem;
   margin: -2.25rem 0 0 -2.25rem;
   border-radius: 50%;
-  background: var(--red);
+  background: var(--stamp);
   box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.85);
 }
 .trailer-play::after {
@@ -206,7 +226,7 @@ kbd {
   border-width: 0.8rem 0 0.8rem 1.3rem;
   border-color: transparent transparent transparent #fff;
 }
-.trailer:hover .trailer-play { background: var(--red-dark); }
+.trailer:hover .trailer-play { background: var(--stamp-dark); }
 .trailer-title {
   position: absolute;
   left: 0;
@@ -224,12 +244,13 @@ kbd {
   height: 100%;
   padding: 1rem 1.1rem;
   border: 1px solid var(--rule);
-  background: #fff;
+  border-radius: var(--round);
+  background: var(--card);
   color: var(--ink);
   text-decoration: none;
   line-height: 1.4;
 }
-.link-grid a:hover { border-color: var(--ink); }
+.link-grid a:hover { border-color: var(--stamp); }
 .link-grid strong { display: block; font-size: 1.05rem; color: var(--red); }
 .link-grid span { font-size: 0.9rem; color: var(--ink-soft); }
 .elsewhere { margin-bottom: 4rem; }
@@ -240,7 +261,7 @@ kbd {
 .page-content table { border-collapse: collapse; width: 100%; }
 .page-content th, .page-content td { text-align: left; padding: 0.45rem 0.75rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
 .page-content th { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; }
-.page-content pre { margin: 0 0 1.1rem; padding: 0.9rem 1.1rem; overflow-x: auto; border: 1px solid var(--rule); background: #fff; line-height: 1.5; }
+.page-content pre { margin: 0 0 1.1rem; padding: 0.9rem 1.1rem; overflow-x: auto; border: 1px solid var(--rule); border-radius: var(--round-small, 0); background: var(--well); line-height: 1.5; }
 .page-content pre code { padding: 0; background: none; font-size: 0.85rem; }
 .not-found { text-align: center; padding-top: 5rem; }
 
@@ -256,7 +277,7 @@ kbd {
 
 /* ── Footer ── */
 
-.site-footer { border-top: 1px solid var(--rule); background: #ebe7dc; font-size: 0.95rem; }
+.site-footer { border-top: 1px solid var(--rule); background: var(--well); font-size: 0.95rem; }
 .footer-container { max-width: var(--max); margin: 0 auto; padding: 2.25rem 1.25rem 1rem; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 2rem; }
 .footer-brand .brand { height: 2.6rem; }
 .footer-brand p { margin: 0.75rem 0 0; color: var(--ink-soft); max-width: 24rem; }
@@ -274,6 +295,10 @@ body.theme-aces {
   --field: var(--linen);
   --line: var(--linen-border);
   --soft: var(--linen-soft);
+  --rule: var(--linen-border);
+  --edge: var(--linen-border);
+  --stamp: var(--red);
+  --stamp-dark: #7d1c15;
   color: var(--linen-ink);
   background: #e3d4b1;
 }
@@ -296,7 +321,7 @@ body.theme-aces::before {
 .theme-aces h1 { font-size: 2.6rem; }
 .theme-aces h2 { font-size: 1.7rem; padding-bottom: 0.3rem; border-bottom: 2px solid var(--linen-ink); }
 .theme-aces h3 { font-weight: 600; }
-.theme-aces code { background: rgba(122, 102, 73, 0.18); overflow-wrap: anywhere; }
+.theme-aces code { border-radius: 0; background: rgba(122, 102, 73, 0.18); overflow-wrap: anywhere; }
 .theme-aces pre { background: var(--linen-2); border-color: var(--linen-border); }
 .theme-aces pre code { background: none; overflow-wrap: normal; }
 

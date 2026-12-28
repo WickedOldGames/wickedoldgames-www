@@ -8,7 +8,7 @@ layout: aircraft-page
 ## Development
 
 In April 1917, with the D.III at its height, Albatros was asked for a better one. Robert Thelen gave the D.V a new
-fuselage, oval and 32 kilograms lighter, and kept the wings nearly as they were. That was the mistake. It was at the
+fuselage, oval and 32 kilograms lighter, and kept the wings nearly as they were. That was the mistake. It reached the
 front by the summer, and its lower wing began to fail as the D.III's had, and then the upper wing did too. The army
 tested the layout again and found it weaker than anyone had thought.
 
@@ -18,13 +18,13 @@ compression made up for the weight. Albatros built about 900 D.Vs and 1,612 D.Va
 
 ## At the front
 
-Pilots had hoped for a great deal, and didn't get it. Manfred von Richthofen wrote that July that the D.V was so out
-of date, and so ridiculously inferior to what the English had, that there was nothing to be done with it. Many
-preferred to keep their D.IIIs.
+Pilots had hoped for a great deal, and didn't get it. In July, Manfred von Richthofen wrote that the D.V was so out of
+date, and so ridiculously inferior to what the English had, that there was nothing to be done with it. Many preferred
+to keep their D.IIIs.
 
 The D.Va joined them in the autumn. There was nothing else to be had. The triplane was shedding its own wings, and the
 Pfalz was no better. So the squadrons flew the D.Va through the great offensives of the spring, when more than 900
-were at the front, until the Fokker D.VII came to relieve them, and a few flew it until the Armistice.
+were at the front, until the Fokker D.VII came to relieve them. A few flew it until the Armistice.
 
 One came down whole in December 1917, after a fight with an Australian R.E.8. It is in the Australian War Memorial.
 
@@ -34,4 +34,4 @@ It flew much as the D.III had. The British tried a captured D.V and called it sl
 tiring. Pilots were still warned not to dive it hard.
 
 Against the SPAD, the Camel and the S.E.5 it was outclassed. A good pilot could hold his own in it, and the Germans
-took to flying in larger formations, so that the others had company.
+took to flying in larger formations, so that the rest had company.

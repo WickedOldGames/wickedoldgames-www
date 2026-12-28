@@ -8,8 +8,8 @@ layout: aircraft-page
 ## Development
 
 The C.III was drawn up in 1915 as a smaller, lighter C.I, on the fuselage of the unarmed B.III. The change that anyone
-could see was the tail. The C.I had a great triangle of a fin, and the C.III a low, round one, and it answered its
-controls the quicker for it.
+could see was the tail. The C.I had a great triangle of a fin, and the C.III had a low, round one, and it answered its
+controls quicker for it.
 
 The observer had a gun on a ring. A fixed one was soon added for the pilot, which made the C.III one of the first
 German two-seaters that could shoot forward as well as back. It could carry a wireless set, to talk to the guns, or up
@@ -26,9 +26,9 @@ Ottoman Empire had some during the war, and Poland flew about 15 of them against
 
 ## In the air
 
-It was stable, and handled well, and its plywood fuselage would take a good deal of punishment before it came down.
+It was stable and handled well, and its plywood fuselage would take a good deal of punishment before it came down.
 
 It had its nuisances. The top of the engine and its exhaust stuck up out of the nose, just where the pilot wanted to
 look. The gear that timed his gun to the propeller could not be trusted, and more than one pilot shot his own
-propeller off. There was no bombsight, so the bombs were a gesture. In a school none of that counted, and the good
+propeller off. There was no bombsight, so the bombs were more of a suggestion. In a school none of that counted, and the good
 manners did.

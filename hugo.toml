@@ -38,12 +38,12 @@ disableKinds = ['taxonomy', 'term']
   discord = 'https://discord.gg/unb9U4b'
   github = 'https://github.com/jdolan'
   support = '/support/'
-  sponsors = 'https://github.com/sponsors/jdolan'
+  kofi = 'https://ko-fi.com/wickedoldgames'
   youtube = 'https://youtube.com/@WickedOldGames'
   itch = 'https://wickedoldgames.itch.io'
   # The stats service, which the stats and servers pages read, from the visitor's browser.
   statsApi = 'https://giblets.quetoo.org/api'
-  cssVersion = "14"
+  cssVersion = "15"
 
 # The parts of the site, each with a look of its own. partials/product.html picks a page's by its address: a game's
 # pages are under its name, and the rest are the studio's.

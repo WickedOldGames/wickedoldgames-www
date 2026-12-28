@@ -117,28 +117,6 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
-// The support panel: the button names what will be given, and an amount that is typed stands for those to choose
-document.querySelectorAll('.support-panel').forEach(panel => {
-  const other = panel.querySelector('.support-other input');
-  const amounts = [...panel.querySelectorAll('input[type="radio"][name="amount"]')];
-  const usual = amounts.find(a => a.checked);
-
-  function update() {
-    if (!other.value && !amounts.some(a => a.checked)) usual.checked = true;
-    const amount = other.value || amounts.find(a => a.checked).value;
-    const monthly = panel.elements.frequency.value === 'recurring';
-    panel.querySelector('button').textContent = `Donate $${amount}${monthly ? ' a month' : ''}`;
-  }
-
-  panel.addEventListener('input', e => {
-    if (e.target === other && other.value) amounts.forEach(a => { a.checked = false; });
-    if (e.target.type === 'radio' && e.target.name === 'amount') other.value = '';
-    other.name = other.value ? 'amount' : '';
-    update();
-  });
-  update();
-});
-
 // A download that starts here leaves the page where it is, which asks for support then
 const supportDialog = document.getElementById('support-dialog');
 if (supportDialog) {

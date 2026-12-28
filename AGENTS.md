@@ -155,8 +155,8 @@ and other sites link to it there. A page of Quetoo's MUST NOT move without an al
 
 ### Support
 
-`/support/` and the dialog after a download share `partials/support-panel.html`, a form that asks GitHub Sponsors
-for a sponsorship of the amount and the frequency chosen. The `support-dialog` shortcode puts the dialog in a
+`/support/` and the dialog after a download share `partials/support-panel.html`, a button that opens the studio's Ko-fi
+page (`kofi` in `hugo.toml`) in a new tab. The `support-dialog` shortcode puts the dialog in a
 page, and `main.js` opens it once a download from that page starts.
 
 ### Facts about the engine and the libraries

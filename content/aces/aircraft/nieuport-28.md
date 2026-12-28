@@ -22,7 +22,7 @@ own aerodrome. Eddie Rickenbacker began his career in it. Raoul Lufbery, already
 one on 19 May, and Quentin Roosevelt, the former president's son, on 14 July. The 27th and 147th Squadrons joined them
 in June.
 
-The 94th and 95th had SPADs from July, and by the end of August all four squadrons did. After the war a dozen went to
+The 94th and 95th had SPADs from late June, and by the end of August all four squadrons did. After the war a dozen went to
 the American navy and flew from platforms on the gun turrets of battleships.
 
 ## In the air

@@ -20,7 +20,7 @@ through the propeller and trusted to luck.
 
 Lanoe Hawker of No. 6 Squadron bolted a Lewis to the left side of his, pointing out past the blades, so he had to fly
 one way and shoot another. On 25 July 1915 he took on three German aircraft with it, brought down two and drove off the
-third. His Victoria Cross was the first awarded for a fighter pilot's work.
+third. His Victoria Cross was the first awarded to a fighter pilot.
 
 That November Flight Lieutenant Towler flew one, wheels and all, off the deck of the seaplane carrier HMS Vindex.
 However, the DH.2, with its gun in the nose, was what the new fighter squadrons were given, and by the end of the

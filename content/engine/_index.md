@@ -17,7 +17,7 @@ Real-time dynamic lighting with soft shadow mapping, parallax occlusion mapping,
 reflections. Quetoo renders with SDL3's GPU API and our own [ObjectivelyGPU](/libraries/#objectivelygpu), using
 Metal on macOS and Vulkan on Linux and Windows. It will run just fine on a 10 year old rig.
 
-{{< placeholder type="image" id="engine-lighting" caption="Soft shadows and parallax on a Quetoo map." >}}
+{{< picture image="screenshots/quetoo001.jpg" caption="Dynamic lighting and soft shadows on a Quetoo map." >}}
 
 ### Level editing
 
@@ -32,7 +32,7 @@ quetoo +set editor 1 +map mymap
 All of our maps, textures and models are available in [quetoo-data](https://github.com/jdolan/quetoo-data) under
 the Creative Commons license.
 
-{{< placeholder type="video" id="in-game-editor" caption="Editing a map's lights and materials in the in-game editor." >}}
+{{< picture image="editor/editor-lights.jpg" caption="Editing a light in the in-game editor." >}}
 
 ### Mods
 

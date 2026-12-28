@@ -126,7 +126,7 @@ scenarios are released under various open licenses.
 
 ## Get started
 
-- **[Download](/aces/download/)** the beta for Windows, macOS or Linux
+- **[Download](/aces/downloads/)** the beta for Windows, macOS or Linux
 - **[How to play](/aces/docs/)**: controls, joysticks and head tracking
 - **[Host a server](/aces/host/)** on Linux
 - **[Discord](https://discord.gg/unb9U4b)**: find a match, report a bug or just say hello

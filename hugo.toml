@@ -21,9 +21,7 @@ disableKinds = ['taxonomy', 'term']
   itch = 'https://wickedoldgames.itch.io'
   # The stats service, which the stats and servers pages read, from the visitor's browser.
   statsApi = 'https://giblets.quetoo.org/api'
-  # The Aces release that the download page links to until its script finds a newer one: a release that exists
-  acesVersion = "0.1.2"
-  cssVersion = "10"
+  cssVersion = "11"
 
 # The parts of the site, each with a look of its own. partials/product.html picks a page's by its address: a game's
 # pages are under its name, and the rest are the studio's.
@@ -136,8 +134,8 @@ disableKinds = ['taxonomy', 'term']
     url = '/aces/stats/'
     weight = 5
   [[menu.aces]]
-    name = 'Download'
-    url = '/aces/download/'
+    name = 'Downloads'
+    url = '/aces/downloads/'
     weight = 6
 
 [markup]

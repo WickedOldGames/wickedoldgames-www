@@ -123,8 +123,12 @@ used for meta and OpenGraph tags.
 ### Facts about Aces
 
 Take them from the aces README, aces-data and the game's code. Invent nothing; where a fact is not
-known, leave it out. `/aces/download/` links to the release that `acesVersion` in `hugo.toml` names, which MUST
-exist, until its script finds a newer `aces-v*` release at GitHub.
+known, leave it out.
+
+`/aces/downloads/` and `/aces/host/` link to GitHub's releases page and MUST NOT name a version, as releases
+come several times a week. Aces shares its repository with Quetoo, whose release is the "latest", so they link to
+a search for "First World War", which only the notes of an Aces release say: `description` in the engine's
+`.github/workflows/release.yml`. A search for `aces-v` finds nothing.
 
 ### Stats and servers
 

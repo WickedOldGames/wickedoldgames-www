@@ -10,7 +10,7 @@ always up, you'll need a dedicated server. We provide packages for Debian, Ubunt
 ## Installing
 
 Download the `aces-server` package from the
-[latest Aces release](https://github.com/jdolan/quetoo/releases?q=aces-v&expanded=true) and install it. Then run
+[latest Aces release](https://github.com/jdolan/quetoo/releases?q=First+World+War&expanded=true) and install it. Then run
 `aces-update` to download the game data, which is about 2.3 GB:
 
 ```sh

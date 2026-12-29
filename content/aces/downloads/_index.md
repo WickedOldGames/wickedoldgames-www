@@ -8,25 +8,25 @@ description: "Download Aces: Wind in the Wires for Linux, macOS, and Windows. Fr
     <div class="platform-icon"><img src="/quetoo/icons/apple.svg" class="brand-icon" alt="macOS"></div>
     <h3>macOS</h3>
     <p>Apple Silicon <tt>.app</tt> for macOS Sequoia or later.</p>
-    <a data-asset="aces-arm64-apple-darwin.dmg" href="https://github.com/jdolan/quetoo/releases?q=First+World+War&amp;expanded=true" class="btn btn-primary">Download for macOS</a>
+    <a href="https://github.com/jdolan/quetoo/releases/download/latest-aces/aces-arm64-apple-darwin.dmg" class="btn btn-primary">Download for macOS</a>
   </div>
   <div class="download-card">
     <div class="platform-icon"><img src="/quetoo/icons/windows.svg" class="brand-icon" alt="Windows"></div>
     <h3>Windows</h3>
     <p>64-bit installer for Windows 10 or later.</p>
-    <a data-asset="aces-x86_64-pc-windows-setup.exe" href="https://github.com/jdolan/quetoo/releases?q=First+World+War&amp;expanded=true" class="btn btn-primary">Download for Windows</a>
+    <a href="https://github.com/jdolan/quetoo/releases/download/latest-aces/aces-x86_64-pc-windows-setup.exe" class="btn btn-primary">Download for Windows</a>
   </div>
   <div class="download-card">
     <div class="platform-icon"><img src="/quetoo/icons/linux.svg" class="brand-icon" alt="Linux"></div>
     <h3>x64 Linux Client</h3>
     <p>64-bit <tt>.tgz</tt> for modern <tt>x86-64</tt> distros.</p>
-    <a data-asset="aces-x86_64-pc-linux.tar.gz" href="https://github.com/jdolan/quetoo/releases?q=First+World+War&amp;expanded=true" class="btn btn-primary">Download for Linux</a>
+    <a href="https://github.com/jdolan/quetoo/releases/download/latest-aces/aces-x86_64-pc-linux.tar.gz" class="btn btn-primary">Download for Linux</a>
   </div>
   <div class="download-card">
     <div class="platform-icon"><img src="/quetoo/icons/linux.svg" class="brand-icon" alt="Linux"></div>
     <h3>arm64 Linux Client</h3>
     <p>64-bit <tt>.tgz</tt> for modern <tt>aarch64</tt> distros.</p>
-    <a data-asset="aces-aarch64-pc-linux.tar.gz" href="https://github.com/jdolan/quetoo/releases?q=First+World+War&amp;expanded=true" class="btn btn-primary">Download for Linux</a>
+    <a href="https://github.com/jdolan/quetoo/releases/download/latest-aces/aces-aarch64-pc-linux.tar.gz" class="btn btn-primary">Download for Linux</a>
   </div>
   <div class="download-card">
     <div class="platform-icon"><img src="/quetoo/icons/linux.svg" class="brand-icon" alt="x86-64 Linux Server"></div>

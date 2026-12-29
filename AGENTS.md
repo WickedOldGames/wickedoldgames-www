@@ -136,9 +136,9 @@ known, leave it out.
 `/aces/downloads/` and `/aces/docs/server-admin/` link to GitHub's releases page and MUST NOT name a version, as releases
 come several times a week. Aces shares its repository with Quetoo, whose release is the "latest", so they link to
 a search for "First World War", which only the notes of an Aces release say: `description` in the engine's
-`.github/workflows/release.yml`. A search for `aces-v` finds nothing. The client cards name their file in
-`data-asset`, and `main.js` asks GitHub's API for the newest `aces-v` release and points each at that file, so
-that the card downloads at once; the search is what a visitor gets until then, or if the API does not answer.
+`.github/workflows/release.yml`. A search for `aces-v` finds nothing. The four client cards link to
+`releases/download/latest-aces/<asset>`, a moving tag that the workflow fills on each `aces-v*` release, and which
+is not `aces-latest` because an installed Aces takes any tag beginning with `aces-` for a version.
 
 ### Stats and servers
 

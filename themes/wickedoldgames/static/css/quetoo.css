@@ -1039,10 +1039,12 @@ audio {
 }
 
 .media-subpage-content {
-  max-width: 1100px;
+  max-width: 1200px; /* the tabs' width */
   margin: 0 auto;
-  padding: 0 2rem 4rem;
+  padding: 0 1.5rem 4rem;
 }
+
+.media-subpage-content .trailer-embed { max-width: none; }
 
 .media-gallery {
   padding: 0 2rem;

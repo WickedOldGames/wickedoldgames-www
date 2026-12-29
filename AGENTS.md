@@ -174,8 +174,9 @@ marker. A real image drops in with the `figure` shortcode, which is lightbox ena
 ### Analytics
 
 Google Analytics is injected only under `hugo.IsProduction`, and only for a product whose `analytics` is set in
-`hugo.toml`. Quetoo's is; the studio's and Aces's are empty until their GA4 property exists. Keep it that way in
-development.
+`hugo.toml`. The ID is a Tag Manager container (`GTM-...`, which the partial loads with `gtm.js`) or a GA4 property
+(`G-...`, loaded with `gtag.js`). The studio and Aces share one container; Quetoo keeps its own GA4 property. Keep it
+off in development.
 
 ### 404
 

@@ -57,9 +57,8 @@ disableKinds = ['taxonomy', 'term']
       { rel = 'icon', href = '/images/favicon.svg' },
       { rel = 'apple-touch-icon', href = '/images/apple-touch-icon.png' }
     ]
-    # Jay is creating the GA4 property. Until its ID (G-XXXXXXXXXX) is set here, and for Aces below, their pages
-    # carry no tag, even in production builds.
-    analytics = ''
+    # A Tag Manager container (GTM-...) or a GA4 property (G-...). With none, pages carry no tag.
+    analytics = 'GTM-PQDPRMQF'
   [params.products.aces]
     name = 'Aces: Wind in the Wires'
     player = 'pilot'
@@ -67,7 +66,7 @@ disableKinds = ['taxonomy', 'term']
     fonts = 'family=Libre+Franklin:ital,wght@0,400;0,600;0,800;1,400&family=Stardos+Stencil:wght@700'
     image = 'images/social.jpg'
     icons = [{ rel = 'icon', href = '/images/aces-icon.svg' }]
-    analytics = ''
+    analytics = 'GTM-PQDPRMQF'
   [params.products.quetoo]
     name = 'Quetoo'
     player = 'player'

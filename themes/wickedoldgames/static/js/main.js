@@ -65,7 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let page = 1, done = false;
     while (!done) {
       const res = await fetch(`https://api.github.com/repos/jdolan/quetoo/releases?per_page=100&page=${page}`);
-      if (!res.ok) break;
+      if (!res.ok) return;  // GitHub answers an address 60 times an hour: no count, rather than 0 or a part of it
       const releases = await res.json();
       if (!releases.length) { done = true; break; }
       for (const r of releases) {

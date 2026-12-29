@@ -121,14 +121,33 @@ document.addEventListener('DOMContentLoaded', () => {
 const supportDialog = document.getElementById('support-dialog');
 if (supportDialog) {
   const proceed = document.getElementById('support-continue');
+  const leaves = document.getElementById('support-leaves');
   document.querySelectorAll('.download-grid a.btn').forEach(link => {
     link.addEventListener('click', e => {
       e.preventDefault();
       proceed.href = link.href;
+      leaves.textContent = link.href.includes('/download/') ? 'the download' : 'GitHub';
       supportDialog.showModal();
     });
   });
   supportDialog.addEventListener('click', e => { if (e.target === supportDialog) supportDialog.close(); });
   supportDialog.addEventListener('close', () => { window.location.href = proceed.href; });
   proceed.addEventListener('click', e => { e.preventDefault(); supportDialog.close(); });
+}
+
+// Aces shares a repository with Quetoo, whose release is the "latest", so its downloads cannot say "latest". A link that
+// names an asset goes to that asset of the newest Aces release, once GitHub says which that is. Until then, or if
+// GitHub does not answer, it goes to the releases page that the link names.
+const assetLinks = document.querySelectorAll('a[data-asset]');
+if (assetLinks.length) {
+  fetch('https://api.github.com/repos/jdolan/quetoo/releases?per_page=30')
+    .then(response => response.json())
+    .then(releases => {
+      const release = releases.find(r => r.tag_name.startsWith('aces-v'));
+      assetLinks.forEach(link => {
+        const asset = release && release.assets.find(a => a.name === link.dataset.asset);
+        if (asset) link.href = asset.browser_download_url;
+      });
+    })
+    .catch(() => {});
 }

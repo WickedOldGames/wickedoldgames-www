@@ -1,9 +1,9 @@
 {{- /* Shown by main.js when a download link on the page is clicked, before it is followed. `text` is the ask, and
-       `leaves` names where the download link goes, for the button that follows it. */ -}}
+       `leaves` names where a link goes when it is not a download, for the button that follows it. */ -}}
 <dialog class="support-dialog" id="support-dialog" aria-labelledby="support-dialog-title">
   <form method="dialog"><button class="support-close" aria-label="Close">&times;</button></form>
   <h2 id="support-dialog-title" tabindex="-1">Before you download</h2>
   <p>{{ .Get "text" }}</p>
   {{ partial "support-panel.html" .Page }}
-  <p class="support-skip"><a id="support-continue" href="#" autofocus>No thanks, continue to {{ .Get "leaves" }}</a></p>
+  <p class="support-skip"><a id="support-continue" href="#" autofocus>No thanks, continue to <span id="support-leaves">{{ .Get "leaves" }}</span></a></p>
 </dialog>

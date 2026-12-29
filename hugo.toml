@@ -74,7 +74,7 @@ disableKinds = ['taxonomy', 'term']
     fonts = 'family=Coda:wght@400;800'
     image = 'quetoo/images/hero.jpg'
     icons = [{ rel = 'icon', href = '/images/quetoo-logo.png' }]
-    analytics = 'G-071NWTJCT1'
+    analytics = 'GTM-PQDPRMQF'
     github = 'https://github.com/jdolan/quetoo'
     itch = 'https://wickedoldgames.itch.io/quetoo'
     facebook = 'https://www.facebook.com/@Quetoo.org'

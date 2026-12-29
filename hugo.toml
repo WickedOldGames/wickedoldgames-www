@@ -43,7 +43,7 @@ disableKinds = ['taxonomy', 'term']
   itch = 'https://wickedoldgames.itch.io'
   # The stats service, which the stats and servers pages read, from the visitor's browser.
   statsApi = 'https://giblets.quetoo.org/api'
-  cssVersion = "15"
+  cssVersion = "16"
 
 # The parts of the site, each with a look of its own. partials/product.html picks a page's by its address: a game's
 # pages are under its name, and the rest are the studio's.

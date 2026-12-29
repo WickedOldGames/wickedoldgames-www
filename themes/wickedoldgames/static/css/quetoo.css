@@ -58,16 +58,16 @@ h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
 }
 
 .nav-container {
-  max-width: 1200px;
+  max-width: 1080px; /* the studio's and Aces's width, so the nav sits where theirs does */
   margin: 0 auto;
-  padding: 0 clamp(1.5rem, 4.25rem - (100vw - 1200px) / 2, 4.25rem) 0 1.5rem; /* clear of the studio's floppy */
+  padding: 0 clamp(1.25rem, 4.25rem - (100vw - 1080px) / 2, 4.25rem) 0 1.25rem; /* clear of the studio's floppy */
   display: flex;
   align-items: center;
   justify-content: space-between;
   height: 64px;
 }
 
-.logo img { display: block; }
+.logo img { display: block; height: 46px; width: auto; }
 
 .nav-links {
   --pad: clamp(0.5rem, 5vw - 2rem, 1rem); /* narrower in a small window, clear of the studio's floppy */

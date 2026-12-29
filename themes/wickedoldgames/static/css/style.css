@@ -431,9 +431,17 @@ body.theme-aces::before {
 
 .figures { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); font-size: 1rem; margin-bottom: 2rem; }
 
+/* ── The media page's tabs ── */
+
+.media-tabs { display: flex; flex-wrap: wrap; border-bottom: 2px solid var(--rule); margin: 1.25rem 0 1.75rem; }
+.media-tabs a { padding: 0.55rem 1.25rem; margin-bottom: -2px; border-bottom: 2px solid transparent; color: var(--ink-soft); text-decoration: none; font-weight: 600; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.media-tabs a:hover { color: var(--ink); }
+.media-tabs a.active { color: var(--red); border-bottom-color: var(--red); }
+
 /* ── Phones ── */
 
 @media (max-width: 800px) {
+  .media-tabs a { padding: 0.55rem 0.75rem; font-size: 0.8rem; }
   body { font-size: 16px; }
   h1, .theme-aces h1 { font-size: 2rem; }
   .nav-toggle { display: block; }

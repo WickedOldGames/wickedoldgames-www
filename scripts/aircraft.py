@@ -1,4 +1,4 @@
-"""Builds data/aircraft.json, the roster that /aces/aircraft/ renders, and data/credits.json, who made its models.
+"""Builds data/aircraft.json, the roster that /aces/media/aircraft/ renders, and data/credits.json, who made its models.
 
     python3 -I scripts/aircraft.py [AIRCRAFT_DIR [README]]
 

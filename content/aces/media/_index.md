@@ -4,18 +4,6 @@ description: "Screenshots and clips of Aces: Wind in the Wires."
 layout: media
 ---
 
-
-
-## Clips
-
-{{< clip name="dogfight-sunset" caption="A dogfight at sunset." >}}
-{{< clip name="camel-contact" caption="A Camel starts up and takes off from Bertangles." >}}
-{{< clip name="pfalz-in-flames" caption="A Pfalz goes down in flames." >}}
-{{< clip name="gotha-raid" caption="A Gotha bombs an aerodrome." >}}
-{{< clip name="camel-rolls" caption="A Camel rolls over Flanders." >}}
-
-## Screenshots
-
 <div class="gallery">
 {{< shot name="se5a-sunset" alt="An S.E.5a goes after an Albatros at sunset" >}}
 {{< shot name="balloon-burns" alt="A Fokker Dr.I pulls away from a burning balloon" >}}
@@ -30,7 +18,3 @@ layout: media
 {{< shot name="chart-cappy" alt="The chart at Cappy, with an aircraft picked and ready to fly" >}}
 {{< shot name="menu-sortie" alt="The Sortie menu, set up for 56 aircraft" >}}
 </div>
-
-## Video
-
-The trailer's coming. In the meantime, find us on [YouTube](https://youtube.com/@WickedOldGames).

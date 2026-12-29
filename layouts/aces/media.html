@@ -1,6 +1,7 @@
 {{ define "main" }}
 <div class="page-content container">
-  <h1>{{ .Title }}</h1>
+  <h1>Media</h1>
+  {{ partial "aces-media-tabs.html" . }}
   {{ .Content }}
 </div>
 {{ end }}

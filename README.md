@@ -38,7 +38,7 @@ hugo --minify   # production build into ./public/
 
 ## The roster
 
-`/aces/aircraft/` renders `data/aircraft.json`. Regenerate it, with the aces-data and quetoo checkouts
+`/aces/media/aircraft/` renders `data/aircraft.json`. Regenerate it, with the aces-data and quetoo checkouts
 beside this one, whenever an aircraft changes:
 
 ```sh

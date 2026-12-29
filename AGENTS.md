@@ -82,9 +82,9 @@ source of truth and have their type outlined; use them, and do not redraw or ret
 the aircraft tables of the aces README in the quetoo repository. Both are sibling checkouts. Regenerate
 it when an aircraft is added or retuned; do not edit it by hand. Counts on the site come from it.
 
-`/aces/aircraft/` teases three aircraft of each team, which the front matter of the two fleets' pages names, and each
-fleet's page holds all of its own. Each aircraft has a page too, `/aces/aircraft/<id>/`, with the viewer at its top:
-`layouts/aces/aircraft-page.html` draws it from the roster, and its story is in `content/aces/aircraft/<id>.md`, without
+`/aces/media/aircraft/`, the media page's third tab, teases three aircraft of each team, which the front matter of the two fleets' pages names, and each
+fleet's page holds all of its own. Each aircraft has a page too, `/aces/media/aircraft/<id>/`, with the viewer at its top:
+`layouts/aces/aircraft-page.html` draws it from the roster, and its story is in `content/aces/media/aircraft/<id>.md`, without
 which the site does not build. A story has three parts, Development, At the front and In the air, and takes its facts
 from published histories that agree. It does not give a speed, a ceiling or an engine's power that the figures above it
 contradict: those are the game's own.

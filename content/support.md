@@ -7,7 +7,7 @@ layout: support
 All Wicked Old Games are 100% free to download, play, and modify. There's no pay-to-play, pay-to-win, DRM or DLC.
 Because everyone deserves to be able to play a great game.
 
-But these game's don't make themselves! It has taken taken thousands of hours, over years of nights and weekends, 
+But these games don't make themselves! It has taken thousands of hours, over years of nights and weekends, 
 to develop our titles. If you think that's worth something, please consider supporting us. You will get:
 
  * Badges next to your name on our [Discord](https://discord.gg/unb9U4b) server

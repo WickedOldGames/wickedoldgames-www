@@ -95,3 +95,5 @@ See [Hosting a server](/aces/docs/server-admin/) to set one up.
 Aces is built on the [Quetoo engine](/engine/), and lives in the same
 [repository](https://github.com/jdolan/quetoo). For details, see Quetoo's
 [Documentation](/quetoo/docs/) page.
+
+{{< support-dialog text="Aces is free, and it stays free. If you can spare $5 or $10, it pays for the servers and keeps us building." leaves="GitHub" >}}

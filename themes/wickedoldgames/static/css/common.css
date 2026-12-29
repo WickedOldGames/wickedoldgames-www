@@ -98,6 +98,7 @@
 .support-dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
 .page-content .support-dialog h2 { margin: 0 2rem 0.75rem 0; font-size: 1.4rem; outline: 0; }
 .support-dialog .support-panel { padding: 0; background: none; border: 0; }
+.support-skip { margin: 1.1rem 0 0; text-align: center; font-size: 0.95rem; }
 .support-close { position: absolute; top: 0.75rem; right: 1rem; padding: 0; font-size: 1.8rem; line-height: 1; color: inherit; background: none; border: 0; cursor: pointer; }
 @media (max-width: 800px) {
   .support-page { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }

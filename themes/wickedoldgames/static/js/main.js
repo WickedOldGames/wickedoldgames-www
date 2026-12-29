@@ -117,11 +117,18 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
-// A download that starts here leaves the page where it is, which asks for support then
+// A download link asks for support first. The ask is easy to dismiss, and whatever way it closes, the download goes on.
 const supportDialog = document.getElementById('support-dialog');
 if (supportDialog) {
-  document.querySelectorAll('a[href*="/releases/"][href*="/download/"]').forEach(link => {
-    link.addEventListener('click', () => supportDialog.showModal());
+  const proceed = document.getElementById('support-continue');
+  document.querySelectorAll('.download-grid a.btn').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      proceed.href = link.href;
+      supportDialog.showModal();
+    });
   });
   supportDialog.addEventListener('click', e => { if (e.target === supportDialog) supportDialog.close(); });
+  supportDialog.addEventListener('close', () => { window.location.href = proceed.href; });
+  proceed.addEventListener('click', e => { e.preventDefault(); supportDialog.close(); });
 }

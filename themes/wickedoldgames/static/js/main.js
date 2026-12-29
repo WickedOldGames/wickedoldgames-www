@@ -55,7 +55,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
-// Quetoo's download counter: its releases alone, as Aces shares its repository and tags its own aces-v*
+// Quetoo's download counter: its releases alone, as Aces shares its repository and tags its own aces-v*, and latest-aces
 (async () => {
   const targets = document.querySelectorAll('.download-counter-count');
   if (!targets.length) return;
@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const releases = await res.json();
       if (!releases.length) { done = true; break; }
       for (const r of releases) {
-        if (r.tag_name.startsWith('aces-')) continue;
+        if (r.tag_name.startsWith('aces-') || r.tag_name === 'latest-aces') continue;
         for (const a of r.assets) total += a.download_count;
       }
       if (releases.length < 100) done = true;

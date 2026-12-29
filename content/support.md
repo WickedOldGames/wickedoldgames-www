@@ -1,17 +1,24 @@
 ---
 title: "Support"
-description: "Quetoo and Aces are 100% free. Donations help keep the servers up."
+description: "Wicked Old Games runs on your generosity. Donate or become a member today."
 layout: support
 ---
 
-Quetoo and Aces are 100% free. There's nothing to buy, nothing to unlock, and no ads.
+All Wicked Old Games are 100% free to download, play, and modify. There's no pay-to-play, pay-to-win, DRM or DLC.
+Because everyone deserves to be able to play a great game.
 
-Hosting them isn't free, though. If you're enjoying our games and you'd like to help, your donation goes toward
-servers, bandwidth and development.
+But these game's don't make themselves! It has taken taken thousands of hours, over years of nights and weekends, 
+to develop our titles. If you think that's worth something, please consider supporting us. You will get:
+
+ * Badges next to your name on our [Discord](https://discord.gg/unb9U4b) server
+ * Badges next to your name on our public game servers
+ * The ability to wear custom skins on our public game servers
+
+And if you can't, that's okay. We hope you enjoy our games just the same.
 
 ## Other ways to help
 
-- **Play**, and bring a friend.
+- **Play**, bring a friend, and spread the word.
+- **Say hello** on [Discord](https://discord.gg/unb9U4b).
 - **Host a server** for [Quetoo](/quetoo/docs/server-admin/) or [Aces](/aces/host/).
 - **Report a bug** on [GitHub](https://github.com/jdolan/quetoo/issues), or fix one.
-- **Say hello** on [Discord](https://discord.gg/unb9U4b).

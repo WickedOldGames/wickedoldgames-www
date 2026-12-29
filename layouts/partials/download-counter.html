@@ -1,3 +1,8 @@
+{{- /* How many have downloaded a product, which main.js counts from its releases. Takes the product's id. */ -}}
 <p class="download-counter">
-  <span class="download-counter-count">…</span> n00bz pwn3d to date 💀
+  {{- if eq . "aces" -}}
+  <span class="download-counter-count" data-product="aces">…</span> pilots at the front
+  {{- else -}}
+  <span class="download-counter-count" data-product="quetoo">…</span> n00bz pwn3d to date 💀
+  {{- end -}}
 </p>

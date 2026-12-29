@@ -431,6 +431,13 @@ body.theme-aces::before {
 
 .figures { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); font-size: 1rem; margin-bottom: 2rem; }
 
+/* ── The download counter ── */
+
+.theme-aces .download-counter { margin: 1.25rem 0; font-size: 0.9rem; letter-spacing: 0.03em; }
+.theme-aces .download-counter-count { color: var(--red); font-weight: 800; }
+.theme-aces .aces-hero .download-counter { margin: 1.5rem 0 0; }
+.theme-aces .site-footer .download-counter { margin: 0.5rem 0 0; }
+
 /* ── The media page's tabs ── */
 
 .media-tabs { display: flex; flex-wrap: wrap; border-bottom: 2px solid var(--rule); margin: 1.25rem 0 1.75rem; }

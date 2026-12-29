@@ -1,1 +1,1 @@
-{{ partial "download-counter.html" . }}
+{{ partial "download-counter.html" (.Get 0 | default "quetoo") }}

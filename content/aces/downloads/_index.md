@@ -42,6 +42,8 @@ description: "Download Aces: Wind in the Wires for Linux, macOS, and Windows. Fr
   </div>
 </div>
 
+<div style="text-align: center;">{{< download-counter "aces" >}}</div>
+
 Every download is on our GitHub releases page, with the newest release at the top. Aces is still in beta, so
 expect some bugs. Please report them on [Discord](https://discord.gg/unb9U4b) or
 [GitHub](https://github.com/jdolan/quetoo/issues).

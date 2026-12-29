@@ -55,26 +55,30 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
-// Quetoo's download counter: its releases alone, as Aces shares its repository and tags its own aces-v*, and latest-aces
+// The download counters, of each product's releases alone: Aces shares its repository with Quetoo, tags its own
+// aces-v*, and serves its permanent links from latest-aces
 (async () => {
   const targets = document.querySelectorAll('.download-counter-count');
   if (!targets.length) return;
   try {
-    let total = 0, page = 1, done = false;
+    const totals = { aces: 0, quetoo: 0 };
+    let page = 1, done = false;
     while (!done) {
       const res = await fetch(`https://api.github.com/repos/jdolan/quetoo/releases?per_page=100&page=${page}`);
       if (!res.ok) break;
       const releases = await res.json();
       if (!releases.length) { done = true; break; }
       for (const r of releases) {
-        if (r.tag_name.startsWith('aces-') || r.tag_name === 'latest-aces') continue;
-        for (const a of r.assets) total += a.download_count;
+        const product = r.tag_name.startsWith('aces-') || r.tag_name === 'latest-aces' ? 'aces' : 'quetoo';
+        for (const a of r.assets) totals[product] += a.download_count;
+        // A release that refills latest-aces starts its count again, so it carries the old total in its notes
+        const carried = /<!-- downloads: (\d+) -->/.exec(r.body || '');
+        if (carried) totals[product] += Number(carried[1]);
       }
       if (releases.length < 100) done = true;
       else page++;
     }
-    const formatted = total.toLocaleString();
-    targets.forEach(el => el.textContent = formatted);
+    targets.forEach(el => el.textContent = totals[el.dataset.product].toLocaleString());
   } catch (_) { /* silently fail */ }
 })();
 

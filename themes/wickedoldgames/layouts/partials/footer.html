@@ -4,7 +4,7 @@
     <div class="footer-brand">
       <img class="brand" src="/images/wog-lockup-wide.svg" alt="Wicked Old Games" width="658" height="92">
       <p>Against all authority on principle.</p>
-      {{ if eq $product.id "quetoo" }}{{ partial "download-counter.html" . }}{{ end }}
+      {{ if or (eq $product.id "quetoo") (eq $product.id "aces") }}{{ partial "download-counter.html" $product.id }}{{ end }}
     </div>
     <div class="footer-links">
       <h4>Games</h4>

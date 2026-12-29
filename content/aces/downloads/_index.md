@@ -88,7 +88,7 @@ sudo dnf install ./aces-server-*.rpm
 sudo aces-update
 ```
 
-See [Hosting a server](/aces/host/) to set one up.
+See [Hosting a server](/aces/docs/server-admin/) to set one up.
 
 ### Building from Source
 

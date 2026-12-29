@@ -1,6 +1,8 @@
 ---
-title: "Hosting a server"
+title: "Server administration"
 description: "How to install, configure and update a dedicated server for Aces: Wind in the Wires on Linux."
+weight: 20
+aliases: ["/aces/host/"]
 ---
 
 You can host a match from the **Create Server** menu, and your friends can join you. If you want a server that's

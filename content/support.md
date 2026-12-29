@@ -20,5 +20,5 @@ And if you can't, that's okay. We hope you enjoy our games just the same.
 
 - **Play**, bring a friend, and spread the word.
 - **Say hello** on [Discord](https://discord.gg/unb9U4b).
-- **Host a server** for [Quetoo](/quetoo/docs/server-admin/) or [Aces](/aces/host/).
+- **Host a server** for [Quetoo](/quetoo/docs/server-admin/) or [Aces](/aces/docs/server-admin/).
 - **Report a bug** on [GitHub](https://github.com/jdolan/quetoo/issues), or fix one.

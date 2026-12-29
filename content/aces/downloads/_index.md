@@ -48,7 +48,7 @@ expect some bugs. Please report them on [Discord](https://discord.gg/unb9U4b) or
 
 ## Updates
 
-Aces updates itself. Game data is downloaded the first time you run it. That's about 2.3 GB, so give it a few
+Aces updates itself. Game data is downloaded the first time you run it. That's about 2.6 GB, so give it a few
 minutes. After that, it only downloads what's changed. New releases are offered when you launch, and installed
 with a restart, or when you quit if you'd rather fly first.
 
